@@ -763,6 +763,204 @@ footer a{color:var(--accent); text-decoration:none}
   .idx{grid-template-columns:1fr}
 }
 
+/* ============================================================
+   词组拆分解析
+   ============================================================ */
+.brk{
+  display:flex; flex-wrap:wrap; gap:5px 7px; margin-top:7px;
+  padding-top:7px; border-top:1px dashed var(--line);
+}
+.brk .bp{
+  display:inline-flex; align-items:baseline; gap:5px;
+  background:var(--gold-soft); color:var(--ink2);
+  border-radius:5px; padding:2px 7px 3px;
+  font-size:11.5px; line-height:1.5; max-width:100%;
+}
+.brk .bp b{
+  font-weight:600; color:var(--gold);
+  font-family:var(--font-serif); font-size:12.5px; letter-spacing:.01em;
+}
+.brk.compact{margin-top:6px; padding-top:6px}
+.brk.compact .bp{font-size:11px; padding:1px 6px 2px}
+.brk.compact .bp b{font-size:11.5px}
+
+/* ============================================================
+   逐个刷词
+   ============================================================ */
+.drill-wrap{max-width:660px}
+.dprog{
+  height:3px; background:var(--line); border-radius:99px; overflow:hidden;
+  margin:22px 0 10px;
+}
+.dprog i{
+  display:block; height:100%; background:var(--accent); border-radius:99px;
+  transition:width .28s ease;
+}
+.dbar{
+  display:flex; justify-content:space-between; align-items:baseline;
+  font-size:11.5px; color:var(--muted); letter-spacing:.04em; margin-bottom:14px;
+}
+.dbar .dn b{
+  font-size:19px; font-weight:600; color:var(--ink);
+  font-variant-numeric:tabular-nums; margin-right:2px;
+}
+.dcard{
+  background:var(--surface); border:1px solid var(--line);
+  border-radius:12px; padding:26px 26px 24px;
+  min-height:250px; display:flex; flex-direction:column;
+  box-shadow:0 2px 10px rgba(0,0,0,.03);
+  position:relative;
+}
+.dcard.done{background:var(--teal-soft); border-color:var(--teal)}
+.dcard-h{
+  display:flex; align-items:baseline; justify-content:space-between;
+  gap:10px; margin-bottom:16px;
+}
+.dtag{
+  font-size:10.5px; color:var(--muted); letter-spacing:.06em;
+  background:var(--surface2); border:1px solid var(--line2);
+  padding:2px 8px; border-radius:99px;
+}
+.dyr{font-size:10.5px; color:var(--accent); letter-spacing:.03em}
+.dcn{
+  font-size:27px; font-weight:600; line-height:1.4;
+  font-family:var(--font-serif); letter-spacing:.01em;
+  margin-bottom:18px;
+}
+.dreveal{
+  flex:1; border-top:1px solid var(--line); padding-top:16px;
+  opacity:0; transform:translateY(6px); transition:opacity .2s ease, transform .2s ease;
+  pointer-events:none; min-height:0;
+}
+.dreveal.on{opacity:1; transform:none; pointer-events:auto}
+.dreveal:not(.on) > *{visibility:hidden}
+.den{
+  font-size:17px; color:var(--teal); line-height:1.55;
+  font-family:var(--font-serif); font-weight:600;
+}
+.dex{
+  font-size:12.5px; color:var(--muted); line-height:1.8;
+  margin-top:10px; padding-left:10px; border-left:2px solid var(--line);
+}
+.dex::before{content:"e.g. "; font-style:normal; opacity:.7}
+.dnote{
+  font-size:12px; color:var(--ink2); line-height:1.7;
+  margin-top:12px; padding:8px 11px; border-radius:6px;
+  background:var(--gold-soft);
+}
+.dmask{
+  position:absolute; left:0; right:0; bottom:0; top:auto;
+  border-radius:0 0 12px 12px;
+  text-align:center; font-size:12px; color:var(--muted);
+  padding:14px; cursor:pointer;
+  border-top:1px dashed var(--line);
+}
+.dmask:hover{color:var(--accent)}
+.dact{display:flex; gap:8px; margin-top:14px}
+.dact .btn{flex:1; justify-content:center; padding:11px 10px}
+.dact .btn.primary{flex:1.3; font-weight:600}
+.dtools{
+  display:flex; flex-wrap:wrap; gap:6px; margin-top:10px;
+  padding-top:12px; border-top:1px solid var(--line2);
+}
+.dbtn{
+  font:inherit; font-size:11.5px; color:var(--muted); cursor:pointer;
+  background:transparent; border:1px solid var(--line);
+  border-radius:99px; padding:5px 12px; line-height:1.5;
+  transition:.15s; letter-spacing:.02em;
+}
+.dbtn:hover{border-color:var(--accent); color:var(--accent)}
+.dbtn.on{
+  background:var(--accent-soft); border-color:var(--accent);
+  color:var(--accent); font-weight:600;
+}
+.dtip{
+  font-size:11px; color:var(--ex); line-height:1.8;
+  margin-top:14px; text-align:center; letter-spacing:.01em;
+}
+
+/* ============================================================
+   动词页：按主体分类
+   ============================================================ */
+.sec-h{
+  display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;
+  margin:42px 0 10px; padding-bottom:10px;
+  border-bottom:1px solid var(--line);
+}
+.sec-h h2{
+  font-size:17px; font-weight:600; font-family:var(--font-serif);
+  letter-spacing:.01em;
+}
+.sec-h span{font-size:11.5px; color:var(--muted); letter-spacing:.04em}
+.sec-p{
+  font-size:13px; color:var(--muted); line-height:1.85;
+  max-width:680px; margin-bottom:22px;
+}
+.vgrp{margin-bottom:34px}
+.vgrp-h{
+  display:flex; align-items:baseline; gap:9px; flex-wrap:wrap;
+  margin-bottom:7px;
+}
+.vgrp-h h3{
+  font-size:14.5px; font-weight:600; color:var(--teal);
+  font-family:var(--font-serif);
+}
+.vgrp-h .ven{
+  font-size:10.5px; color:var(--muted);
+  letter-spacing:.1em; text-transform:uppercase;
+}
+.vgrp-h .n{font-size:11px; color:var(--muted); margin-left:auto}
+.vdesc{
+  font-size:12.5px; color:var(--muted); line-height:1.8;
+  margin-bottom:11px; padding-left:11px;
+  border-left:2px solid var(--teal-soft);
+}
+.vgrp .vt td.ex{color:var(--muted); font-size:12px; line-height:1.7}
+.vgrp .vt td.en{color:var(--teal); width:auto}
+.grp-h .gq.drill{
+  text-decoration:none; display:inline-flex; align-items:center;
+}
+
+/* ============================================================
+   我的：收藏 / 笔记工具条
+   ============================================================ */
+.mtools{
+  display:flex; gap:8px; flex-wrap:wrap;
+  margin-bottom:14px;
+}
+.mtools .btn{text-decoration:none}
+
+/* ============================================================
+   移动端适配
+   ============================================================ */
+@media (max-width:720px){
+  .drill-wrap{padding-left:16px; padding-right:16px}
+  .dcard{padding:20px 18px 18px; min-height:210px; border-radius:10px}
+  .dcn{font-size:22px; margin-bottom:14px}
+  .den{font-size:15px}
+  .dact .btn{padding:10px 8px; font-size:12.5px}
+  .dact .btn.primary{flex:1.2}
+  .dtip{display:none}
+  .dbtn{font-size:11px; padding:5px 10px}
+  .brk .bp{font-size:11px}
+  .brk .bp b{font-size:11.5px}
+  .sec-h{margin-top:32px}
+  .sec-h h2{font-size:15.5px}
+  .vgrp{margin-bottom:26px}
+  .vgrp-h .n{margin-left:0}
+  .vgrp .vt td:first-child{width:auto; white-space:normal}
+  .grp-h .gq.drill{padding:4px 9px; font-size:11px}
+  .mtools .btn{flex:1; justify-content:center; text-align:center}
+}
+
+/* 打印时刷词卡正常显示答案 */
+@media print{
+  .drill-wrap .dreveal{opacity:1!important; transform:none!important}
+  .drill-wrap .dreveal > *{visibility:visible!important}
+  .drill-wrap .dmask,.drill-wrap .dact,.drill-wrap .dtools,.drill-wrap .dtip{display:none!important}
+  .dcard{min-height:0; border:1px solid #ddd}
+}
+
 /* ---------- 打印 ---------- */
 @media print{
   .topbar,.totop,.pagehead .acts,.grp-h .gq,.modal,.themepanel{display:none!important}
