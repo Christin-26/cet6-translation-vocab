@@ -16,25 +16,33 @@
 
   /* ---------------- 主题 ---------------- */
   var THEMES = [
-    { g: '浅色', list: [
-      ['paper', '素纸', '#f6f4ef', '#a8342a'],
-      ['ink', '墨白', '#ffffff', '#111111'],
-      ['jade', '青瓷', '#f1f6f3', '#1d6b52'],
-      ['pink', '樱粉', '#fdf5f7', '#c0407a'],
-      ['sky', '天青', '#f2f7fd', '#2b6cb0'],
-      ['lavender', '薰衣草', '#f6f4fd', '#6b52b8'],
-      ['mint', '薄荷', '#f0faf6', '#1f8a70'],
-      ['cream', '奶棕', '#faf5ee', '#8a5a3b'],
-      ['lemon', '柠檬', '#fdfbec', '#a97f00']
-    ]},
-    { g: '深色', list: [
-      ['dusk', '暮色', '#231f1b', '#e08a55'],
-      ['midnight', '深蓝', '#161e2d', '#5aa0f7']
-    ]},
-    { g: '撞色', list: [
-      ['neon', '霓虹', '#0c0d10', '#c6ff3d'],
-      ['vapor', '蒸汽', '#1f1638', '#ff6fb5'],
-      ['pop', '波普', '#fff8e1', '#e63946']
+    { g: "浅色", list: [
+      ["paper", "素纸", "#f7f5f0", "#925952"],
+      ["ink", "墨白", "#f7f7f6", "#4a4a52"],
+      ["jade", "青瓷", "#f3f6f4", "#477160"],
+      ["mint", "薄荷", "#f1f8f4", "#3e735f"],
+      ["sage", "苔绿", "#f4f7f1", "#5d7053"],
+      ["sky", "天青", "#f3f7fb", "#4d6d8f"],
+      ["mist", "雾蓝", "#f4f6f8", "#5b6a7a"],
+      ["lavender", "薰衣草", "#f7f5fb", "#725ea0"],
+      ["mauve", "藕荷", "#faf5f7", "#816275"],
+      ["pink", "樱粉", "#fcf6f7", "#9b536e"],
+      ["dousha", "豆沙", "#fbf5f3", "#8e5b4c"],
+      ["cream", "奶棕", "#faf6f0", "#7d614c"],
+      ["oat", "燕麦", "#f9f7f1", "#746a52"],
+      ["lemon", "柠檬", "#fcfaf0", "#7a6b3c"],
+      ["clay", "陶土", "#faf4ef", "#8c5e49"]
+    ]},,
+    { g: "深色", list: [
+      ["dusk", "暮色", "#211e1b", "#c08a63"],
+      ["midnight", "深蓝", "#171d28", "#7fa3c4"],
+      ["graphite", "石墨", "#1b1b1c", "#a8a29a"],
+      ["forest", "墨绿", "#16201c", "#7fa08a"]
+    ]},,
+    { g: "柔和撞色", list: [
+      ["pop", "波普", "#fbf7ea", "#9c5252"],
+      ["vapor", "蒸汽", "#1e1830", "#c98aa8"],
+      ["neon", "霓虹", "#14161a", "#a8c46a"]
     ]}
   ];
 
@@ -622,16 +630,18 @@
       UNITS.forEach(function (u) {
         u.groups.forEach(function (g) {
           g.items.forEach(function (it) {
-            flat.push({ u: u.no, t: u.title, it: it });
+            /* s：搜索索引，含单元名与分组名，这样搜「非遗」「科技」也能命中整类 */
+            flat.push({
+              u: u.no, t: u.title, it: it,
+              s: (u.title + ' ' + g.name + ' ' + it[0] + ' ' + it[1] + ' ' + (it[2] || '')).toLowerCase()
+            });
           });
         });
       });
       input.addEventListener('input', function () {
         var kw = input.value.trim().toLowerCase();
         if (!kw) { out.innerHTML = ''; return; }
-        var hit = flat.filter(function (o) {
-          return (o.it[0] + ' ' + o.it[1] + ' ' + (o.it[2] || '')).toLowerCase().indexOf(kw) > -1;
-        });
+        var hit = flat.filter(function (o) { return o.s.indexOf(kw) > -1; });
         var show = hit.slice(0, 60);
         out.innerHTML = show.map(function (o) {
           return '<div class="res"><span class="u">' + o.u + '</span>' +
