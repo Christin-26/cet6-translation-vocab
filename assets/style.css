@@ -1073,3 +1073,45 @@ footer a{color:var(--accent); text-decoration:none}
   .exam-card{padding:14px}
   .exam-zh{font-size:13.5px}
 }
+
+/* ---------- 时政热点专题 ---------- */
+.affairs-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:12px}
+.affairs-card{
+  display:block; text-decoration:none; color:inherit;
+  background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  padding:18px 18px 16px; transition:transform .15s, box-shadow .15s;
+}
+.affairs-card:hover{transform:translateY(-2px); box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.af-top{display:flex; align-items:center; gap:10px; margin-bottom:8px}
+.af-no{
+  background:var(--accent-soft); color:var(--accent-ink); border-radius:8px;
+  font-size:12px; font-weight:700; padding:3px 9px;
+}
+.af-tag{font-size:11.5px; color:var(--muted)}
+.affairs-card h3{margin:0 0 3px; font-size:19px; color:var(--ink)}
+.af-en{font-size:12px; color:var(--muted); font-family:var(--font-serif); margin-bottom:10px}
+.affairs-card p{margin:0 0 12px; font-size:13px; line-height:1.8; color:var(--ink2)}
+.af-meta{display:flex; gap:12px; font-size:11.5px; color:var(--muted); margin-bottom:10px}
+.af-bg{
+  font-size:12px; line-height:1.7; color:var(--muted);
+  border-left:2px solid var(--accent-soft); padding-left:10px; margin-bottom:12px;
+}
+.af-go{font-size:12.5px; color:var(--accent); font-weight:600}
+.tp-box{
+  background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  padding:16px 20px; margin-bottom:18px;
+}
+.tp-box h2,.tp-h{font-size:17px; color:var(--ink); margin:0 0 10px}
+.tp-h{margin:22px 0 12px}
+.tp-h span{font-size:12px; color:var(--muted); font-weight:400}
+.tp-bg{margin:0; padding-left:22px; color:var(--ink2); font-size:13.5px; line-height:2}
+.tp-bg li{margin-bottom:4px}
+.tp-src{font-size:11.5px; color:var(--muted); margin-top:12px; padding-top:10px; border-top:1px dashed var(--line2)}
+.tp-exams{display:flex; flex-wrap:wrap; gap:8px}
+.tp-exams a{
+  display:inline-block; text-decoration:none; font-size:12.5px;
+  background:var(--surface2); color:var(--accent); border:1px solid var(--line);
+  border-radius:999px; padding:6px 12px;
+}
+.tp-exams a:hover{border-color:var(--accent)}
+.tp-tip{font-size:12px; color:var(--muted); margin-top:10px}
