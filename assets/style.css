@@ -135,6 +135,9 @@ a{color:inherit}
 .hero .meta div b{display:block; font-size:23px; color:var(--accent); font-family:var(--font-serif); line-height:1.1}
 .hero .meta div span{font-size:11px; color:var(--muted)}
 
+.hero-cta{margin-top:20px}
+.hero-cta .btn{text-decoration:none}
+
 /* ---------- 索引卡 ---------- */
 .idx{display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; margin-top:26px}
 .idx a{
@@ -377,8 +380,36 @@ body.quiz .card.reveal .en,body.quiz .card.reveal .ex{filter:none; opacity:1}
 .qwrong .it span{color:var(--teal); font-size:12.5px}
 .qwrong .it em{display:block; color:var(--accent); font-size:12px; font-style:normal; margin-top:2px}
 
-/* ---------- 页脚 ---------- */
-footer{
+/* ---------- 混合测验设置 ---------- */
+.setup{
+  background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  padding:8px 22px 22px; margin-top:24px;
+}
+.setup-row{
+  display:flex; align-items:flex-start; gap:12px; flex-wrap:wrap;
+  padding:15px 0; border-bottom:1px solid var(--line2);
+}
+.setup-row:last-of-type{border-bottom:none}
+.setup-row > label{
+  font-size:11px; color:var(--muted); letter-spacing:.12em;
+  width:46px; flex:none; padding-top:8px;
+}
+.chips{display:flex; gap:7px; flex-wrap:wrap; flex:1; min-width:0}
+.chip{
+  border:1px solid var(--line); background:var(--surface); color:var(--ink2);
+  border-radius:20px; padding:6px 13px; font-size:12.5px; cursor:pointer;
+  font-family:inherit; transition:.15s; white-space:nowrap;
+}
+.chip:hover{border-color:var(--accent); color:var(--accent)}
+.chip.on{background:var(--accent); border-color:var(--accent); color:var(--accent-ink)}
+.chip.on:hover{color:var(--accent-ink)}
+.chip b{font-weight:400; opacity:.6; margin-left:2px}
+.setup-info{font-size:12.5px; color:var(--muted); padding:16px 0}
+.btn.big{padding:12px 24px; font-size:14px; border-radius:9px}
+.btn:disabled{opacity:.4; cursor:not-allowed}
+.btn:disabled:hover{border-color:var(--line); color:var(--ink2)}
+
+/* ---------- 页脚 ---------- */footer{
   margin-top:70px; padding-top:22px; border-top:1px solid var(--line);
   font-size:11.5px; color:var(--muted); line-height:1.95;
 }
@@ -424,6 +455,11 @@ footer a{color:var(--accent); text-decoration:none}
   .modal.open{padding-top:3vh}
   .totop{right:14px; bottom:14px; width:38px; height:38px}
   .themepanel{right:-40px}
+  .setup{padding:4px 16px 18px}
+  .setup-row{gap:8px; padding:13px 0}
+  .setup-row > label{width:100%; padding-top:0; margin-bottom:2px}
+  .chip{padding:7px 12px; font-size:12px}
+  .btn.big{width:100%; justify-content:center}
 }
 @media (max-width:380px){
   .idx{grid-template-columns:1fr}
