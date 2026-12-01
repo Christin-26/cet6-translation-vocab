@@ -126,6 +126,17 @@
     });
   });
 
+  /* ---------------- 拆分解析 ---------------- */
+  /* it[4] = [["词","释义"], ...]，只收录多词词组里的难点词 */
+  function brkHTML(it, compact) {
+    var bk = it[4] || [];
+    if (!bk.length) return '';
+    return '<div class="brk' + (compact ? ' compact' : '') + '">' +
+      bk.map(function (b) {
+        return '<span class="bp"><b>' + esc(b[0]) + '</b>' + esc(b[1]) + '</span>';
+      }).join('') + '</div>';
+  }
+
   /* ---------------- 渲染：词卡 ---------------- */
   function cardHTML(it) {
     var cn = it[0], en = it[1], ex = it[2] || '', yr = it[3] || '';
@@ -144,6 +155,7 @@
       '</span></div>' +
       '<div class="en">' + esc(en) + '</div>' +
       (ex ? '<div class="ex">' + esc(ex) + '</div>' : '') +
+      brkHTML(it, true) +
       (nt ? '<div class="note-line clip">' + esc(nt) + '</div>' : '') +
       '</article>';
   }
@@ -211,7 +223,7 @@
   }
 
   /* ---------------- 笔记编辑器 ---------------- */
-  function openNote(k, cn, en) {
+  function openNote(k, cn, en, onClose) {
     var m = $('#modal');
     if (!m) return;
     m.innerHTML = '<div class="qbox">' +
@@ -241,7 +253,11 @@
       if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); doSave(); }
     });
 
-    function close() { m.classList.remove('open'); document.body.style.overflow = ''; }
+    function close() {
+      m.classList.remove('open');
+      document.body.style.overflow = '';
+      if (typeof onClose === 'function') onClose();
+    }
     function doSave() {
       var v = ta.value.trim();
       if (v) notes[k] = v; else delete notes[k];
@@ -291,13 +307,27 @@
       '</div>';
     }
 
-    var favHTML = favKeys.length
-      ? '<div class="mlist">' + favKeys.map(function (k) { return row(k, 'fav'); }).join('') + '</div>'
-      : '<div class="empty"><b>还没有收藏</b>在词条卡片右上角点 ☆ 就能收藏，方便集中复习。</div>';
+    /* 工具条常驻：空的时候置灰，让用户知道有这两个功能 */
+    var favTools = '<div class="mtools">' +
+      (favKeys.length
+        ? '<button class="btn primary" id="favQuiz">拼写测试 · ' + favKeys.length + ' 词</button>' +
+          '<a class="btn" href="drill.html?favs=1">逐个刷收藏 →</a>'
+        : '<button class="btn primary" id="favQuiz" disabled>拼写测试</button>' +
+          '<span class="btn" aria-disabled="true" style="opacity:.5;cursor:default">逐个刷收藏</span>') +
+      '</div>';
+    var noteTools = '<div class="mtools">' +
+      (noteKeys.length
+        ? '<a class="btn" href="drill.html?notes=1">逐个刷有笔记的词 →</a>'
+        : '<span class="btn" aria-disabled="true" style="opacity:.5;cursor:default">对照笔记刷词</span>') +
+      '</div>';
 
-    var noteHTML = noteKeys.length
+    var favHTML = favTools + (favKeys.length
+      ? '<div class="mlist">' + favKeys.map(function (k) { return row(k, 'fav'); }).join('') + '</div>'
+      : '<div class="empty"><b>还没有收藏</b>在词条卡片右上角点 ☆ 就能收藏，方便集中复习。</div>');
+
+    var noteHTML = noteTools + (noteKeys.length
       ? '<div class="mlist">' + noteKeys.map(function (k) { return row(k, 'note'); }).join('') + '</div>'
-      : '<div class="empty"><b>还没有笔记</b>在词条卡片上点 ✎，写下易错点、搭配或自己造的句子。</div>';
+      : '<div class="empty"><b>还没有笔记</b>在词条卡片上点 ✎，写下易错点、搭配或自己造的句子。</div>');
 
     var memo = '';
     try { memo = localStorage.getItem(MEMO_KEY) || ''; } catch (e) {}
@@ -334,6 +364,14 @@
         });
       };
     });
+
+    /* 收藏夹拼写测试 */
+    var fq = $('#favQuiz');
+    if (fq) {
+      fq.onclick = function () {
+        startQuiz(favKeys.map(function (k) { return INDEX[k].it; }), '收藏夹 · 拼写');
+      };
+    }
 
     /* 列表操作 */
     $$('.mitem', host).forEach(function (el) {
@@ -373,7 +411,9 @@
       total += g.items.length;
       html += '<div class="grp" id="g' + gi + '"><div class="grp-h">' +
         '<h3>' + esc(g.name) + '</h3><span class="n">' + g.items.length + ' 条</span>' +
-        '<button class="gq" data-g="' + gi + '">测这组</button></div>' +
+        '<button class="gq" data-g="' + gi + '">测这组</button>' +
+        '<a class="gq drill" href="drill.html?unit=' + esc(unit.id) + '&g=' + gi + '">刷这组</a>' +
+        '</div>' +
         '<div class="cards">' + g.items.map(function (it) { return cardHTML(it); }).join('') + '</div></div>';
     });
     host.innerHTML = html;
@@ -610,6 +650,7 @@
       ['forecast', '12', '12 月预测专题', '9 个方向'],
       ['plan', '13', '真题年表与计划', '2013—2026'],
       ['quiz', '14', '跨单元混合测验', '随机抽题 · 可选范围'],
+      ['drill', '15', '逐个刷词', '一次一个 · 先想再翻'],
       ['mine', '★', '我的收藏与笔记', '收藏夹 · 笔记本']
     ];
     cards = cards.concat(tools.map(function (t) {
@@ -657,10 +698,30 @@
   /* ---------------- 动词页 ---------------- */
   function renderVerbs() {
     var tb = $('#vtBody');
-    if (!tb) return;
-    tb.innerHTML = (D.verbs || []).map(function (v) {
-      return '<tr><td>' + esc(v[0]) + '</td><td>' + esc(v[1]) + '</td><td>' + esc(v[2]) + '</td></tr>';
-    }).join('');
+    if (tb) {
+      tb.innerHTML = (D.verbs || []).map(function (v) {
+        return '<tr><td>' + esc(v[0]) + '</td><td>' + esc(v[1]) + '</td><td>' + esc(v[2]) + '</td></tr>';
+      }).join('');
+    }
+
+    /* 按主体分类 */
+    var vg = $('#vgBox');
+    if (vg) {
+      vg.innerHTML = (D.verbGroups || []).map(function (g) {
+        return '<div class="vgrp">' +
+          '<div class="vgrp-h"><h3>' + esc(g.name) + '</h3>' +
+            '<span class="ven">' + esc(g.en) + '</span>' +
+            '<span class="n">' + g.items.length + ' 条</span></div>' +
+          '<p class="vdesc">' + esc(g.desc) + '</p>' +
+          '<table class="vt"><thead><tr><th>中文</th><th>英文搭配</th><th>例句</th></tr></thead><tbody>' +
+            g.items.map(function (v) {
+              return '<tr><td class="cn">' + esc(v[0]) + '</td>' +
+                '<td class="en">' + esc(v[1]) + '</td>' +
+                '<td class="ex">' + esc(v[2]) + '</td></tr>';
+            }).join('') +
+          '</tbody></table></div>';
+      }).join('');
+    }
   }
 
   /* ---------------- 句式页 ---------------- */
@@ -786,6 +847,221 @@
     draw();
   }
 
+  /* ---------------- 刷词页 ---------------- */
+  function qs() {
+    var q = {};
+    try {
+      (location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) {
+        if (!kv) return;
+        var p = kv.split('=');
+        q[decodeURIComponent(p[0])] = decodeURIComponent(p[1] || '');
+      });
+    } catch (e) {}
+    return q;
+  }
+
+  function buildDrill() {
+    var q = qs();
+    var list = [], title = '刷词', sub = '', key = 'all';
+
+    if (q.favs) {
+      key = 'favs';
+      Object.keys(favs).forEach(function (k) {
+        if (favs[k] && INDEX[k]) list.push({ it: INDEX[k].it, u: INDEX[k].u, g: '' });
+      });
+      title = '刷收藏';
+      sub = '收藏夹 · ' + list.length + ' 条';
+    } else if (q.notes) {
+      key = 'notes';
+      Object.keys(notes).forEach(function (k) {
+        if (notes[k] && notes[k].trim() && INDEX[k]) list.push({ it: INDEX[k].it, u: INDEX[k].u, g: '' });
+      });
+      title = '刷笔记';
+      sub = '笔记本 · ' + list.length + ' 条';
+    } else if (q.unit) {
+      var u = UNITS.filter(function (x) { return x.id === q.unit; })[0];
+      if (u) {
+        key = 'u:' + u.id;
+        if (q.g !== undefined && q.g !== '') {
+          var gi = parseInt(q.g, 10);
+          var g = u.groups[gi];
+          if (g) {
+            key += ':g' + gi;
+            g.items.forEach(function (it) { list.push({ it: it, u: u, g: g.name }); });
+            title = g.name;
+            sub = u.title + ' · ' + list.length + ' 条';
+          }
+        } else {
+          u.groups.forEach(function (gg) {
+            gg.items.forEach(function (it) { list.push({ it: it, u: u, g: gg.name }); });
+          });
+          title = u.title;
+          sub = '单元 ' + u.no + ' · ' + u.groups.length + ' 组 · ' + list.length + ' 条';
+        }
+      }
+    } else {
+      /* 没带参数：全库兜底 */
+      key = 'all';
+      UNITS.forEach(function (u) {
+        u.groups.forEach(function (g) {
+          g.items.forEach(function (it) { list.push({ it: it, u: u, g: g.name }); });
+        });
+      });
+      title = '全库刷词';
+      sub = '9 个单元 · ' + list.length + ' 条 · 建议按单元刷更有针对性';
+    }
+    return { list: list, title: title, sub: sub, key: key };
+  }
+
+  function renderDrill() {
+    var host = $('#drill');
+    if (!host) return;
+    var src = buildDrill();
+
+    if (!src.list.length) {
+      host.innerHTML = '<div class="empty"><b>这里还没有词条</b>' +
+        '收藏夹是空的，或者这个单元还没内容。先回目录挑一个单元。</div>';
+      return;
+    }
+
+    var sbt = $('#dSub');
+    if (sbt) sbt.textContent = src.sub;
+    try { document.title = src.title + ' · 逐个刷词 · CET-6 翻译词库'; } catch (e) {}
+
+    var POS_KEY = 'cet6.drill.pos.' + src.key;
+    var list = src.list;
+    var order = list.map(function (x, i) { return i; });
+    var pos = 0, flipped = false, onlyTodo = false;
+
+    try {
+      var saved = parseInt(localStorage.getItem(POS_KEY) || '0', 10);
+      if (saved > 0 && saved < order.length) pos = saved;
+    } catch (e) {}
+
+    function savePos() { try { localStorage.setItem(POS_KEY, String(pos)); } catch (e) {} }
+    function cur() { return list[order[pos]]; }
+
+    function rebuildOrder() {
+      var keepKey = order[pos] !== undefined ? list[order[pos]].it[0] + '|' + list[order[pos]].it[1] : null;
+      order = [];
+      list.forEach(function (x, i) {
+        if (onlyTodo && done[kOf(x.it)]) return;
+        order.push(i);
+      });
+      if (!order.length) { onlyTodo = false; order = list.map(function (x, i) { return i; }); }
+      pos = 0;
+      if (keepKey) {
+        var f = order.filter(function (i) { return list[i].it[0] + '|' + list[i].it[1] === keepKey; })[0];
+        if (f !== undefined) pos = order.indexOf(f);
+      }
+    }
+
+    function doneCount() {
+      var n = 0;
+      list.forEach(function (x) { if (done[kOf(x.it)]) n++; });
+      return n;
+    }
+
+    function draw() {
+      var c = cur();
+      if (!c) return;
+      var it = c.it;
+      var k = kOf(it);
+      var fav = !!favs[k];
+      var dn = !!done[k];
+      var nt = (notes[k] || '').trim();
+      var pct = Math.round((pos + 1) / order.length * 100);
+
+      host.innerHTML =
+        '<div class="dprog"><i style="width:' + pct + '%"></i></div>' +
+        '<div class="dbar">' +
+          '<span class="dn"><b>' + (pos + 1) + '</b> / ' + order.length + '</span>' +
+          '<span class="ds">已掌握 ' + doneCount() + ' / ' + list.length + '</span>' +
+        '</div>' +
+        '<article class="dcard' + (dn ? ' done' : '') + '">' +
+          '<div class="dcard-h">' +
+            '<span class="dtag">' + esc(c.u.no ? '单元 ' + c.u.no : '收藏') +
+              (c.g ? ' · ' + esc(c.g) : '') + '</span>' +
+            (it[3] ? '<span class="dyr">' + esc(it[3]) + '</span>' : '') +
+          '</div>' +
+          '<div class="dcn">' + esc(it[0]) + '</div>' +
+          '<div class="dreveal' + (flipped ? ' on' : '') + '">' +
+            '<div class="den">' + esc(it[1]) + '</div>' +
+            (it[2] ? '<div class="dex">' + esc(it[2]) + '</div>' : '') +
+            brkHTML(it) +
+            (nt ? '<div class="dnote">✎ ' + esc(nt) + '</div>' : '') +
+          '</div>' +
+          (flipped ? '' : '<div class="dmask" id="dMask">先想一下，再点「显示答案」</div>') +
+        '</article>' +
+        '<div class="dact">' +
+          '<button class="btn" id="dPrev"' + (pos === 0 ? ' disabled' : '') + '>← 上一个</button>' +
+          '<button class="btn primary" id="dFlip">' + (flipped ? '遮住答案' : '显示答案') + '</button>' +
+          '<button class="btn" id="dNext"' + (pos >= order.length - 1 ? ' disabled' : '') + '>下一个 →</button>' +
+        '</div>' +
+        '<div class="dtools">' +
+          '<button class="dbtn' + (fav ? ' on' : '') + '" id="dFav">' + (fav ? '★ 已收藏' : '☆ 收藏') + '</button>' +
+          '<button class="dbtn' + (nt ? ' on' : '') + '" id="dNote">✎ 笔记</button>' +
+          '<button class="dbtn' + (dn ? ' on' : '') + '" id="dDone">' + (dn ? '✓ 已掌握' : '标记已掌握') + '</button>' +
+          '<button class="dbtn' + (onlyTodo ? ' on' : '') + '" id="dTodo">只看未掌握</button>' +
+          '<button class="dbtn" id="dShuffle">随机顺序</button>' +
+        '</div>' +
+        '<div class="dtip">键盘：← → 切换 · 空格 显示答案 · Enter 标记已掌握 · F 收藏 · N 笔记</div>';
+
+      var mask = $('#dMask');
+      if (mask) mask.onclick = function () { flipped = true; draw(); };
+      $('#dPrev').onclick = function () { go(-1); };
+      $('#dNext').onclick = function () { go(1); };
+      $('#dFlip').onclick = function () { flipped = !flipped; draw(); };
+      $('#dFav').onclick = function () {
+        if (favs[k]) delete favs[k]; else favs[k] = 1;
+        saveFavs(); draw();
+      };
+      $('#dNote').onclick = function () { openNote(k, it[0], it[1], draw); };
+      $('#dDone').onclick = function () {
+        if (done[k]) delete done[k]; else done[k] = 1;
+        saveDone(); draw();
+      };
+      $('#dTodo').onclick = function () { onlyTodo = !onlyTodo; rebuildOrder(); flipped = false; draw(); };
+      $('#dShuffle').onclick = function () {
+        for (var i = order.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = order[i]; order[i] = order[j]; order[j] = t;
+        }
+        pos = 0; flipped = false; savePos(); draw();
+      };
+    }
+
+    function go(step) {
+      var n = pos + step;
+      if (n < 0 || n >= order.length) return;
+      pos = n; flipped = false; savePos(); draw();
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if ($('#modal') && $('#modal').classList.contains('open')) return;
+      var tag = (e.target && e.target.tagName) || '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      else if (e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); flipped = !flipped; draw(); }
+      else if (e.key === 'Enter') {
+        e.preventDefault();
+        var k = kOf(cur().it);
+        if (done[k]) delete done[k]; else done[k] = 1;
+        saveDone(); go(1);
+      } else if (e.key === 'f' || e.key === 'F') {
+        var k2 = kOf(cur().it);
+        if (favs[k2]) delete favs[k2]; else favs[k2] = 1;
+        saveFavs(); draw();
+      } else if (e.key === 'n' || e.key === 'N') {
+        var c = cur();
+        openNote(kOf(c.it), c.it[0], c.it[1], draw);
+      }
+    });
+
+    draw();
+  }
+
   /* ---------------- 返回顶部 ---------------- */
   function initTop() {
     var b = $('#totop');
@@ -814,6 +1090,7 @@
     if (page === 'plan') renderPlan();
     if (page === 'quiz') renderQuizPage();
     if (page === 'mine') renderMine();
+    if (page === 'drill') renderDrill();
 
     /* ESC 关闭弹窗 */
     document.addEventListener('keydown', function (e) {
