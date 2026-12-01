@@ -690,10 +690,14 @@
       var n = 0;
       u.groups.forEach(function (g) { n += g.items.length; });
       total += n;
-      var isAff = u.id === 'affairs';
-      return '<a href="' + (isAff ? 'affairs.html' : 'unit-' + u.no + '.html') + '"><div class="num">' + u.no + '</div>' +
-        '<div class="nm">' + esc(isAff ? '时政热点专题' : u.title) + '</div>' +
-        '<div class="ct">' + (isAff ? ((D.affairsTopics || []).length) + ' 个热点 · ' : n + ' 条 · ') + esc(u.en) + '</div>' +
+      var isAff = u.id === 'affairs', isFolk = u.id === 'folk';
+      var href = isAff ? 'affairs.html' : (isFolk ? 'folkways.html' : 'unit-' + u.no + '.html');
+      var nm = isAff ? '时政热点专题' : (isFolk ? '传统民俗专题' : u.title);
+      var ct = isAff ? ((D.affairsTopics || []).length) + ' 个热点 · '
+        : (isFolk ? ((D.folkTopics || []).length) + ' 个专题 · ' : n + ' 条 · ');
+      return '<a href="' + href + '"><div class="num">' + u.no + '</div>' +
+        '<div class="nm">' + esc(nm) + '</div>' +
+        '<div class="ct">' + ct + esc(u.en) + '</div>' +
         '<span class="pg">进入 →</span></a>';
     });
     var tools = [
@@ -1329,6 +1333,114 @@
     };
   }
 
+  /* ---------------- 传统民俗专题 ---------------- */
+  var FOLK = D.folkTopics || [];
+  var FOLKUNIT = UNITS.filter(function (u) { return u.id === 'folk'; })[0];
+
+  /* 按中文名在全库找词条，用于把已有相关词关联进专题 */
+  function findByCN(cn) {
+    var hit = null;
+    UNITS.forEach(function (u) {
+      u.groups.forEach(function (g) {
+        g.items.forEach(function (it) { if (it[0] === cn && !hit) hit = it; });
+      });
+    });
+    return hit;
+  }
+  function folkItems(t) {
+    var list = [], seen = {};
+    if (FOLKUNIT && t.group) {
+      var g = FOLKUNIT.groups.filter(function (x) { return x.name === t.group; })[0];
+      if (g) g.items.forEach(function (it) { if (!seen[it[0]]) { seen[it[0]] = 1; list.push(it); } });
+    }
+    (t.linked || []).forEach(function (cn) {
+      var it = findByCN(cn);
+      if (it && !seen[cn]) { seen[cn] = 1; list.push(it); }
+    });
+    return list;
+  }
+  function folkGI(t) {
+    var gi = -1;
+    if (FOLKUNIT) FOLKUNIT.groups.forEach(function (g, i) { if (g.name === t.group) gi = i; });
+    return gi;
+  }
+
+  function renderFolkways() {
+    var box = $('#folkList');
+    if (!box) return;
+    box.innerHTML = '<div class="affairs-grid">' + FOLK.map(function (t) {
+      return '<a class="affairs-card" href="folktopic.html?t=' + encodeURIComponent(t.id) + '">' +
+        '<div class="af-top"><span class="af-no">' + esc(t.no) + '</span>' +
+        '<span class="af-tag">' + esc(t.tag) + '</span></div>' +
+        '<h3>' + esc(t.title) + '</h3><div class="af-en">' + esc(t.en) + '</div>' +
+        '<p>' + esc(t.desc) + '</p>' +
+        '<div class="af-meta"><span>' + esc(t.year) + '</span><span>' + folkItems(t).length + ' 条词条</span></div>' +
+        '<div class="af-bg">' + esc(t.bg[0]) + '</div>' +
+        '<span class="af-go">进入专题 →</span></a>';
+    }).join('') + '</div>';
+    var r = $('#folkRandom');
+    if (r) r.onclick = function () {
+      var t = FOLK[Math.floor(Math.random() * FOLK.length)];
+      if (t) location.href = 'folktopic.html?t=' + encodeURIComponent(t.id);
+    };
+  }
+
+  function renderFolktopic() {
+    var t = null, id = '';
+    try { id = new URLSearchParams(location.search).get('t') || ''; } catch (e) {}
+    t = FOLK.filter(function (x) { return x.id === id; })[0] || FOLK[0];
+    if (!t || !FOLKUNIT) return;
+    try { document.title = t.title + ' · 传统民俗专题 · CET-6 翻译词库'; } catch (e) {}
+
+    var items = folkItems(t), gi = folkGI(t);
+    var noEl = $('#tpNo'), tiEl = $('#tpTitle'), enEl = $('#tpEn'), deEl = $('#tpDesc');
+    if (noEl) noEl.textContent = '民俗 ' + t.no;
+    if (tiEl) tiEl.textContent = t.title;
+    if (enEl) enEl.textContent = t.en;
+    if (deEl) deEl.textContent = t.desc;
+
+    var acts = $('#tpActs');
+    if (acts) {
+      var g = FOLKUNIT.groups[gi];
+      acts.innerHTML = (g && gi >= 0 ? '<a class="btn primary" href="drill.html?unit=folk&g=' + gi + '">逐个刷词 ' + g.items.length + ' 条</a>' : '') +
+        '<button class="btn" id="tpQuiz">拼写测试 · 随机 20</button>' +
+        '<button class="btn" id="tpMask">遮住英文自测</button>' +
+        '<a class="btn" href="folkways.html">全部民俗专题 →</a>' +
+        '<span class="btn ghost" id="progress" data-total="0">已掌握 0 / 0</span>';
+    }
+
+    var bg = $('#topicBg');
+    if (bg) {
+      bg.innerHTML = '<div class="tp-box"><h2>民俗速览</h2><ol class="tp-bg">' +
+        t.bg.map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') +
+        '</ol><div class="tp-src">表述依据：' + esc(t.src) + '</div></div>';
+    }
+
+    var words = $('#topicWords');
+    if (words) {
+      words.innerHTML = '<h2 class="tp-h">核心词条 <span>' + items.length + ' 条（含已有相关词）</span></h2>' +
+        '<div class="cards" id="tpCards">' + items.map(function (it) { return cardHTML(it); }).join('') + '</div>';
+      bindCards($('#tpCards'));
+    }
+
+    var ex = $('#topicExams');
+    if (ex) {
+      ex.innerHTML = '<h2 class="tp-h">真题线索</h2><div class="tp-exams">' +
+        t.exams.map(function (x) { return '<a href="exam.html">' + esc(x) + '</a>'; }).join('') +
+        '</div><p class="tp-tip">点开后到真题汇总页按年份筛选练习。</p>';
+    }
+
+    var box = $('#progress');
+    if (box) { box.setAttribute('data-total', items.length); updateProgress(); }
+    var qb = $('#tpQuiz');
+    if (qb) qb.onclick = function () { startQuiz(pick(items, 20), t.title); };
+    var mb = $('#tpMask');
+    if (mb) mb.onclick = function () {
+      document.body.classList.toggle('quiz');
+      mb.classList.toggle('primary');
+    };
+  }
+
   /* ---------------- 返回上一页 ----------------
      从站内跳进来的，退回上一页；直接打开或站外来的，回目录。 */
   function initBack() {
@@ -1381,6 +1493,8 @@
     if (page === 'exam') renderExam();
     if (page === 'affairs') renderAffairs();
     if (page === 'topic') renderTopic();
+    if (page === 'folkways') renderFolkways();
+    if (page === 'folktopic') renderFolktopic();
 
     /* ESC 关闭弹窗 */
     document.addEventListener('keydown', function (e) {
