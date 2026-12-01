@@ -6964,6 +6964,719 @@ window.CET6 = {
      ]
     }
    ]
+  },
+  {
+   "id": "affairs",
+   "no": "10",
+   "title": "时政热点与自贸港",
+   "en": "Current Affairs",
+   "sub": "2025—2026 国内热点：海南自贸港全岛封关、两会热词、新质生产力、区域协调。专有表述以中国译协、外交部公开译法为准，年份标签表示话题热度。",
+   "groups": [
+    {
+     "name": "海南自贸港",
+     "en": "Hainan Free Trade Port",
+     "desc": "2025 年 12 月 18 日全岛封关运作后的核心表述。「海南自由贸易港」与「全岛封关运作」采用中国译协 2025 年研讨确定的译法。",
+     "items": [
+      [
+       "海南自由贸易港",
+       "Hainan Free Trade Port",
+       "Hainan Free Trade Port is China’s largest special economic zone.",
+       "",
+       [
+        [
+         "Free Trade Port",
+         "自由贸易港（官方译法，不用 Free Trade Island）"
+        ]
+       ]
+      ],
+      [
+       "全岛封关运作",
+       "island-wide special customs operations",
+       "Island-wide special customs operations started on December 18, 2025.",
+       "",
+       [
+        [
+         "island-wide",
+         "adj. 全岛范围的"
+        ],
+        [
+         "customs",
+         "n. 海关"
+        ]
+       ]
+      ],
+      [
+       "封关",
+       "customs closure",
+       "Customs closure marks a new stage of the port’s development.",
+       "",
+       [
+        [
+         "closure",
+         "n. 封闭；关闭"
+        ]
+       ]
+      ],
+      [
+       "一线放开、二线管住、岛内自由",
+       "opening up at the first line, control at the second line, and free flow within the island",
+       "The policy follows the principle of opening up at the first line, control at the second line, and free flow within the island.",
+       "",
+       [
+        [
+         "first line",
+         "一线（海关监管用语）"
+        ],
+        [
+         "second line",
+         "二线（海关监管用语）"
+        ]
+       ]
+      ],
+      [
+       "零关税",
+       "zero tariff",
+       "Zero-tariff policies cover more than 6,600 tax items.",
+       "",
+       [
+        [
+         "tariff",
+         "n. 关税"
+        ]
+       ]
+      ],
+      [
+       "跨境服务贸易负面清单",
+       "negative list for cross-border trade in services",
+       "Hainan released China’s first negative list for cross-border trade in services.",
+       "",
+       [
+        [
+         "negative list",
+         "负面清单"
+        ],
+        [
+         "cross-border",
+         "adj. 跨境的"
+        ]
+       ]
+      ],
+      [
+       "离岛免税",
+       "duty-free shopping on the island",
+       "Duty-free shopping on the island has boosted tourism spending.",
+       "",
+       [
+        [
+         "duty-free",
+         "adj. 免税的"
+        ]
+       ]
+      ],
+      [
+       "洋浦港",
+       "Yangpu Port",
+       "Yangpu Port is a key hub of Hainan Free Trade Port.",
+       "",
+       [
+        [
+         "hub",
+         "n. 枢纽"
+        ]
+       ]
+      ],
+      [
+       "博鳌亚洲论坛",
+       "the Boao Forum for Asia",
+       "The Boao Forum for Asia is held in Hainan every year.",
+       ""
+      ],
+      [
+       "文昌航天发射场",
+       "Wenchang Space Launch Site",
+       "Wenchang Space Launch Site is located on the island.",
+       "",
+       [
+        [
+         "launch site",
+         "发射场"
+        ]
+       ]
+      ],
+      [
+       "制度型开放",
+       "institutional opening-up",
+       "Institutional opening-up focuses on aligning with international rules.",
+       "",
+       [
+        [
+         "institutional",
+         "adj. 制度层面的"
+        ],
+        [
+         "align with",
+         "与……接轨"
+        ]
+       ]
+      ],
+      [
+       "高水平对外开放",
+       "high-standard opening up",
+       "Hainan is piloting high-standard opening up.",
+       "",
+       [
+        [
+         "high-standard",
+         "adj. 高标准的"
+        ]
+       ]
+      ],
+      [
+       "自由贸易试验区",
+       "pilot free trade zone",
+       "Pilot free trade zones have tested many reform measures.",
+       "",
+       [
+        [
+         "pilot",
+         "adj. 试点的"
+        ]
+       ]
+      ],
+      [
+       "企业所得税优惠",
+       "preferential corporate income tax rates",
+       "Eligible companies enjoy preferential corporate income tax rates.",
+       "",
+       [
+        [
+         "preferential",
+         "adj. 优惠的"
+        ],
+        [
+         "eligible",
+         "adj. 符合条件的"
+        ]
+       ]
+      ],
+      [
+       "人才引进",
+       "talent introduction",
+       "The port has rolled out policies for talent introduction.",
+       "",
+       [
+        [
+         "roll out",
+         "推出（政策）"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "2026 两会热词",
+     "en": "Two Sessions 2026",
+     "desc": "中国译协 2026 年全国两会热词研讨会成果。注意低空经济、具身智能等新词用定译，不要自造。",
+     "items": [
+      [
+       "智能经济新形态",
+       "the new smart economy",
+       "China is developing the new smart economy.",
+       "",
+       [
+        [
+         "smart economy",
+         "智能经济"
+        ]
+       ]
+      ],
+      [
+       "投资于人",
+       "invest in people / invest in human capital",
+       "Public spending should invest in people rather than only in infrastructure.",
+       "",
+       [
+        [
+         "human capital",
+         "人力资本"
+        ]
+       ]
+      ],
+      [
+       "新兴支柱产业",
+       "emerging pillar industries",
+       "Emerging pillar industries are supported by targeted policies.",
+       "",
+       [
+        [
+         "pillar",
+         "n. 支柱"
+        ],
+        [
+         "emerging",
+         "adj. 新兴的"
+        ]
+       ]
+      ],
+      [
+       "世界级科技创新策源地",
+       "world-class innovation hubs",
+       "The city aims to build world-class innovation hubs.",
+       "",
+       [
+        [
+         "hub",
+         "n. 枢纽；策源地"
+        ]
+       ]
+      ],
+      [
+       "春秋假",
+       "spring and autumn breaks",
+       "Spring and autumn breaks give students more time to travel.",
+       "",
+       [
+        [
+         "break",
+         "n. 假期"
+        ]
+       ]
+      ],
+      [
+       "带薪错峰休假",
+       "staggered paid leave",
+       "Staggered paid leave helps ease pressure on tourist sites.",
+       "",
+       [
+        [
+         "staggered",
+         "adj. 错峰的；错开的"
+        ],
+        [
+         "paid leave",
+         "带薪休假"
+        ]
+       ]
+      ],
+      [
+       "城乡居民增收计划",
+       "an income growth plan for urban and rural residents",
+       "An income growth plan for urban and rural residents was announced.",
+       "",
+       [
+        [
+         "urban and rural",
+         "城乡的"
+        ]
+       ]
+      ],
+      [
+       "生育友好型社会",
+       "a childbirth-friendly society",
+       "Building a childbirth-friendly society requires better childcare services.",
+       "",
+       [
+        [
+         "-friendly",
+         "后缀：友好型的"
+        ]
+       ]
+      ],
+      [
+       "消费品以旧换新",
+       "consumer goods trade-in programs",
+       "Consumer goods trade-in programs have boosted household spending.",
+       "",
+       [
+        [
+         "trade-in",
+         "n. 以旧换新"
+        ]
+       ]
+      ],
+      [
+       "整治内卷式竞争",
+       "curb involution / address excessive internal competition",
+       "Regulators are moving to curb involution in key industries.",
+       "",
+       [
+        [
+         "curb",
+         "v. 抑制；遏制"
+        ],
+        [
+         "involution",
+         "n. 内卷（音译 + 意译并用）"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "国家战略与新理念",
+     "en": "National Strategy",
+     "desc": "中国式现代化、新质生产力、双碳目标等高频宏观表述，几乎每年都会换角度进入翻译题。",
+     "items": [
+      [
+       "新质生产力",
+       "new quality productive forces",
+       "New quality productive forces are driven by innovation.",
+       "",
+       [
+        [
+         "productive forces",
+         "生产力"
+        ]
+       ]
+      ],
+      [
+       "中国式现代化",
+       "Chinese path to modernization",
+       "Chinese path to modernization benefits people across the country.",
+       "",
+       [
+        [
+         "modernization",
+         "n. 现代化"
+        ]
+       ]
+      ],
+      [
+       "双碳目标",
+       "dual carbon goals / carbon peaking and carbon neutrality goals",
+       "China has set dual carbon goals for 2030 and 2060.",
+       "",
+       [
+        [
+         "carbon neutrality",
+         "碳中和"
+        ],
+        [
+         "peak",
+         "v. 达到峰值"
+        ]
+       ]
+      ],
+      [
+       "全国统一大市场",
+       "a unified national market",
+       "A unified national market helps the free flow of resources.",
+       "",
+       [
+        [
+         "unified",
+         "adj. 统一的"
+        ]
+       ]
+      ],
+      [
+       "人类命运共同体",
+       "a community with a shared future for mankind",
+       "China advocates building a community with a shared future for mankind.",
+       "",
+       [
+        [
+         "mankind",
+         "n. 人类"
+        ]
+       ]
+      ],
+      [
+       "三大全球倡议",
+       "the Global Development, Security and Civilization Initiatives",
+       "The three global initiatives offer public goods to the world.",
+       "",
+       [
+        [
+         "initiative",
+         "n. 倡议"
+        ]
+       ]
+      ],
+      [
+       "共商共建共享",
+       "extensive consultation, joint contribution and shared benefits",
+       "International cooperation should follow the principle of extensive consultation, joint contribution and shared benefits.",
+       "",
+       [
+        [
+         "consultation",
+         "n. 协商"
+        ],
+        [
+         "contribution",
+         "n. 贡献"
+        ]
+       ]
+      ],
+      [
+       "新三样",
+       "the \"new trio\"",
+       "The \"new trio\" — electric vehicles, lithium-ion batteries and photovoltaic products — drives exports.",
+       "",
+       [
+        [
+         "trio",
+         "n. 三件套；三重奏"
+        ]
+       ]
+      ],
+      [
+       "未来产业",
+       "future industries",
+       "Future industries include quantum technology and bio-manufacturing.",
+       "",
+       [
+        [
+         "quantum",
+         "adj. 量子的"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "科技与产业",
+     "en": "Tech & Industry",
+     "desc": "「人工智能+」、新三样、战略性新兴产业等，常与数字经济、乡村振兴捆绑出题。",
+     "items": [
+      [
+       "人工智能+",
+       "the \"AI Plus\" initiative",
+       "The \"AI Plus\" initiative promotes the use of AI across industries.",
+       "",
+       [
+        [
+         "AI Plus",
+         "人工智能+（官方写法）"
+        ]
+       ]
+      ],
+      [
+       "战略性新兴产业",
+       "strategic emerging industries",
+       "Strategic emerging industries receive strong policy support.",
+       "",
+       [
+        [
+         "strategic",
+         "adj. 战略性的"
+        ]
+       ]
+      ],
+      [
+       "颠覆性技术",
+       "disruptive technologies",
+       "Disruptive technologies can reshape entire industries.",
+       "",
+       [
+        [
+         "disruptive",
+         "adj. 颠覆性的"
+        ]
+       ]
+      ],
+      [
+       "前沿技术",
+       "frontier technologies",
+       "Investment in frontier technologies has increased steadily.",
+       "",
+       [
+        [
+         "frontier",
+         "n. 前沿"
+        ]
+       ]
+      ],
+      [
+       "新型工业化",
+       "new industrialization",
+       "New industrialization integrates digital tools into manufacturing.",
+       "",
+       [
+        [
+         "industrialization",
+         "n. 工业化"
+        ]
+       ]
+      ],
+      [
+       "科技自立自强",
+       "self-reliance and strength in science and technology",
+       "Self-reliance and strength in science and technology is a national priority.",
+       "",
+       [
+        [
+         "self-reliance",
+         "n. 自立更生"
+        ],
+        [
+         "priority",
+         "n. 优先事项"
+        ]
+       ]
+      ],
+      [
+       "数字政府",
+       "digital government",
+       "Digital government makes public services more accessible.",
+       "",
+       [
+        [
+         "accessible",
+         "adj. 易获得的"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "区域协调发展",
+     "en": "Regional Development",
+     "desc": "长三角、京津冀、成渝等重大区域战略，注意一体化 / 协同发展的不同动词。",
+     "items": [
+      [
+       "长三角一体化",
+       "integrated development of the Yangtze River Delta",
+       "Integrated development of the Yangtze River Delta has boosted regional trade.",
+       "",
+       [
+        [
+         "integrated",
+         "adj. 一体化的"
+        ],
+        [
+         "delta",
+         "n. 三角洲"
+        ]
+       ]
+      ],
+      [
+       "京津冀协同发展",
+       "coordinated development of the Beijing-Tianjin-Hebei region",
+       "Coordinated development of the Beijing-Tianjin-Hebei region eases urban pressure.",
+       "",
+       [
+        [
+         "coordinated",
+         "adj. 协同的"
+        ]
+       ]
+      ],
+      [
+       "成渝地区双城经济圈",
+       "the Chengdu-Chongqing twin-city economic circle",
+       "The Chengdu-Chongqing twin-city economic circle links two major markets.",
+       "",
+       [
+        [
+         "twin-city",
+         "adj. 双城的"
+        ]
+       ]
+      ],
+      [
+       "市场化、法治化、国际化营商环境",
+       "a market-oriented, law-based and world-class business environment",
+       "The city is building a market-oriented, law-based and world-class business environment.",
+       "",
+       [
+        [
+         "market-oriented",
+         "adj. 市场化的"
+        ],
+        [
+         "law-based",
+         "adj. 法治化的"
+        ]
+       ]
+      ],
+      [
+       "区域协调发展",
+       "coordinated regional development",
+       "Coordinated regional development narrows the gap between regions.",
+       "",
+       [
+        [
+         "narrow the gap",
+         "缩小差距"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "民生与社会治理",
+     "en": "Livelihood",
+     "desc": "银发经济、就业优先、基层治理等民生话题，与单元 07 / 09 互为补充。",
+     "items": [
+      [
+       "就业优先政策",
+       "employment-first policies",
+       "Employment-first policies are central to economic planning.",
+       "",
+       [
+        [
+         "employment-first",
+         "adj. 就业优先的"
+        ]
+       ]
+      ],
+      [
+       "生育支持政策",
+       "birth support policies",
+       "Birth support policies include subsidized childcare.",
+       "",
+       [
+        [
+         "subsidized",
+         "adj. 有补贴的"
+        ]
+       ]
+      ],
+      [
+       "教育强国",
+       "a strong education system",
+       "Building a strong education system takes sustained investment.",
+       "",
+       [
+        [
+         "sustained",
+         "adj. 持续的"
+        ]
+       ]
+      ],
+      [
+       "基本公共服务均等化",
+       "equal access to basic public services",
+       "Equal access to basic public services improves rural life.",
+       "",
+       [
+        [
+         "equal access",
+         "平等获取"
+        ]
+       ]
+      ],
+      [
+       "基层治理",
+       "grassroots governance",
+       "Grassroots governance relies on community participation.",
+       "",
+       [
+        [
+         "grassroots",
+         "n. 基层"
+        ],
+        [
+         "governance",
+         "n. 治理"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
   }
  ],
  "verbs": [
@@ -7849,5 +8562,246 @@ window.CET6 = {
     ]
    ]
   }
- ]
+ ],
+ "exams": [
+  {
+   "id": "2026-06-1",
+   "year": "2026.06",
+   "set": "第一套",
+   "topic": "无人机",
+   "cat": "科技 · 产业",
+   "zh": "近年来，中国无人机产业迅猛发展，出口量位居全球首位。中国无人机凭借其出色的稳定性、高清成像能力和便捷的操作性，深受全球消费者的青睐，在民用领域得到了广泛应用。作为国家战略性新兴产业，无人机正逐步演变为智能助手，满足多样化场景的需求。在农村地区，无人机能够精准识别农作物病虫害，并高效喷洒农药。在城市，它们能够快速配送新鲜农产品。在不久的将来，无人机将在更多领域释放独特价值，为经济和社会进步注入新的动力。",
+   "en": "In recent years, China’s drone industry has grown rapidly, with its exports ranking first in the world. Thanks to their excellent stability, high-definition imaging and easy operation, Chinese drones are popular with consumers worldwide and widely used in civil applications. As a strategic emerging industry, drones are gradually becoming smart assistants that meet the needs of diverse scenarios. In rural areas, they can accurately identify crop diseases and pests and spray pesticides efficiently. In cities, they can deliver fresh farm produce quickly. In the near future, drones will unleash their unique value in more fields and inject fresh impetus into economic and social progress.",
+   "points": [
+    "export volume ranks first globally 出口量位居全球首位",
+    "strategic emerging industry 战略性新兴产业",
+    "identify crop diseases and pests 识别农作物病虫害",
+    "inject new impetus into 为……注入新动力"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2026-06-2",
+   "year": "2026.06",
+   "set": "第二套",
+   "topic": "电子商务",
+   "cat": "经济 · 乡村",
+   "zh": "电子商务的蓬勃发展正在深刻改变中国农村的面貌。随着互联网和物流网络迅速向农村地区延伸，越来越多的农村居民通过电子商务平台直接向城市消费者销售农产品。近年来，直播带货让城市消费者能够与卖家实时互动，成为推动农村发展的新途径。电子商务打破了城乡之间的信息壁垒，拓宽了农产品的销售渠道，帮助农村居民增加收入，改善生活。数字经济与乡村振兴的深度融合，为中国农村的发展注入了前所未有的活力。",
+   "en": "The booming e-commerce industry is profoundly transforming China’s countryside. As the internet and logistics networks rapidly extend into rural areas, more and more rural residents sell agricultural products directly to urban consumers through e-commerce platforms. In recent years, livestream shopping, which allows city consumers to interact with sellers in real time, has become a new way to boost rural development. E-commerce has broken down information barriers between urban and rural areas, widened sales channels for farm products, and helped rural residents increase their incomes and improve their lives. The deep integration of the digital economy and rural revitalization has injected unprecedented vitality into rural development in China.",
+   "points": [
+    "logistics network 物流网络",
+    "livestream shopping 直播带货",
+    "break down information barriers 打破信息壁垒",
+    "deep integration 深度融合"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2026-06-3",
+   "year": "2026.06",
+   "set": "第三套",
+   "topic": "科技医疗",
+   "cat": "科技 · 民生",
+   "zh": "科学技术的进步推动了我国医疗行业的快速发展。近年来，远程医疗技术使得优质医疗资源得以惠及更多患者。医疗专家可通过视频通话方式向偏远地区的患者提供咨询服务，并指导当地医生制定并实施治疗方案。人工智能辅助诊断系统帮助医生识别患者的早期症状，并提高诊断的准确性。电子健康记录的广泛采用使医生能够快速获取患者的病史信息，从而避免不必要的检查。在线医疗咨询平台极大地简化了患者的就医过程。技术与医疗的深度融合更好地满足了人们对健康的需求。",
+   "en": "Advances in science and technology have driven the rapid development of China’s healthcare sector. In recent years, telemedicine has made it possible for high-quality medical resources to benefit more patients. Medical experts can consult patients in remote areas via video calls and guide local doctors in designing and carrying out treatment plans. AI-assisted diagnostic systems help doctors identify early symptoms and improve diagnostic accuracy. The widespread use of electronic health records enables doctors to quickly access patients’ medical histories, thereby avoiding unnecessary tests. Online consultation platforms have greatly simplified the process of seeing a doctor. The deep integration of technology and healthcare better meets people’s health needs.",
+   "points": [
+    "telemedicine 远程医疗",
+    "AI-assisted diagnostic system 人工智能辅助诊断系统",
+    "electronic health records 电子健康记录",
+    "avoid unnecessary tests 避免不必要的检查"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2025-12-1",
+   "year": "2025.12",
+   "set": "第一套",
+   "topic": "尊老",
+   "cat": "文化 · 美德",
+   "zh": "尊老是中华民族的传统美德，深深植根于中国人的思想和行为中，是人们普遍遵守的行为规范和社会准则。在当今的中国，这种美德得到广泛传承。社会各界积极营造尊老助老的社会氛围。为老年人提供便利服务已成为社会共识，例如社区专门开设长者食堂，公共场所配置优先座位。政府还出台了一系列政策，为老年人的权益提供有力保障。尊老是社会和谐与发展的重要基石，有助于培育良好的社会氛围，推动整个社会文明进步。",
+   "en": "Respect for the elderly is a traditional virtue of the Chinese nation, deeply rooted in the thinking and conduct of its people, and a code of behavior widely observed in society. In today’s China, this virtue is being widely carried forward. All sectors of society are working to foster an atmosphere of respecting and assisting older people. Providing convenient services for them has become a social consensus: many communities have opened senior canteens, and priority seating is available in public places. The government has also introduced a series of policies to protect the rights and interests of the elderly. Respect for the elderly is a cornerstone of social harmony and development; it helps cultivate a healthy social atmosphere and advances the progress of society as a whole.",
+   "points": [
+    "deeply rooted in 深深植根于",
+    "senior canteens 长者食堂",
+    "priority seating 优先座位",
+    "cornerstone 基石"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2025-12-2",
+   "year": "2025.12",
+   "set": "第二套",
+   "topic": "节俭",
+   "cat": "文化 · 美德",
+   "zh": "节俭是中华民族的传统美德。在古代中国，生产率低，我们的祖先深知劳动成果来之不易，因此遵循节俭的理念。在物质极其丰富的今天，中国人仍然坚持节俭的生活方式，这体现了理性消费和尊重劳动的哲学。近年来，中国政府不断加大节约型社会建设力度，倡导\"清盘运动\"减少食物浪费，倡导简单低碳的生活方式，推进资源循环利用，反对过度消费。发展一个以保护为导向的社会，已切实推动了中国经济的高质量发展。",
+   "en": "Frugality is a traditional virtue of the Chinese nation. In ancient China, productivity was low and our ancestors understood how hard the fruits of labor were earned, so they followed the principle of thrift. Today, despite material abundance, Chinese people still adhere to a frugal lifestyle, which reflects a philosophy of rational consumption and respect for labor. In recent years, the Chinese government has intensified its efforts to build a resource-conserving society: it promotes the \"Clean Plate Campaign\" to reduce food waste, advocates a simple low-carbon lifestyle, advances resource recycling and opposes excessive consumption. Building a conservation-oriented society has effectively driven the high-quality development of China’s economy.",
+   "points": [
+    "frugality / thrift 节俭",
+    "Clean Plate Campaign 清盘运动",
+    "resource recycling 资源循环利用",
+    "excessive consumption 过度消费"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2025-06-1",
+   "year": "2025.06",
+   "set": "第一套",
+   "topic": "天宫空间站",
+   "cat": "科技 · 航天",
+   "zh": "天宫空间站（Tiangong Space Station）是中国太空实验室，拥有110多立方米使用空间，可驻留三名宇航员，在距地球表面400—450公里的轨道上运行。天宫空间站已实施180多个科学研究与应用项目，涉及空间生命科学、太空医学、空间材料科学等领域。天宫空间站的研究成果在我国得到了广泛应用，产生了显著的经济效益。例如太空育种创造的直接经济效益高达数千亿元。这不仅标志中国在航天技术上取得了巨大进步，也表明中国为全球的太空研究和应用做出了重大贡献。",
+   "en": "The Tiangong Space Station is China’s space laboratory. It offers more than 110 cubic meters of usable space and can accommodate three astronauts, orbiting 400 to 450 kilometers above the Earth’s surface. More than 180 scientific research and application projects have been carried out aboard the station, covering such fields as space life science, space medicine and space materials science. Its research results have been widely applied in China and generated remarkable economic benefits. For example, space breeding has created direct economic benefits amounting to hundreds of billions of yuan. This not only marks China’s tremendous progress in space technology, but also shows that China has made major contributions to global space research and applications.",
+   "points": [
+    "cubic meters of usable space 立方米使用空间",
+    "accommodate astronauts 驻留宇航员",
+    "space breeding 太空育种",
+    "tremendous progress 巨大进步"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2025-06-2",
+   "year": "2025.06",
+   "set": "第二套",
+   "topic": "南水北调",
+   "cat": "民生 · 工程",
+   "zh": "自古以来，中国的水资源北缺南丰，分布极不均衡。为了有效解决北方严重缺水问题，中国政府实施了南水北调工程（the South-to-North Water Diversion Project）。这是一项跨区域配置水资源的宏大水利工程。历经数十年的规划与筹备，工程于2002年开工建设，分为东、中、西三条线路，总长4350公里，惠及人口将超过4亿。自2014年通水以来，工程向北方调水累计已超500亿立方米，为北方地区的人民提供了可靠的水资源，同时也极大地改善了这一地区的生态环境，促进了经济的可持续健康发展。",
+   "en": "Since ancient times, China’s water resources have been unevenly distributed, scarce in the north and abundant in the south. To effectively address the severe water shortage in northern China, the government launched the South-to-North Water Diversion Project, a massive water conservancy project that allocates water across regions. After decades of planning and preparation, construction began in 2002. The project consists of three routes — eastern, central and western — with a total length of 4,350 kilometers, benefiting more than 400 million people. Since water was first diverted in 2014, over 50 billion cubic meters have been delivered to the north, providing a reliable water supply for local residents, greatly improving the region’s ecological environment and promoting sustainable and healthy economic development.",
+   "points": [
+    "unevenly distributed 分布不均衡",
+    "water conservancy project 水利工程",
+    "three routes 三条线路",
+    "sustainable and healthy development 可持续健康发展"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2025-06-3",
+   "year": "2025.06",
+   "set": "第三套",
+   "topic": "粤港澳大湾区",
+   "cat": "经济 · 区域",
+   "zh": "粤港澳大湾区（Guangdong-Hong Kong-Macao Greater Bay Area）具有得天独厚的地理位置，拥有完善的交通基础设施和丰富的产业资源。大湾区是中国开放程度最高、经济活力的区域之一，在国家经济发展中具有重要的战略地位。大湾区不仅将建成充满活力的世界级城市群和具有全球影响力的国际科技创新中心，还将打造成适合工作、购物、旅游的优质生活圈。随着改革开放的不断深入，大湾区的建设将进一步推动区域经济发展。到2035年，大湾区将实现成为国际一流湾区的目标。",
+   "en": "The Guangdong-Hong Kong-Macao Greater Bay Area enjoys a unique geographical location, with comprehensive transport infrastructure and abundant industrial resources. It is one of China’s most open and economically dynamic regions and occupies an important strategic position in the country’s economic development. The Greater Bay Area will not only become a vibrant world-class city cluster and an internationally influential center for science and technology innovation, but also a high-quality living circle suitable for work, shopping and tourism. As reform and opening-up deepen, its development will further drive regional economic growth. By 2035, the Greater Bay Area will have achieved its goal of becoming a world-class bay area.",
+   "points": [
+    "unique geographical location 得天独厚的地理位置",
+    "world-class city cluster 世界级城市群",
+    "high-quality living circle 优质生活圈",
+    "reform and opening-up 改革开放"
+   ],
+   "note": ""
+  },
+  {
+   "id": "2024-12-3",
+   "year": "2024.12",
+   "set": "第三套",
+   "topic": "洋山港",
+   "cat": "科技 · 港口",
+   "zh": "洋山港是上海航运中心的重要组成部分，是中国首个深水港，也是世界上规模最大的深水港之一。经过近20年的建设，洋山港已实现高度自动化，数字技术和人工智能的使用大大减少了用工成本和碳排放，自主研发的码头管理系统能够在百公里外对大型设备进行远程操控。洋山港看起来一片繁忙，但现场却看不到人工操作，并能24小时不间断运作。洋山港将继续发展，为将上海建设成为一个全球航运中心做出更大贡献。",
+   "en": "Yangshan Port is an important part of Shanghai’s shipping center. It is China’s first deep-water port and one of the largest deep-water ports in the world. After nearly 20 years of construction, the port has achieved a high degree of automation. The use of digital technology and artificial intelligence has greatly reduced labor costs and carbon emissions, and its independently developed terminal management system can remotely control large equipment from more than 100 kilometers away. Yangshan Port appears bustling, yet no manual operation is visible on site, and it can operate around the clock. The port will continue to develop and make greater contributions to building Shanghai into a global shipping center.",
+   "points": [
+    "deep-water port 深水港",
+    "a high degree of automation 高度自动化",
+    "terminal management system 码头管理系统",
+    "around the clock 24 小时不间断"
+   ],
+   "note": ""
+  }
+ ],
+ "examIndex": [
+  [
+   "2013.12",
+   "丝绸之路、中国饮食文化"
+  ],
+  [
+   "2014.06",
+   "中国经济的发展"
+  ],
+  [
+   "2015.06",
+   "宴席、城市化、汉朝"
+  ],
+  [
+   "2015.12",
+   "脱贫、中国制造、中国父母"
+  ],
+  [
+   "2016.06",
+   "创新、旗袍、深圳"
+  ],
+  [
+   "2016.12",
+   "农业、度假、学汉语"
+  ],
+  [
+   "2017.06",
+   "唐朝、宋朝、明朝"
+  ],
+  [
+   "2017.12",
+   "青海湖、洞庭湖、太湖"
+  ],
+  [
+   "2018.06",
+   "自行车、私家车、高铁"
+  ],
+  [
+   "2018.12",
+   "图书馆、博物馆、体育馆"
+  ],
+  [
+   "2019.06",
+   "汉语、方言、成语、剪纸"
+  ],
+  [
+   "2019.12",
+   "梅花、荷花、牡丹"
+  ],
+  [
+   "2020.07",
+   "三国演义"
+  ],
+  [
+   "2020.09",
+   "水浒传、西游记、红楼梦"
+  ],
+  [
+   "2020.12",
+   "港珠澳大桥、青藏铁路、北京大兴国际机场"
+  ],
+  [
+   "2021.06",
+   "云南、青海、海南"
+  ],
+  [
+   "2022.06",
+   "青藏高原"
+  ],
+  [
+   "2023.06",
+   "乡村振兴"
+  ],
+  [
+   "2024.06",
+   "扇子"
+  ],
+  [
+   "2024.12",
+   "洋山港"
+  ],
+  [
+   "2025.06",
+   "天宫空间站、南水北调、粤港澳大湾区"
+  ],
+  [
+   "2025.12",
+   "尊老、节俭、自力更生"
+  ],
+  [
+   "2026.06",
+   "无人机、电子商务、科技医疗"
+  ]
+ ],
+ "examNote": "题目据公开真题回忆资料整理；参考译文由本站编写，非官方答案，仅供对照练习。不同来源的套别与字句可能略有出入，以考试原卷为准。"
 };
