@@ -699,7 +699,8 @@ body.quiz .card.reveal .en,body.quiz .card.reveal .ex{filter:none; opacity:1}
 .memo:focus{border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
 .memo-tip{font-size:11.5px; color:var(--muted); margin-top:8px}
 
-/* ---------- 页脚 ---------- */footer{
+/* ---------- 页脚 ---------- */
+footer{
   margin-top:70px; padding-top:22px; border-top:1px solid var(--line);
   font-size:11.5px; color:var(--muted); line-height:1.95;
 }
