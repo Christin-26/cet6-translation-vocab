@@ -702,6 +702,7 @@
       ['plan', '13', '真题年表与计划', '2013—2026'],
       ['quiz', '14', '跨单元混合测验', '随机抽题 · 可选范围'],
       ['drill', '15', '逐个刷词', '一次一个 · 先想再翻'],
+      ['exam', '16', '历年真题汇总', ((D.exams || []).length) + ' 套 · 可直接练习'],
       ['mine', '★', '我的收藏与笔记', '收藏夹 · 笔记本']
     ];
     cards = cards.concat(tools.map(function (t) {
@@ -1113,6 +1114,131 @@
     draw();
   }
 
+  /* ---------------- 历年真题汇总 ---------------- */
+  var EX = D.exams || [];
+  var EXKEY = 'cet6.examDone.v1';
+  function exDone() {
+    try { return JSON.parse(localStorage.getItem(EXKEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function saveExDone(o) { try { localStorage.setItem(EXKEY, JSON.stringify(o)); } catch (e) {} }
+
+  function renderExam() {
+    var box = $('#examList');
+    if (!box) return;
+    var years = [], cats = [];
+    EX.forEach(function (e) {
+      if (years.indexOf(e.year) < 0) years.push(e.year);
+      if (cats.indexOf(e.cat) < 0) cats.push(e.cat);
+    });
+    var f = $('#examFilter');
+    if (f) {
+      f.innerHTML = '<select id="exYear"><option value="">全部年份</option>' +
+        years.map(function (y) { return '<option value="' + esc(y) + '">' + esc(y) + '</option>'; }).join('') +
+        '</select><select id="exCat"><option value="">全部主题</option>' +
+        cats.map(function (c) { return '<option value="' + esc(c) + '">' + esc(c) + '</option>'; }).join('') +
+        '</select><input id="exKw" placeholder="搜索主题或关键词…" autocomplete="off">';
+    }
+    function draw() {
+      var done = exDone();
+      var yEl = $('#exYear'), cEl = $('#exCat'), kEl = $('#exKw');
+      var yv = yEl ? yEl.value : '', cv = cEl ? cEl.value : '';
+      var kw = kEl ? kEl.value.trim().toLowerCase() : '';
+      var list = EX.filter(function (e) {
+        if (yv && e.year !== yv) return false;
+        if (cv && e.cat !== cv) return false;
+        if (kw && (e.topic + ' ' + e.cat + ' ' + e.zh).toLowerCase().indexOf(kw) < 0) return false;
+        return true;
+      });
+      box.innerHTML = list.map(function (e) {
+        var st = done[e.id]
+          ? '<span class="ex-state ok">已练 ' + esc(done[e.id]) + '</span>'
+          : '<span class="ex-state">未练</span>';
+        return '<div class="exam-card" data-id="' + esc(e.id) + '">' +
+          '<div class="exam-head"><span class="ex-year">' + esc(e.year) + '</span>' +
+          '<span class="ex-set">' + esc(e.set) + '</span>' + st + '</div>' +
+          '<h3>' + esc(e.topic) + '</h3>' +
+          '<div class="exam-meta">' + esc(e.cat) + ' · ' + e.points.length + ' 个关键表达</div>' +
+          '<p class="exam-zh">' + esc(e.zh) + '</p>' +
+          '<div class="exam-acts"><button class="btn primary ex-practice">开始练习</button>' +
+          '<button class="btn ex-reveal">查看参考译文</button></div>' +
+          '<div class="exam-answer" hidden><div class="exam-en">' + esc(e.en) + '</div>' +
+          '<ul class="exam-points">' + e.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul></div>' +
+          '</div>';
+      }).join('') || '<div class="empty"><b>没有匹配的真题</b>换个年份或关键词试试。</div>';
+      var p = $('#examProgress');
+      if (p) p.textContent = '已练 ' + Object.keys(done).length + ' / ' + EX.length;
+    }
+    [['exYear', 'change'], ['exCat', 'change'], ['exKw', 'input']].forEach(function (pair) {
+      var el = $('#' + pair[0]);
+      if (el) el.addEventListener(pair[1], draw);
+    });
+    box.addEventListener('click', function (ev) {
+      var card = ev.target.closest ? ev.target.closest('.exam-card') : null;
+      if (!card) return;
+      var e = EX.filter(function (x) { return x.id === card.getAttribute('data-id'); })[0];
+      if (!e) return;
+      if (ev.target.classList.contains('ex-reveal')) {
+        var a = $('.exam-answer', card);
+        if (a) { a.hidden = !a.hidden; ev.target.textContent = a.hidden ? '查看参考译文' : '收起译文'; }
+      } else if (ev.target.classList.contains('ex-practice')) {
+        openExam(e, draw);
+      }
+    });
+    var r = $('#examRandom');
+    if (r) r.onclick = function () { openExam(EX[Math.floor(Math.random() * EX.length)], draw); };
+    var idx = $('#examIndex'), disc = $('#examDisclaimer');
+    if (idx) {
+      idx.innerHTML = '<h2 class="exam-index-t">历年翻译主题索引（2013—2026）</h2>' +
+        '<div class="exam-index">' + (D.examIndex || []).map(function (x) {
+          return '<div class="ei-row"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>';
+        }).join('') + '</div>';
+    }
+    if (disc) disc.textContent = D.examNote || '';
+    draw();
+  }
+
+  function openExam(e, after) {
+    var m = $('#modal');
+    if (!m) return;
+    var done = exDone();
+    m.innerHTML = '<div class="mq"><button class="mq-x" id="exClose">×</button>' +
+      '<div class="ex-year">' + esc(e.year) + ' · ' + esc(e.set) + '</div>' +
+      '<h2>' + esc(e.topic) + '</h2><p class="ex-prompt">' + esc(e.zh) + '</p>' +
+      '<textarea id="exText" class="ex-area" placeholder="在这里写下你的英文译文…"></textarea>' +
+      '<div class="ex-btns"><button class="btn primary" id="exSubmit">提交并对照</button>' +
+      '<button class="btn" id="exPeek">直接看译文</button></div>' +
+      '<div id="exResult" class="ex-result" hidden></div></div>';
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    function close() {
+      m.classList.remove('open'); document.body.style.overflow = '';
+      if (after) after();
+    }
+    $('#exClose').onclick = close;
+    function result() {
+      var r = $('#exResult');
+      if (!r) return;
+      var txt = $('#exText') ? $('#exText').value : '';
+      r.innerHTML = '<div class="ex-ans-t">参考译文（本站编写，非官方答案）</div>' +
+        '<div class="exam-en">' + esc(e.en) + '</div>' +
+        '<div class="ex-ans-t">关键表达</div><ul class="exam-points">' +
+        e.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' +
+        '<div class="ex-rate">自评：<button class="btn" data-r="满意">满意</button>' +
+        '<button class="btn" data-r="一般">一般</button><button class="btn" data-r="待改进">待改进</button></div>' +
+        '<div class="ex-tip">' + (txt.trim() ? '你的译文已保留在输入框，可逐句对照修改。' : '建议先自己写一遍再看译文。') + '</div>';
+      r.hidden = false;
+      $$('[data-r]', r).forEach(function (b) {
+        b.onclick = function () {
+          var rating = b.getAttribute('data-r');
+          done[e.id] = rating; saveExDone(done);
+          b.parentNode.innerHTML = '<span class="ex-state ok">已记录：' + esc(rating) + '</span>';
+        };
+      });
+    }
+    $('#exSubmit').onclick = result;
+    $('#exPeek').onclick = result;
+  }
+
   /* ---------------- 返回上一页 ----------------
      从站内跳进来的，退回上一页；直接打开或站外来的，回目录。 */
   function initBack() {
@@ -1162,6 +1288,7 @@
     if (page === 'quiz') renderQuizPage();
     if (page === 'mine') renderMine();
     if (page === 'drill') renderDrill();
+    if (page === 'exam') renderExam();
 
     /* ESC 关闭弹窗 */
     document.addEventListener('keydown', function (e) {
