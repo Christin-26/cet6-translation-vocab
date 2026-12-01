@@ -7677,6 +7677,965 @@ window.CET6 = {
      ]
     }
    ]
+  },
+  {
+   "id": "folk",
+   "no": "11",
+   "title": "传统民俗活动",
+   "en": "Chinese Folk Customs",
+   "sub": "祭祀 · 祈福 · 年节 · 婚丧 · 信仰",
+   "groups": [
+    {
+     "name": "祭祀与祭祖",
+     "en": "Ancestor Worship",
+     "desc": "祭祀礼俗的核心动词与器物。注意「祭祀」用 offer sacrifices，「上香」用 offer incense，不要都写成 worship。",
+     "items": [
+      [
+       "烧香",
+       "burn incense",
+       "During the festival, worshippers burn incense at the temple.",
+       "",
+       [
+        [
+         "burn incense",
+         "烧香：burn 燃烧 + incense 香"
+        ]
+       ]
+      ],
+      [
+       "上香",
+       "offer incense",
+       "Families offer incense to their ancestors on Qingming Festival.",
+       "",
+       [
+        [
+         "offer incense",
+         "上香：offer 供奉 + incense 香"
+        ]
+       ]
+      ],
+      [
+       "祭祀",
+       "offer sacrifices",
+       "The village gathers every spring to offer sacrifices to its ancestors.",
+       "",
+       [
+        [
+         "offer sacrifices",
+         "祭祀：offer 献上 + sacrifices 祭品"
+        ]
+       ]
+      ],
+      [
+       "祭祖",
+       "worship ancestors",
+       "Families travel home to worship ancestors during the Qingming Festival.",
+       "",
+       [
+        [
+         "worship ancestors",
+         "祭祖：worship 祭拜 + ancestors 祖先"
+        ]
+       ]
+      ],
+      [
+       "叩拜",
+       "kowtow",
+       "At the traditional ceremony, the younger generation kowtows to the elders.",
+       ""
+      ],
+      [
+       "磕头",
+       "knock one's head on the ground",
+       "Children used to knock their heads on the ground to greet their parents.",
+       "",
+       [
+        [
+         "knock one's head",
+         "磕头：knock 磕 + one's head 头"
+        ]
+       ]
+      ],
+      [
+       "供品",
+       "offerings",
+       "Fresh fruit and cakes are placed on the table as offerings.",
+       ""
+      ],
+      [
+       "祭品",
+       "sacrificial offerings",
+       "Meat and wine were prepared as sacrificial offerings.",
+       "",
+       [
+        [
+         "sacrificial offerings",
+         "祭品：sacrificial 祭祀用的 + offerings 供品"
+        ]
+       ]
+      ],
+      [
+       "香火",
+       "incense and candles",
+       "The ancient temple has kept its incense and candles burning for centuries.",
+       "",
+       [
+        [
+         "incense and candles",
+         "香火：incense 香 + candles 烛，也指寺庙香火传承"
+        ]
+       ]
+      ],
+      [
+       "冥币",
+       "paper money",
+       "Burning paper money is a traditional way to honour the dead.",
+       "",
+       [
+        [
+         "paper money",
+         "冥币：paper 纸 + money 钱，也作 joss paper"
+        ]
+       ]
+      ],
+      [
+       "烧纸",
+       "burn paper offerings",
+       "Families burn paper offerings to symbolise sending money to the deceased.",
+       "",
+       [
+        [
+         "paper offerings",
+         "烧纸：paper 纸 + offerings 供品"
+        ]
+       ]
+      ],
+      [
+       "祠堂",
+       "ancestral hall",
+       "The clan gathers in the ancestral hall for the annual ceremony.",
+       "",
+       [
+        [
+         "ancestral hall",
+         "祠堂：ancestral 祖先的 + hall 厅堂"
+        ]
+       ]
+      ],
+      [
+       "牌位",
+       "memorial tablet",
+       "Names of the deceased are written on memorial tablets.",
+       "",
+       [
+        [
+         "memorial tablet",
+         "牌位：memorial 纪念的 + tablet 牌"
+        ]
+       ]
+      ],
+      [
+       "守灵",
+       "keep vigil beside the coffin",
+       "Relatives keep vigil beside the coffin overnight.",
+       "",
+       [
+        [
+         "keep vigil",
+         "守灵：keep 保持 + vigil 守夜"
+        ]
+       ]
+      ],
+      [
+       "披麻戴孝",
+       "wear mourning clothes",
+       "The whole family wore mourning clothes at the funeral.",
+       "",
+       [
+        [
+         "wear mourning clothes",
+         "披麻戴孝：wear 穿 + mourning 哀悼的 + clothes 衣服"
+        ]
+       ]
+      ],
+      [
+       "祭文",
+       "funeral oration",
+       "He read a funeral oration in memory of his grandfather.",
+       "",
+       [
+        [
+         "funeral oration",
+         "祭文：funeral 葬礼的 + oration 演说"
+        ]
+       ]
+      ],
+      [
+       "慎终追远",
+       "honour the dead and remember one's ancestors",
+       "The custom reflects the Chinese value of honouring the dead and remembering one's ancestors.",
+       "",
+       [
+        [
+         "honour the dead",
+         "慎终：honour 敬重 + the dead 逝者"
+        ],
+        [
+         "remember one's ancestors",
+         "追远：remember 追念 + ancestors 祖先"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "祈福与仪式",
+     "en": "Prayer & Rituals",
+     "desc": "祈求与还愿类表达。多用 pray for / make a wish / fulfil a vow 等固定搭配。",
+     "items": [
+      [
+       "祈福",
+       "pray for blessings",
+       "People pray for blessings in the new year at the temple.",
+       "",
+       [
+        [
+         "pray for blessings",
+         "祈福：pray 祈祷 + blessings 福泽"
+        ]
+       ]
+      ],
+      [
+       "许愿",
+       "make a wish",
+       "Visitors make a wish and tie a ribbon to the tree.",
+       "",
+       [
+        [
+         "make a wish",
+         "许愿：make 许下 + wish 愿望"
+        ]
+       ]
+      ],
+      [
+       "求签",
+       "draw fortune slips",
+       "Young people draw fortune slips to learn about their future.",
+       "",
+       [
+        [
+         "fortune slips",
+         "求签：fortune 运势 + slips 签条"
+        ]
+       ]
+      ],
+      [
+       "还愿",
+       "fulfil a vow",
+       "He returned to the temple to fulfil a vow made last year.",
+       "",
+       [
+        [
+         "fulfil a vow",
+         "还愿：fulfil 履行 + vow 誓愿"
+        ]
+       ]
+      ],
+      [
+       "拜佛",
+       "worship Buddha",
+       "Thousands of people worship Buddha on the first day of the lunar year.",
+       "",
+       [
+        [
+         "worship Buddha",
+         "拜佛：worship 膜拜 + Buddha 佛"
+        ]
+       ]
+      ],
+      [
+       "朝圣",
+       "go on a pilgrimage",
+       "Pilgrims go on a pilgrimage to the sacred mountain every year.",
+       "",
+       [
+        [
+         "go on a pilgrimage",
+         "朝圣：go on 进行 + pilgrimage 朝圣之旅"
+        ]
+       ]
+      ],
+      [
+       "诵经",
+       "chant sutras",
+       "Monks chant sutras to pray for peace.",
+       "",
+       [
+        [
+         "chant sutras",
+         "诵经：chant 吟诵 + sutras 经文"
+        ]
+       ]
+      ],
+      [
+       "斋戒",
+       "observe a fast",
+       "Believers observe a fast before the ceremony.",
+       "",
+       [
+        [
+         "observe a fast",
+         "斋戒：observe 遵守 + fast 禁食"
+        ]
+       ]
+      ],
+      [
+       "祈雨",
+       "pray for rain",
+       "In ancient times, emperors prayed for rain in times of drought.",
+       "",
+       [
+        [
+         "pray for rain",
+         "祈雨：pray 祈求 + rain 雨"
+        ]
+       ]
+      ],
+      [
+       "祭天",
+       "worship Heaven",
+       "Ancient emperors worshipped Heaven at the Temple of Heaven.",
+       "",
+       [
+        [
+         "worship Heaven",
+         "祭天：worship 祭拜 + Heaven 上天"
+        ]
+       ]
+      ],
+      [
+       "香客",
+       "pilgrim",
+       "Pilgrims flock to the temple during the Spring Festival.",
+       ""
+      ],
+      [
+       "功德",
+       "merit",
+       "Doing good deeds is believed to bring merit.",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "年节民俗",
+     "en": "New Year Customs",
+     "desc": "春节、元宵等节令的民俗动作。专有词用音译加解释，如 fu、paper cuttings。",
+     "items": [
+      [
+       "贴福字",
+       "paste the character fu",
+       "Families paste the character fu on their doors for good luck.",
+       "",
+       [
+        [
+         "paste the character fu",
+         "贴福字：paste 贴 + character 汉字 + fu 福"
+        ]
+       ]
+      ],
+      [
+       "倒贴福",
+       "paste fu upside down",
+       "Pasting fu upside down symbolises the arrival of good fortune.",
+       "",
+       [
+        [
+         "upside down",
+         "倒贴：upside down 倒置"
+        ]
+       ]
+      ],
+      [
+       "贴窗花",
+       "paste paper cuttings on windows",
+       "Grandma pastes paper cuttings on windows for the Spring Festival.",
+       "",
+       [
+        [
+         "paper cuttings",
+         "窗花：paper cuttings 剪纸"
+        ]
+       ]
+      ],
+      [
+       "挂年画",
+       "hang New Year paintings",
+       "People hang New Year paintings to celebrate the festival.",
+       "",
+       [
+        [
+         "New Year paintings",
+         "年画：New Year 新年 + paintings 画"
+        ]
+       ]
+      ],
+      [
+       "迎财神",
+       "welcome the God of Wealth",
+       "Shops welcome the God of Wealth on the fifth day of the New Year.",
+       "",
+       [
+        [
+         "God of Wealth",
+         "财神：God 神 + Wealth 财富"
+        ]
+       ]
+      ],
+      [
+       "祭财神",
+       "worship the God of Wealth",
+       "Business owners worship the God of Wealth for prosperity.",
+       "",
+       [
+        [
+         "worship the God of Wealth",
+         "祭财神：worship 祭拜 + God of Wealth 财神"
+        ]
+       ]
+      ],
+      [
+       "逛庙会",
+       "visit temple fairs",
+       "Families visit temple fairs during the Spring Festival.",
+       "",
+       [
+        [
+         "temple fairs",
+         "庙会：temple 寺庙 + fair 集市"
+        ]
+       ]
+      ],
+      [
+       "赶集",
+       "go to the market",
+       "Villagers go to the market to buy New Year goods.",
+       "",
+       [
+        [
+         "go to the market",
+         "赶集：go to 前往 + market 集市"
+        ]
+       ]
+      ],
+      [
+       "闹元宵",
+       "celebrate the Lantern Festival",
+       "People celebrate the Lantern Festival with lanterns and riddles.",
+       "",
+       [
+        [
+         "celebrate the Lantern Festival",
+         "闹元宵：celebrate 庆祝 + Lantern Festival 元宵节"
+        ]
+       ]
+      ],
+      [
+       "走百病",
+       "walk to ward off disease",
+       "Women walk to ward off disease on the fifteenth day of the first lunar month.",
+       "",
+       [
+        [
+         "ward off disease",
+         "走百病：ward off 避开 + disease 疾病"
+        ]
+       ]
+      ],
+      [
+       "辞旧迎新",
+       "bid farewell to the old and welcome the new",
+       "The Spring Festival is a time to bid farewell to the old and welcome the new.",
+       "",
+       [
+        [
+         "bid farewell to",
+         "辞旧：bid farewell to 告别"
+        ],
+        [
+         "welcome the new",
+         "迎新：welcome 迎接 + the new 新的一面"
+        ]
+       ]
+      ],
+      [
+       "舞旱船",
+       "perform a dry-land boat dance",
+       "Villagers perform a dry-land boat dance at the fair.",
+       "",
+       [
+        [
+         "dry-land boat dance",
+         "舞旱船：dry-land 旱地 + boat 船 + dance 舞"
+        ]
+       ]
+      ],
+      [
+       "打腰鼓",
+       "beat waist drums",
+       "Locals beat waist drums to celebrate the harvest.",
+       "",
+       [
+        [
+         "waist drums",
+         "腰鼓：waist 腰 + drums 鼓"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "婚嫁与生育",
+     "en": "Weddings & Birth",
+     "desc": "传统婚俗与生育礼。彩礼、嫁妆等文化负载词用解释性译法更稳妥。",
+     "items": [
+      [
+       "提亲",
+       "propose marriage",
+       "The boy's family sent a matchmaker to propose marriage.",
+       "",
+       [
+        [
+         "propose marriage",
+         "提亲：propose 提出 + marriage 婚事"
+        ]
+       ]
+      ],
+      [
+       "说媒",
+       "act as a matchmaker",
+       "The aunt acted as a matchmaker for the young couple.",
+       "",
+       [
+        [
+         "act as a matchmaker",
+         "说媒：act as 充当 + matchmaker 媒人"
+        ]
+       ]
+      ],
+      [
+       "媒人",
+       "matchmaker",
+       "The matchmaker helped the two families reach an agreement.",
+       ""
+      ],
+      [
+       "订婚",
+       "get engaged",
+       "The couple got engaged last spring.",
+       "",
+       [
+        [
+         "get engaged",
+         "订婚：get + engaged 已订婚的"
+        ]
+       ]
+      ],
+      [
+       "彩礼",
+       "bride price",
+       "The bride price traditionally includes gifts and money.",
+       "",
+       [
+        [
+         "bride price",
+         "彩礼：bride 新娘 + price 礼金"
+        ]
+       ]
+      ],
+      [
+       "嫁妆",
+       "dowry",
+       "She brought a dowry of furniture and jewellery.",
+       ""
+      ],
+      [
+       "迎亲",
+       "fetch the bride",
+       "Relatives go to fetch the bride on the wedding day.",
+       "",
+       [
+        [
+         "fetch the bride",
+         "迎亲：fetch 迎接 + bride 新娘"
+        ]
+       ]
+      ],
+      [
+       "拜堂",
+       "perform the wedding ceremony",
+       "The couple performed the wedding ceremony in the morning.",
+       "",
+       [
+        [
+         "wedding ceremony",
+         "拜堂：wedding 婚礼 + ceremony 仪式"
+        ]
+       ]
+      ],
+      [
+       "敬茶",
+       "serve tea to elders",
+       "The newlyweds serve tea to elders as a sign of respect.",
+       "",
+       [
+        [
+         "serve tea",
+         "敬茶：serve 奉上 + tea 茶"
+        ]
+       ]
+      ],
+      [
+       "闹洞房",
+       "tease the newlyweds",
+       "Friends tease the newlyweds in the bridal chamber.",
+       "",
+       [
+        [
+         "tease the newlyweds",
+         "闹洞房：tease 逗趣 + newlyweds 新婚夫妇"
+        ]
+       ]
+      ],
+      [
+       "回门",
+       "visit the bride's parents",
+       "The couple visits the bride's parents three days after the wedding.",
+       "",
+       [
+        [
+         "visit the bride's parents",
+         "回门：visit 探望 + bride's parents 新娘父母"
+        ]
+       ]
+      ],
+      [
+       "满月酒",
+       "banquet for the baby's first month",
+       "The family holds a banquet for the baby's first month.",
+       "",
+       [
+        [
+         "banquet",
+         "满月酒：banquet 宴席"
+        ]
+       ]
+      ],
+      [
+       "抓周",
+       "grab test",
+       "At the grab test, the baby picks an object that symbolises a future career.",
+       "",
+       [
+        [
+         "grab test",
+         "抓周：grab 抓取 + test 测试"
+        ]
+       ]
+      ],
+      [
+       "报喜",
+       "announce a birth",
+       "The family sent red eggs to announce a birth.",
+       "",
+       [
+        [
+         "announce a birth",
+         "报喜：announce 宣布 + birth 出生"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "寿诞与丧葬",
+     "en": "Longevity & Funerals",
+     "desc": "祝寿与丧葬礼俗。注意「守孝」「丁忧」用 observe mourning。",
+     "items": [
+      [
+       "祝寿",
+       "celebrate an elder's birthday",
+       "The whole family gathers to celebrate an elder's birthday.",
+       "",
+       [
+        [
+         "celebrate an elder's birthday",
+         "祝寿：celebrate 庆祝 + elder 长辈 + birthday 寿辰"
+        ]
+       ]
+      ],
+      [
+       "寿宴",
+       "birthday banquet",
+       "A birthday banquet was held for the grandfather.",
+       "",
+       [
+        [
+         "birthday banquet",
+         "寿宴：birthday 寿辰 + banquet 宴席"
+        ]
+       ]
+      ],
+      [
+       "寿桃",
+       "peach-shaped buns",
+       "Peach-shaped buns symbolise longevity at the banquet.",
+       "",
+       [
+        [
+         "peach-shaped buns",
+         "寿桃：peach-shaped 桃形的 + buns 面点"
+        ]
+       ]
+      ],
+      [
+       "出殡",
+       "carry the coffin to the grave",
+       "Relatives carry the coffin to the grave in a solemn procession.",
+       "",
+       [
+        [
+         "carry the coffin",
+         "出殡：carry 抬 + coffin 棺材"
+        ]
+       ]
+      ],
+      [
+       "火化",
+       "cremate",
+       "The body was cremated according to local custom.",
+       ""
+      ],
+      [
+       "祭奠",
+       "hold a memorial service",
+       "The family holds a memorial service on the anniversary.",
+       "",
+       [
+        [
+         "memorial service",
+         "祭奠：memorial 纪念的 + service 仪式"
+        ]
+       ]
+      ],
+      [
+       "花圈",
+       "wreath",
+       "Mourners laid wreaths at the memorial.",
+       ""
+      ],
+      [
+       "挽联",
+       "elegiac couplet",
+       "Elegiac couplets were hung in the hall.",
+       "",
+       [
+        [
+         "elegiac couplet",
+         "挽联：elegiac 哀悼的 + couplet 对联"
+        ]
+       ]
+      ],
+      [
+       "守孝",
+       "observe mourning",
+       "He observed mourning for his parents for three years.",
+       "",
+       [
+        [
+         "observe mourning",
+         "守孝：observe 遵守 + mourning 服丧"
+        ]
+       ]
+      ],
+      [
+       "丁忧",
+       "observe mourning for one's parents",
+       "Officials in ancient China observed mourning for their parents.",
+       "",
+       [
+        [
+         "observe mourning for one's parents",
+         "丁忧：observe mourning 守孝 + parents 父母"
+        ]
+       ]
+      ],
+      [
+       "入殓",
+       "lay the body in the coffin",
+       "The family laid the body in the coffin before the funeral.",
+       "",
+       [
+        [
+         "lay the body in the coffin",
+         "入殓：lay 安放 + body 遗体 + coffin 棺材"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "民间信仰与禁忌",
+     "en": "Beliefs & Taboos",
+     "desc": "风水、算命、辟邪等信仰与禁忌。风水用音译 feng shui，已收入英语词典。",
+     "items": [
+      [
+       "风水",
+       "feng shui",
+       "Many families consult feng shui before moving house.",
+       "",
+       [
+        [
+         "feng shui",
+         "风水：音译借词，也可译 geomancy"
+        ]
+       ]
+      ],
+      [
+       "算命",
+       "fortune-telling",
+       "Some people believe in fortune-telling on their birthday.",
+       ""
+      ],
+      [
+       "看相",
+       "face reading",
+       "Face reading was once popular at temple fairs.",
+       "",
+       [
+        [
+         "face reading",
+         "看相：face 面相 + reading 解读"
+        ]
+       ]
+      ],
+      [
+       "占卜",
+       "divination",
+       "Ancient people used oracle bones for divination.",
+       ""
+      ],
+      [
+       "求卦",
+       "consult an oracle",
+       "Visitors consult an oracle before making a decision.",
+       "",
+       [
+        [
+         "consult an oracle",
+         "求卦：consult 求教 + oracle 神谕"
+        ]
+       ]
+      ],
+      [
+       "辟邪",
+       "ward off evil spirits",
+       "Red decorations are believed to ward off evil spirits.",
+       "",
+       [
+        [
+         "ward off evil spirits",
+         "辟邪：ward off 挡开 + evil spirits 邪灵"
+        ]
+       ]
+      ],
+      [
+       "驱邪",
+       "exorcise evil spirits",
+       "The ritual is intended to exorcise evil spirits.",
+       "",
+       [
+        [
+         "exorcise evil spirits",
+         "驱邪：exorcise 驱除 + evil spirits 邪灵"
+        ]
+       ]
+      ],
+      [
+       "镇宅",
+       "protect the house",
+       "The statue is placed at the entrance to protect the house.",
+       "",
+       [
+        [
+         "protect the house",
+         "镇宅：protect 守护 + house 住宅"
+        ]
+       ]
+      ],
+      [
+       "吉祥物",
+       "mascot",
+       "The mascot of the festival is a mythical animal.",
+       ""
+      ],
+      [
+       "讨彩头",
+       "seek a good omen",
+       "People eat certain foods to seek a good omen.",
+       "",
+       [
+        [
+         "seek a good omen",
+         "讨彩头：seek 寻求 + omen 吉兆"
+        ]
+       ]
+      ],
+      [
+       "图吉利",
+       "seek good luck",
+       "The number eight is chosen to seek good luck.",
+       "",
+       [
+        [
+         "seek good luck",
+         "图吉利：seek 寻求 + good luck 好运"
+        ]
+       ]
+      ],
+      [
+       "忌讳",
+       "taboo",
+       "It is a taboo to give a clock as a gift.",
+       ""
+      ],
+      [
+       "破财",
+       "suffer financial loss",
+       "Some people fear that breaking a mirror will cause financial loss.",
+       "",
+       [
+        [
+         "financial loss",
+         "破财：financial 财务的 + loss 损失"
+        ]
+       ]
+      ],
+      [
+       "转运",
+       "turn one's luck around",
+       "He visited the temple hoping to turn his luck around.",
+       "",
+       [
+        [
+         "turn one's luck around",
+         "转运：turn around 扭转 + luck 运气"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
   }
  ],
  "verbs": [
@@ -8931,6 +9890,156 @@ window.CET6 = {
     "2025.12 节俭"
    ],
    "src": "新东方四六级网 2025.12 真题页"
+  }
+ ],
+ "folkTopics": [
+  {
+   "id": "ancestor-worship",
+   "no": "01",
+   "title": "祭祀与祭祖",
+   "en": "Ancestor Worship",
+   "tag": "礼俗核心",
+   "year": "2019.06 剪纸 · 传统文化",
+   "desc": "祭祖是六级翻译传统文化题的高频场景，清明节、中元节、祠堂祭祖都可能入题。注意「上香」offer incense、「烧纸」burn paper offerings 是动作，「供品」offerings 是器物。",
+   "bg": [
+    "祭祖 = worship ancestors；祭祀 = offer sacrifices，两者不要混用",
+    "清明节的核心动作：扫墓 sweep tombs、上香 offer incense、烧纸 burn paper offerings",
+    "祠堂 ancestral hall、牌位 memorial tablet 是祭祖场所与器物",
+    "「慎终追远」可译为 honour the dead and remember one's ancestors"
+   ],
+   "group": "祭祀与祭祖",
+   "linked": [
+    "祭祀祖先",
+    "扫墓",
+    "祭灶",
+    "祭月"
+   ],
+   "exams": [
+    "2019.06 剪纸（传统文化类）",
+    "2015.06 中国饮食（民俗生活类）"
+   ],
+   "src": "六级真题年表与传统文化高频词整理"
+  },
+  {
+   "id": "prayer-rites",
+   "no": "02",
+   "title": "祈福与仪式",
+   "en": "Prayer & Rituals",
+   "tag": "动词搭配",
+   "year": "高频礼仪词",
+   "desc": "寺庙祈福、求签许愿是文化类翻译的常见描写。重点掌握 pray for blessings、make a wish、draw fortune slips、fulfil a vow 四个动词框架。",
+   "bg": [
+    "祈福 = pray for blessings，强调祈求福泽",
+    "许愿 make a wish 与还愿 fulfil a vow 是一组对应动作",
+    "求签 = draw fortune slips，注意 slip 指「签条」",
+    "朝圣 go on a pilgrimage；香客 pilgrim"
+   ],
+   "group": "祈福与仪式",
+   "linked": [
+    "乞巧"
+   ],
+   "exams": [
+    "2016.12 泰山 / 黄山 / 三峡（名山朝圣场景）"
+   ],
+   "src": "六级真题年表与传统文化高频词整理"
+  },
+  {
+   "id": "new-year",
+   "no": "03",
+   "title": "年节民俗",
+   "en": "New Year Customs",
+   "tag": "春节主线",
+   "year": "节令最高频",
+   "desc": "春节 is the most frequently tested festival in CET-6 translation. 贴春联、放鞭炮、守岁、拜年、压岁钱、逛庙会都是常考活动，本专题把已有词条与新词串成一条线。",
+   "bg": [
+    "春节核心动作链：贴春联 paste couplets → 放鞭炮 set off firecrackers → 守岁 stay up late → 拜年 pay New Year calls",
+    "贴福字 paste the character fu；倒贴福 paste fu upside down",
+    "迎财神 welcome the God of Wealth；逛庙会 visit temple fairs",
+    "辞旧迎新 = bid farewell to the old and welcome the new"
+   ],
+   "group": "年节民俗",
+   "linked": [
+    "贴春联",
+    "放鞭炮",
+    "守岁",
+    "压岁钱",
+    "拜年",
+    "办年货",
+    "扫尘",
+    "猜灯谜",
+    "年夜饭",
+    "红包"
+   ],
+   "exams": [
+    "2015.06 中国饮食（节庆食俗）",
+    "2019.06 剪纸（年节工艺）"
+   ],
+   "src": "六级真题年表与节庆高频词整理"
+  },
+  {
+   "id": "wedding-birth",
+   "no": "04",
+   "title": "婚嫁与生育",
+   "en": "Weddings & Birth",
+   "tag": "人生礼俗",
+   "year": "文化负载词",
+   "desc": "传统婚俗与生育礼是近年翻译题的新增场景。彩礼 bride price、嫁妆 dowry、抓周 grab test 这类词宜用「解释性译法」，不要硬造对应词。",
+   "bg": [
+    "提亲 propose marriage → 说媒 act as a matchmaker → 订婚 get engaged → 迎亲 fetch the bride",
+    "彩礼 bride price、嫁妆 dowry 是固定文化词",
+    "敬茶 serve tea to elders 是婚礼尊长礼",
+    "满月酒 banquet for the baby's first month；抓周 grab test"
+   ],
+   "group": "婚嫁与生育",
+   "linked": [],
+   "exams": [
+    "2015.06 中国饮食（宴饮礼俗）"
+   ],
+   "src": "六级真题年表与传统文化高频词整理"
+  },
+  {
+   "id": "life-rites",
+   "no": "05",
+   "title": "寿诞与丧葬",
+   "en": "Longevity & Funerals",
+   "tag": "生命礼仪",
+   "year": "文化负载词",
+   "desc": "祝寿与丧葬礼俗在翻译题中常以「中国人的生命观」出现。寿桃 peach-shaped buns、挽联 elegiac couplet 都是解释性译法的典型例子。",
+   "bg": [
+    "祝寿 celebrate an elder's birthday；寿宴 birthday banquet",
+    "寿桃 peach-shaped buns 象征长寿，不宜直译 birthday peach",
+    "守孝 observe mourning；丁忧 observe mourning for one's parents",
+    "祭奠 hold a memorial service；出殡 carry the coffin to the grave"
+   ],
+   "group": "寿诞与丧葬",
+   "linked": [
+    "长寿面"
+   ],
+   "exams": [
+    "2015.06 中国饮食（寿宴食俗）"
+   ],
+   "src": "六级真题年表与传统文化高频词整理"
+  },
+  {
+   "id": "folk-beliefs",
+   "no": "06",
+   "title": "民间信仰与禁忌",
+   "en": "Beliefs & Taboos",
+   "tag": "文化负载词",
+   "year": "近年新增",
+   "desc": "风水 feng shui 已被英语词典收录，可直接音译；辟邪 ward off evil spirits、讨彩头 seek a good omen 则要用动词短语解释。",
+   "bg": [
+    "风水 feng shui（也可译 geomancy）；占卜 divination",
+    "辟邪 ward off evil spirits；驱邪 exorcise evil spirits",
+    "讨彩头 seek a good omen；图吉利 seek good luck",
+    "忌讳 taboo；转运 turn one's luck around"
+   ],
+   "group": "民间信仰与禁忌",
+   "linked": [],
+   "exams": [
+    "2019.06 剪纸（民俗象征）"
+   ],
+   "src": "六级真题年表与传统文化高频词整理"
   }
  ]
 };
