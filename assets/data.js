@@ -1,6 +1,3 @@
-/* CET-6 翻译高频词库 · 数据文件
-   格式：unit.groups[].items[] = [中文, 英文, 例句, 真题年份]
-   直接改这个文件即可增删词条，页面会自动渲染。*/
 window.CET6 = {
  "units": [
   {
@@ -17,91 +14,197 @@ window.CET6 = {
        "中华文明",
        "Chinese civilization",
        "The Chinese civilization is one of the oldest in the world.",
-       ""
+       "",
+       [
+        [
+         "civilization",
+         "n. 文明"
+        ]
+       ]
       ],
       [
        "源远流长",
        "have a long history",
        "Chinese tea culture has a long history.",
-       ""
+       "",
+       [
+        [
+         "source",
+         "n. 源头"
+        ],
+        [
+         "flow",
+         "v. 流淌（源远流长 = 源头远、水流长）"
+        ]
+       ]
       ],
       [
        "博大精深",
        "broad and profound",
        "Traditional Chinese medicine is broad and profound.",
-       ""
+       "",
+       [
+        [
+         "broad",
+         "adj. 广博的；宽广的"
+        ],
+        [
+         "profound",
+         "adj. 深刻的；深远的"
+        ]
+       ]
       ],
       [
        "文化载体",
        "cultural carrier",
        "Chinese characters are an important cultural carrier.",
-       ""
+       "",
+       [
+        [
+         "carrier",
+         "n. 载体；承载者"
+        ]
+       ]
       ],
       [
        "文化传承",
        "cultural inheritance",
        "Short videos have become a new channel for cultural inheritance.",
-       "2026.06"
+       "2026.06",
+       [
+        [
+         "inheritance",
+         "n. 传承；继承"
+        ]
+       ]
       ],
       [
        "文化自信",
        "cultural confidence",
        "Young people today show growing cultural confidence.",
-       ""
+       "",
+       [
+        [
+         "confidence",
+         "n. 自信"
+        ]
+       ]
       ],
       [
        "文化软实力",
        "cultural soft power",
        "Cultural soft power matters as much as economic strength.",
-       ""
+       "",
+       [
+        [
+         "soft",
+         "adj. 软的（soft power 软实力）"
+        ],
+        [
+         "power",
+         "n. 实力；力量"
+        ]
+       ]
       ],
       [
        "民族认同",
        "national identity",
        "Calligraphy helps strengthen national identity.",
-       ""
+       "",
+       [
+        [
+         "identity",
+         "n. 认同；身份"
+        ]
+       ]
       ],
       [
        "民族自豪感",
        "national pride",
        "The achievement inspired a strong sense of national pride.",
-       ""
+       "",
+       [
+        [
+         "pride",
+         "n. 自豪"
+        ]
+       ]
       ],
       [
        "传统美德",
        "traditional virtues",
        "Respecting the elderly is a traditional virtue of the Chinese nation.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "virtues",
+         "n. 美德（virtue 的复数）"
+        ]
+       ]
       ],
       [
        "代代相传",
        "pass down from generation to generation",
        "The craft has been passed down from generation to generation.",
-       ""
+       "",
+       [
+        [
+         "from generation to generation",
+         "一代传一代（固定搭配，不用 from generation to generations）"
+        ]
+       ]
       ],
       [
        "薪火相传",
        "pass the torch from generation to generation",
        "It is our duty to pass the torch to the next generation.",
-       ""
+       "",
+       [
+        [
+         "torch",
+         "n. 火炬（pass the torch 薪火相传）"
+        ]
+       ]
       ],
       [
        "一脉相承",
        "come down in one continuous line",
        "Chinese culture has come down in one continuous line.",
-       ""
+       "",
+       [
+        [
+         "in one continuous line",
+         "一脉相承（continuous 连续的；line 脉络）"
+        ]
+       ]
       ],
       [
        "取其精华，去其糟粕",
        "take the essence and discard the dross",
        "We should take the essence and discard the dross of tradition.",
-       ""
+       "",
+       [
+        [
+         "essence",
+         "n. 精华；本质"
+        ],
+        [
+         "dross",
+         "n. 糟粕；浮渣"
+        ]
+       ]
       ],
       [
        "创造性转化",
        "creative transformation",
        "The museum gives traditional patterns a creative transformation.",
-       ""
+       "",
+       [
+        [
+         "transformation",
+         "n. 转化；转变"
+        ]
+       ]
       ],
       [
        "创新性发展",
@@ -113,13 +216,25 @@ window.CET6 = {
        "文化多样性",
        "cultural diversity",
        "Cultural diversity is a source of vitality.",
-       ""
+       "",
+       [
+        [
+         "diversity",
+         "n. 多样性"
+        ]
+       ]
       ],
       [
        "文明互鉴",
        "mutual learning among civilizations",
        "Exchanges and mutual learning among civilizations drive progress.",
-       ""
+       "",
+       [
+        [
+         "mutual",
+         "adj. 相互的；共同的"
+        ]
+       ]
       ],
       [
        "讲好中国故事",
@@ -136,43 +251,89 @@ window.CET6 = {
        "文化遗产",
        "cultural heritage",
        "Protecting cultural heritage is our shared responsibility.",
-       ""
+       "",
+       [
+        [
+         "heritage",
+         "n. 遗产（不可数，指文化或自然遗产）"
+        ]
+       ]
       ],
       [
        "物质文化遗产",
        "material cultural heritage",
        "The old town is listed as material cultural heritage.",
-       ""
+       "",
+       [
+        [
+         "heritage",
+         "n. 遗产（不可数，指文化或自然遗产）"
+        ]
+       ]
       ],
       [
        "非物质文化遗产",
        "intangible cultural heritage",
        "Paper-cutting is a form of intangible cultural heritage.",
-       "2019.06 / 2026.06"
+       "2019.06 / 2026.06",
+       [
+        [
+         "intangible",
+         "adj. 无形的；非物质的"
+        ],
+        [
+         "heritage",
+         "n. 遗产（不可数，指文化或自然遗产）"
+        ]
+       ]
       ],
       [
        "文物保护",
        "cultural relics protection",
        "More funds have been put into cultural relics protection.",
-       ""
+       "",
+       [
+        [
+         "relics",
+         "n. 文物；遗迹（恒用复数）"
+        ]
+       ]
       ],
       [
        "文物",
        "cultural relics",
        "The museum houses thousands of cultural relics.",
-       ""
+       "",
+       [
+        [
+         "relics",
+         "n. 文物；遗迹（恒用复数）"
+        ]
+       ]
       ],
       [
        "历史遗址",
        "historical sites",
        "These historical sites attract visitors from all over the world.",
-       ""
+       "",
+       [
+        [
+         "sites",
+         "n. 遗址；场所"
+        ]
+       ]
       ],
       [
        "古建筑",
        "ancient architecture",
        "The ancient architecture shows superb craftsmanship.",
-       ""
+       "",
+       [
+        [
+         "architecture",
+         "n. 建筑；建筑风格"
+        ]
+       ]
       ],
       [
        "传承人",
@@ -184,7 +345,13 @@ window.CET6 = {
        "活态传承",
        "living transmission",
        "Living transmission keeps traditional villages alive.",
-       ""
+       "",
+       [
+        [
+         "transmission",
+         "n. 传承；传播"
+        ]
+       ]
       ],
       [
        "数字化保护",
@@ -202,24 +369,116 @@ window.CET6 = {
        "工匠精神",
        "the spirit of craftsmanship",
        "The spirit of craftsmanship is highly valued in China.",
-       ""
+       "",
+       [
+        [
+         "craftsmanship",
+         "n. 工艺；匠心"
+        ]
+       ]
       ],
       [
        "民间艺术",
        "folk art",
        "Paper-cutting is a popular form of folk art.",
-       "2019.06"
+       "2019.06",
+       [
+        [
+         "folk",
+         "adj. 民间的"
+        ]
+       ]
       ],
       [
        "民俗",
        "folk customs",
        "The festival reflects local folk customs.",
-       ""
+       "",
+       [
+        [
+         "folk",
+         "adj. 民间的"
+        ],
+        [
+         "customs",
+         "n. 风俗（复数）；海关"
+        ]
+       ]
       ],
       [
        "习俗",
        "custom",
        "It is a custom to eat mooncakes during the festival.",
+       ""
+      ],
+      [
+       "非遗名录",
+       "the intangible cultural heritage list",
+       "The craft was added to the national intangible cultural heritage list.",
+       "",
+       [
+        [
+         "intangible",
+         "adj. 无形的；非物质的"
+        ],
+        [
+         "heritage",
+         "n. 遗产（不可数，指文化或自然遗产）"
+        ]
+       ]
+      ],
+      [
+       "传承基地",
+       "heritage inheritance base",
+       "The school has become a heritage inheritance base for local opera.",
+       "",
+       [
+        [
+         "heritage",
+         "n. 遗产（不可数，指文化或自然遗产）"
+        ],
+        [
+         "inheritance",
+         "n. 传承；继承"
+        ]
+       ]
+      ],
+      [
+       "非遗工坊",
+       "intangible heritage workshop",
+       "The intangible heritage workshop trains young people in traditional skills.",
+       "",
+       [
+        [
+         "intangible",
+         "adj. 无形的；非物质的"
+        ],
+        [
+         "heritage",
+         "n. 遗产（不可数，指文化或自然遗产）"
+        ]
+       ]
+      ],
+      [
+       "文物保护单位",
+       "cultural relic protection unit",
+       "The temple is listed as a national cultural relic protection unit.",
+       "",
+       [
+        [
+         "relic",
+         "n. 文物、遗迹"
+        ],
+        [
+         "protection unit",
+         "保护单位（unit 此处指「单位」）"
+        ]
+       ]
+      ],
+      [
+       "修复",
+       "restoration",
+       "The restoration of the ancient building took nearly ten years.",
        ""
       ]
      ]
@@ -237,19 +496,37 @@ window.CET6 = {
        "唐朝",
        "the Tang Dynasty",
        "Poetry flourished in the Tang Dynasty.",
-       ""
+       "",
+       [
+        [
+         "dynasty",
+         "n. 朝代"
+        ]
+       ]
       ],
       [
        "汉朝",
        "the Han Dynasty",
        "Buddhism was introduced to China in the Han Dynasty.",
-       ""
+       "",
+       [
+        [
+         "dynasty",
+         "n. 朝代"
+        ]
+       ]
       ],
       [
        "宋朝",
        "the Song Dynasty",
        "Tea drinking became popular in the Song Dynasty.",
-       ""
+       "",
+       [
+        [
+         "dynasty",
+         "n. 朝代"
+        ]
+       ]
       ],
       [
        "明清时期",
@@ -267,19 +544,37 @@ window.CET6 = {
        "起源于",
        "originate from",
        "The festival originated from an ancient harvest ritual.",
-       ""
+       "",
+       [
+        [
+         "originate",
+         "v. 起源（originate from 发源于）"
+        ]
+       ]
       ],
       [
        "传入中国",
        "be introduced to China",
        "Silk was introduced to the West along the Silk Road.",
-       "2013.12"
+       "2013.12",
+       [
+        [
+         "introduced",
+         "v. 传入；引进"
+        ]
+       ]
       ],
       [
        "鼎盛时期",
        "the heyday",
        "The city reached its heyday in the Tang Dynasty.",
-       ""
+       "",
+       [
+        [
+         "heyday",
+         "n. 鼎盛时期"
+        ]
+       ]
       ]
      ]
     },
@@ -308,49 +603,133 @@ window.CET6 = {
        "四书五经",
        "the Four Books and Five Classics",
        "Students in ancient China began with the Four Books and Five Classics.",
-       ""
+       "",
+       [
+        [
+         "the Four Books",
+         "四书：《大学》《中庸》《论语》《孟子》"
+        ],
+        [
+         "the Five Classics",
+         "五经：《诗》《书》《礼》《易》《春秋》"
+        ]
+       ]
       ],
       [
        "《论语》",
        "The Analects of Confucius",
        "The Analects of Confucius records the words of Confucius.",
-       "2020.09"
+       "2020.09",
+       [
+        [
+         "Analects",
+         "n. 《论语》"
+        ],
+        [
+         "Confucius",
+         "n. 孔子"
+        ]
+       ]
       ],
       [
        "科举制度",
        "the imperial examination system",
        "The imperial examination system lasted for over a thousand years.",
-       ""
+       "",
+       [
+        [
+         "imperial",
+         "adj. 帝制的；科举的"
+        ]
+       ]
       ],
       [
        "天人合一",
        "harmony between humanity and nature",
        "The idea of harmony between humanity and nature is deeply rooted.",
-       ""
+       "",
+       [
+        [
+         "harmony",
+         "n. 和谐"
+        ],
+        [
+         "humanity",
+         "n. 人类；人性"
+        ]
+       ]
       ],
       [
        "中庸",
        "the doctrine of the mean",
        "The doctrine of the mean stresses balance.",
-       ""
+       "",
+       [
+        [
+         "doctrine",
+         "n. 学说；教义"
+        ],
+        [
+         "the mean",
+         "n. 中庸；中道"
+        ]
+       ]
       ],
       [
        "孝道",
        "filial piety",
        "Filial piety remains important in modern China.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "filial",
+         "adj. 子女的；孝顺的"
+        ],
+        [
+         "piety",
+         "n. 虔敬；孝道"
+        ]
+       ]
       ],
       [
        "仁义礼智信",
        "benevolence, righteousness, propriety, wisdom and fidelity",
        "These five virtues are central to Confucian thought.",
-       ""
+       "",
+       [
+        [
+         "benevolence",
+         "n. 仁"
+        ],
+        [
+         "righteousness",
+         "n. 义"
+        ],
+        [
+         "propriety",
+         "n. 礼"
+        ],
+        [
+         "wisdom",
+         "n. 智"
+        ],
+        [
+         "fidelity",
+         "n. 信"
+        ]
+       ]
       ],
       [
        "中医",
        "traditional Chinese medicine",
        "Traditional Chinese medicine is now practiced worldwide.",
-       ""
+       "",
+       [
+        [
+         "traditional Chinese medicine",
+         "中医学（常缩写 TCM）"
+        ]
+       ]
       ],
       [
        "针灸",
@@ -362,6 +741,58 @@ window.CET6 = {
        "养生",
        "health preservation",
        "Health preservation is a popular topic among young people.",
+       "",
+       [
+        [
+         "preservation",
+         "n. 保护；保存"
+        ]
+       ]
+      ],
+      [
+       "《道德经》",
+       "the Tao Te Ching",
+       "The Tao Te Ching is one of the most translated books in the world.",
+       ""
+      ],
+      [
+       "《孙子兵法》",
+       "The Art of War",
+       "The Art of War is still studied by military academies today.",
+       ""
+      ],
+      [
+       "阴阳",
+       "yin and yang",
+       "Traditional Chinese medicine is based on the balance of yin and yang.",
+       "",
+       [
+        [
+         "yin",
+         "n. 阴"
+        ],
+        [
+         "yang",
+         "n. 阳"
+        ]
+       ]
+      ],
+      [
+       "五行",
+       "the five elements",
+       "The five elements are metal, wood, water, fire and earth.",
+       "",
+       [
+        [
+         "the five elements",
+         "五行：金、木、水、火、土"
+        ]
+       ]
+      ],
+      [
+       "理学",
+       "Neo-Confucianism",
+       "Neo-Confucianism shaped Chinese thought from the Song Dynasty onward.",
        ""
       ]
      ]
@@ -373,67 +804,133 @@ window.CET6 = {
        "春节",
        "the Spring Festival",
        "The Spring Festival is the most important festival in China.",
-       ""
+       "",
+       [
+        [
+         "Spring Festival",
+         "春节（不是 Spring Holiday）"
+        ]
+       ]
       ],
       [
        "元宵节",
        "the Lantern Festival",
        "People eat sweet dumplings during the Lantern Festival.",
-       ""
+       "",
+       [
+        [
+         "Lantern",
+         "n. 灯笼（元宵赏灯，故译 Lantern）"
+        ]
+       ]
       ],
       [
        "清明节",
        "the Qingming Festival",
        "Families sweep tombs during the Qingming Festival.",
-       ""
+       "",
+       [
+        [
+         "Qingming",
+         "清明（节气名，音译 + Festival）"
+        ]
+       ]
       ],
       [
        "端午节",
        "the Dragon Boat Festival",
        "The Dragon Boat Festival honors an ancient poet.",
-       ""
+       "",
+       [
+        [
+         "Dragon Boat",
+         "龙舟（赛龙舟是端午标志，故译 Dragon Boat）"
+        ]
+       ]
       ],
       [
        "中秋节",
        "the Mid-Autumn Festival",
        "Families gather to admire the full moon on the Mid-Autumn Festival.",
-       ""
+       "",
+       [
+        [
+         "Mid-Autumn",
+         "中秋（Mid- 表「中」，Autumn 秋）"
+        ]
+       ]
       ],
       [
        "重阳节",
        "the Double Ninth Festival",
        "People climb hills on the Double Ninth Festival.",
-       ""
+       "",
+       [
+        [
+         "Double Ninth",
+         "重九（农历九月初九，Double 双重 + Ninth 九）"
+        ]
+       ]
       ],
       [
        "七夕节",
        "the Qixi Festival",
        "The Qixi Festival is known as Chinese Valentine's Day.",
-       ""
+       "",
+       [
+        [
+         "Qixi",
+         "七夕（音译，指农历七月初七夜）"
+        ]
+       ]
       ],
       [
        "农历",
        "the lunar calendar",
        "The festival falls on the fifth day of the fifth lunar month.",
-       ""
+       "",
+       [
+        [
+         "lunar",
+         "adj. 月球的；农历的"
+        ]
+       ]
       ],
       [
        "二十四节气",
        "the 24 solar terms",
        "The 24 solar terms guided farming in ancient China.",
-       ""
+       "",
+       [
+        [
+         "solar terms",
+         "n. 节气（按太阳运行划分的二十四段）"
+        ]
+       ]
       ],
       [
        "年夜饭",
        "reunion dinner",
        "The whole family enjoys a lavish reunion dinner.",
-       ""
+       "",
+       [
+        [
+         "reunion",
+         "n. 团聚"
+        ]
+       ]
       ],
       [
        "红包",
        "red envelope",
        "Children receive red envelopes from their elders.",
-       ""
+       "",
+       [
+        [
+         "envelope",
+         "n. 信封（red envelope 红包）"
+        ]
+       ]
       ],
       [
        "拜年",
@@ -451,7 +948,13 @@ window.CET6 = {
        "扫墓",
        "sweep tombs",
        "They sweep tombs to honor the deceased.",
-       ""
+       "",
+       [
+        [
+         "tombs",
+         "n. 坟墓"
+        ]
+       ]
       ],
       [
        "赏月",
@@ -482,6 +985,48 @@ window.CET6 = {
        "climb heights",
        "Climbing heights is said to bring good luck.",
        ""
+      ],
+      [
+       "腊八节",
+       "the Laba Festival",
+       "People eat Laba porridge on the eighth day of the twelfth lunar month.",
+       "",
+       [
+        [
+         "Laba",
+         "腊八（音译，农历十二月初八）"
+        ]
+       ]
+      ],
+      [
+       "庙会",
+       "temple fair",
+       "The temple fair is crowded with visitors during the Spring Festival.",
+       ""
+      ],
+      [
+       "舞龙舞狮",
+       "dragon and lion dance",
+       "Dragon and lion dance is performed to bring good luck.",
+       ""
+      ],
+      [
+       "泼水节",
+       "the Water-Splashing Festival",
+       "The Water-Splashing Festival is celebrated by the Dai people.",
+       "",
+       [
+        [
+         "Water-Splashing",
+         "泼水（splash v. 泼洒）"
+        ]
+       ]
+      ],
+      [
+       "那达慕",
+       "the Nadam Fair",
+       "The Nadam Fair features horse racing and wrestling.",
+       ""
       ]
      ]
     },
@@ -498,37 +1043,85 @@ window.CET6 = {
        "汉字",
        "Chinese characters",
        "Chinese characters have evolved over thousands of years.",
-       ""
+       "",
+       [
+        [
+         "characters",
+         "n. 汉字；字符"
+        ]
+       ]
       ],
       [
        "甲骨文",
        "oracle bone script",
        "Oracle bone script is the earliest known Chinese writing.",
-       ""
+       "",
+       [
+        [
+         "oracle",
+         "n. 甲骨；神谕"
+        ],
+        [
+         "script",
+         "n. 文字；书写体"
+        ]
+       ]
       ],
       [
        "简体字",
        "simplified characters",
        "Simplified characters are used in daily life today.",
-       ""
+       "",
+       [
+        [
+         "characters",
+         "n. 汉字；字符"
+        ]
+       ]
       ],
       [
        "审美境界",
        "aesthetic realm",
        "Calligraphy raises writing to an aesthetic realm.",
-       ""
+       "",
+       [
+        [
+         "aesthetic",
+         "adj. 审美的；美学的"
+        ],
+        [
+         "realm",
+         "n. 境界；领域"
+        ]
+       ]
       ],
       [
        "国画",
        "traditional Chinese painting",
        "Traditional Chinese painting values empty space.",
-       ""
+       "",
+       [
+        [
+         "traditional Chinese painting",
+         "国画（不用 Chinese picture）"
+        ]
+       ]
       ],
       [
        "水墨画",
        "ink and wash painting",
        "Ink and wash painting uses only black ink and water.",
-       ""
+       "",
+       [
+        [
+         "ink",
+         "n. 墨"
+        ],
+        [
+         "wash",
+         "n. 渲染；淡彩"
+        ]
+       ]
       ],
       [
        "剪纸",
@@ -546,7 +1139,13 @@ window.CET6 = {
        "京剧",
        "Peking Opera",
        "Peking Opera combines singing, dancing and acrobatics.",
-       ""
+       "",
+       [
+        [
+         "opera",
+         "n. 戏曲；歌剧"
+        ]
+       ]
       ],
       [
        "戏曲",
@@ -558,7 +1157,13 @@ window.CET6 = {
        "皮影戏",
        "shadow puppetry",
        "Shadow puppetry is performed behind a lit screen.",
-       ""
+       "",
+       [
+        [
+         "puppetry",
+         "n. 木偶戏"
+        ]
+       ]
       ],
       [
        "太极拳",
@@ -570,7 +1175,13 @@ window.CET6 = {
        "武术",
        "martial arts",
        "Chinese martial arts emphasize both strength and spirit.",
-       ""
+       "",
+       [
+        [
+         "martial",
+         "adj. 武术的；军事的"
+        ]
+       ]
       ],
       [
        "瓷器",
@@ -582,7 +1193,13 @@ window.CET6 = {
        "青花瓷",
        "blue-and-white porcelain",
        "Blue-and-white porcelain reached its peak in the Ming Dynasty.",
-       ""
+       "",
+       [
+        [
+         "porcelain",
+         "n. 瓷器"
+        ]
+       ]
       ],
       [
        "丝绸",
@@ -594,13 +1211,123 @@ window.CET6 = {
        "扇子",
        "folding fan",
        "The folding fan is both useful and decorative.",
-       "2024.06"
+       "2024.06",
+       [
+        [
+         "folding fan",
+         "折扇（folding 可折叠的；fan 扇子）"
+        ]
+       ]
       ],
       [
        "榫卯结构",
        "mortise and tenon structure",
        "Mortise and tenon structure needs no nails.",
+       "",
+       [
+        [
+         "mortise",
+         "n. 榫（榫头，凸出部分）"
+        ],
+        [
+         "tenon",
+         "n. 卯（榫眼，凹进部分）"
+        ]
+       ]
+      ],
+      [
+       "木雕",
+       "wood carving",
+       "The wood carving on the door dates back to the Qing Dynasty.",
+       "",
+       [
+        [
+         "carving",
+         "n. 雕刻"
+        ]
+       ]
+      ],
+      [
+       "玉雕",
+       "jade carving",
+       "Jade carving requires both skill and patience.",
+       "",
+       [
+        [
+         "jade",
+         "n. 玉"
+        ],
+        [
+         "carving",
+         "n. 雕刻"
+        ]
+       ]
+      ],
+      [
+       "漆器",
+       "lacquerware",
+       "Chinese lacquerware is valued for its smooth, glossy surface.",
        ""
+      ],
+      [
+       "景泰蓝",
+       "cloisonné",
+       "Cloisonné is known for its bright blue enamel.",
+       ""
+      ],
+      [
+       "年画",
+       "New Year painting",
+       "New Year paintings were once pasted on every door in the village.",
+       "",
+       [
+        [
+         "New Year painting",
+         "年画（过年贴的画）"
+        ]
+       ]
+      ],
+      [
+       "泥塑",
+       "clay sculpture",
+       "The clay sculpture is shaped entirely by hand.",
+       "",
+       [
+        [
+         "sculpture",
+         "n. 雕塑"
+        ]
+       ]
+      ],
+      [
+       "蜡染",
+       "batik",
+       "Batik is a traditional dyeing technique of southwestern China.",
+       ""
+      ],
+      [
+       "古琴",
+       "the guqin",
+       "The guqin has been played in China for over three thousand years.",
+       "",
+       [
+        [
+         "guqin",
+         "n. 古琴"
+        ]
+       ]
+      ],
+      [
+       "篆刻",
+       "seal carving",
+       "Seal carving combines calligraphy with engraving.",
+       "",
+       [
+        [
+         "carving",
+         "n. 雕刻"
+        ]
+       ]
       ]
      ]
     },
@@ -617,7 +1344,13 @@ window.CET6 = {
        "四大发明",
        "the Four Great Inventions",
        "The Four Great Inventions changed the world.",
-       ""
+       "",
+       [
+        [
+         "the Four Great Inventions",
+         "四大发明：造纸术、印刷术、火药、指南针"
+        ]
+       ]
       ],
       [
        "造纸术",
@@ -641,7 +1374,13 @@ window.CET6 = {
        "指南针",
        "the compass",
        "The compass made ocean navigation possible.",
-       ""
+       "",
+       [
+        [
+         "compass",
+         "n. 指南针；罗盘"
+        ]
+       ]
       ],
       [
        "长城",
@@ -653,31 +1392,111 @@ window.CET6 = {
        "故宫",
        "the Forbidden City",
        "The Forbidden City served as the imperial palace.",
-       ""
+       "",
+       [
+        [
+         "Forbidden",
+         "adj. 禁止的（Forbidden City 紫禁城）"
+        ]
+       ]
       ],
       [
        "兵马俑",
        "the Terracotta Warriors",
        "The Terracotta Warriors were discovered in 1974.",
-       ""
+       "",
+       [
+        [
+         "Terracotta",
+         "n. 陶土（兵马俑）"
+        ],
+        [
+         "Warriors",
+         "n. 武士（复数）"
+        ]
+       ]
       ],
       [
        "敦煌莫高窟",
        "the Mogao Caves",
        "The Mogao Caves are famous for their murals.",
-       ""
+       "",
+       [
+        [
+         "Mogao",
+         "莫高（地名音译）"
+        ],
+        [
+         "Caves",
+         "n. 石窟"
+        ]
+       ]
       ],
       [
        "古典园林",
        "classical gardens",
        "Suzhou's classical gardens are a UNESCO World Heritage site.",
-       ""
+       "",
+       [
+        [
+         "classical",
+         "adj. 古典的"
+        ]
+       ]
       ],
       [
        "大运河",
        "the Grand Canal",
        "The Grand Canal linked the north and the south.",
+       "",
+       [
+        [
+         "canal",
+         "n. 运河"
+        ]
+       ]
+      ],
+      [
+       "布达拉宫",
+       "the Potala Palace",
+       "The Potala Palace stands on a hill in the center of Lhasa.",
+       "",
+       [
+        [
+         "palace",
+         "n. 宫殿"
+        ]
+       ]
+      ],
+      [
+       "天坛",
+       "the Temple of Heaven",
+       "The Temple of Heaven is famous for its circular architecture.",
        ""
+      ],
+      [
+       "苏州园林",
+       "the classical gardens of Suzhou",
+       "The classical gardens of Suzhou are a masterpiece of Chinese landscape design.",
+       "",
+       [
+        [
+         "classical",
+         "adj. 古典的"
+        ]
+       ]
+      ],
+      [
+       "算盘",
+       "the abacus",
+       "The abacus was used for calculation long before electronic calculators.",
+       "",
+       [
+        [
+         "abacus",
+         "n. 算盘"
+        ]
+       ]
       ]
      ]
     }
@@ -697,13 +1516,25 @@ window.CET6 = {
        "尊老爱幼",
        "respect the elderly and care for the young",
        "Respecting the elderly is a traditional virtue of the Chinese nation.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ],
       [
        "尊师重教",
        "respect teachers and value education",
        "China has a long tradition of respecting teachers and valuing education.",
-       "2026.06"
+       "2026.06",
+       [
+        [
+         "value education",
+         "重视教育（value 此处作动词「重视」，不是名词「价值」）"
+        ]
+       ]
       ],
       [
        "尊师重道",
@@ -715,7 +1546,21 @@ window.CET6 = {
        "孝亲敬老",
        "filial piety and respect for the elderly",
        "Filial piety and respect for the elderly are deeply rooted in China.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "filial",
+         "adj. 子女的；孝顺的"
+        ],
+        [
+         "piety",
+         "n. 虔敬；孝道"
+        ],
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ],
       [
        "节俭",
@@ -727,55 +1572,117 @@ window.CET6 = {
        "勤俭节约",
        "diligence and thrift",
        "Diligence and thrift have been passed down for generations.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "diligence",
+         "n. 勤奋"
+        ],
+        [
+         "thrift",
+         "n. 节俭"
+        ]
+       ]
       ],
       [
        "诚实守信",
        "be honest and trustworthy",
        "Businesses must be honest and trustworthy.",
-       ""
+       "",
+       [
+        [
+         "trustworthy",
+         "adj. 值得信赖的"
+        ]
+       ]
       ],
       [
        "诚信",
        "honesty and integrity",
        "Honesty and integrity are the basis of trust.",
-       ""
+       "",
+       [
+        [
+         "integrity",
+         "n. 诚信；正直"
+        ]
+       ]
       ],
       [
        "助人为乐",
        "take pleasure in helping others",
        "She takes pleasure in helping others.",
-       ""
+       "",
+       [
+        [
+         "take pleasure in",
+         "以…为乐（固定搭配 take pleasure in doing）"
+        ]
+       ]
       ],
       [
        "见义勇为",
        "act courageously for a just cause",
        "He acted courageously for a just cause.",
-       ""
+       "",
+       [
+        [
+         "courageously",
+         "adv. 勇敢地"
+        ]
+       ]
       ],
       [
        "无私奉献",
        "selfless dedication",
        "Doctors showed selfless dedication during the crisis.",
-       ""
+       "",
+       [
+        [
+         "selfless",
+         "adj. 无私的"
+        ],
+        [
+         "dedication",
+         "n. 奉献；敬业"
+        ]
+       ]
       ],
       [
        "敬业",
        "dedication to one's work",
        "Dedication to one's work is highly respected.",
-       ""
+       "",
+       [
+        [
+         "dedication",
+         "n. 奉献；敬业"
+        ]
+       ]
       ],
       [
        "自强不息",
        "strive constantly for self-improvement",
        "The Chinese people have always strived constantly for self-improvement.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "strive",
+         "v. 努力；奋斗"
+        ]
+       ]
       ],
       [
        "拾金不昧",
        "return lost property to its owner",
        "The boy returned the wallet, showing honesty.",
-       ""
+       "",
+       [
+        [
+         "property",
+         "n. 财产；财物"
+        ]
+       ]
       ]
      ]
     },
@@ -792,7 +1699,13 @@ window.CET6 = {
        "餐桌礼仪",
        "table manners",
        "Table manners are an important part of Chinese culture.",
-       "2026.06"
+       "2026.06",
+       [
+        [
+         "manners",
+         "n. 礼仪；举止"
+        ]
+       ]
       ],
       [
        "座次安排",
@@ -816,7 +1729,17 @@ window.CET6 = {
        "礼尚往来",
        "courtesy demands reciprocity",
        "Chinese people follow the tradition of courtesy demands reciprocity.",
-       "2026.06"
+       "2026.06",
+       [
+        [
+         "courtesy",
+         "n. 礼节；礼貌"
+        ],
+        [
+         "reciprocity",
+         "n. 互惠；礼尚往来"
+        ]
+       ]
       ],
       [
        "人情往来",
@@ -846,7 +1769,13 @@ window.CET6 = {
        "表达谢意",
        "express one's gratitude",
        "She expressed her gratitude with a handwritten card.",
-       ""
+       "",
+       [
+        [
+         "gratitude",
+         "n. 感激"
+        ]
+       ]
       ],
       [
        "维系关系",
@@ -858,13 +1787,25 @@ window.CET6 = {
        "人际交往",
        "interpersonal communication",
        "Good manners matter in interpersonal communication.",
-       ""
+       "",
+       [
+        [
+         "interpersonal",
+         "adj. 人际的"
+        ]
+       ]
       ],
       [
        "和睦相处",
        "live in harmony",
        "Neighbors should live in harmony.",
-       ""
+       "",
+       [
+        [
+         "harmony",
+         "n. 和谐"
+        ]
+       ]
       ],
       [
        "融洽",
@@ -887,37 +1828,81 @@ window.CET6 = {
        "家训",
        "family precepts",
        "The family precepts have been passed down for centuries.",
-       ""
+       "",
+       [
+        [
+         "precepts",
+         "n. 家训；戒律"
+        ]
+       ]
       ],
       [
        "修身齐家",
        "cultivate oneself and regulate the family",
        "Ancient scholars sought to cultivate themselves and regulate their families.",
-       ""
+       "",
+       [
+        [
+         "cultivate",
+         "v. 培养；修身"
+        ],
+        [
+         "regulate",
+         "v. 约束；管理"
+        ]
+       ]
       ],
       [
        "勤俭持家",
        "run the household diligently and thriftily",
        "Her grandmother ran the household diligently and thriftily.",
-       ""
+       "",
+       [
+        [
+         "diligently",
+         "adv. 勤勉地"
+        ],
+        [
+         "thriftily",
+         "adv. 节俭地"
+        ]
+       ]
       ],
       [
        "社会风气",
        "social atmosphere",
        "Public campaigns have improved the social atmosphere.",
-       ""
+       "",
+       [
+        [
+         "atmosphere",
+         "n. 氛围；气氛"
+        ]
+       ]
       ],
       [
        "社会准则",
        "social norms",
        "Sharing meals is a social norm in China.",
-       ""
+       "",
+       [
+        [
+         "norms",
+         "n. 规范；准则"
+        ]
+       ]
       ],
       [
        "行为规范",
        "code of conduct",
        "Respecting the elderly is a widely followed code of conduct.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "conduct",
+         "n. 行为；举止"
+        ]
+       ]
       ],
       [
        "正能量",
@@ -947,13 +1932,25 @@ window.CET6 = {
        "志愿服务",
        "voluntary service",
        "Voluntary service has become popular among students.",
-       ""
+       "",
+       [
+        [
+         "voluntary",
+         "adj. 志愿的"
+        ]
+       ]
       ],
       [
        "公益广告",
        "public service advertisement",
        "Public service advertisements raise public awareness.",
-       ""
+       "",
+       [
+        [
+         "public service advertisement",
+         "公益广告（public service 公共服务的）"
+        ]
+       ]
       ],
       [
        "慈善",
@@ -965,7 +1962,13 @@ window.CET6 = {
        "光盘行动",
        "the Clean Plate campaign",
        "The Clean Plate campaign aims to cut food waste.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "campaign",
+         "n. 运动；专项活动"
+        ]
+       ]
       ],
       [
        "反对浪费",
@@ -977,7 +1980,13 @@ window.CET6 = {
        "理性消费",
        "rational consumption",
        "Frugality reflects a philosophy of rational consumption.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "consumption",
+         "n. 消费"
+        ]
+       ]
       ],
       [
        "过度消费",
@@ -989,7 +1998,13 @@ window.CET6 = {
        "节约型社会",
        "a resource-conserving society",
        "China is building a resource-conserving society.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "resource-conserving",
+         "节约资源的（conserve v. 节约；-ing 构成定语）"
+        ]
+       ]
       ],
       [
        "绿色过节",
@@ -1015,7 +2030,13 @@ window.CET6 = {
        "改革开放",
        "the Reform and Opening-up policy",
        "China's economy has grown rapidly since the Reform and Opening-up policy.",
-       ""
+       "",
+       [
+        [
+         "the Reform and Opening-up policy",
+         "改革开放（专有政策名，首字母大写 + policy）"
+        ]
+       ]
       ],
       [
        "高质量发展",
@@ -1033,7 +2054,13 @@ window.CET6 = {
        "人均收入",
        "per capita income",
        "Per capita income has risen steadily.",
-       ""
+       "",
+       [
+        [
+         "per capita",
+         "人均（拉丁语，per = 每，capita = 人头）"
+        ]
+       ]
       ],
       [
        "生活水平",
@@ -1045,49 +2072,109 @@ window.CET6 = {
        "小康社会",
        "a moderately prosperous society",
        "China has built a moderately prosperous society in all respects.",
-       ""
+       "",
+       [
+        [
+         "prosperous",
+         "adj. 繁荣的；富裕的"
+        ]
+       ]
       ],
       [
        "共同富裕",
        "common prosperity",
        "Common prosperity is a long-term goal.",
-       ""
+       "",
+       [
+        [
+         "prosperity",
+         "n. 繁荣；富裕"
+        ]
+       ]
       ],
       [
        "社会主义市场经济",
        "the socialist market economy",
        "The socialist market economy combines planning and competition.",
-       ""
+       "",
+       [
+        [
+         "socialist market economy",
+         "社会主义市场经济（socialist 社会主义的，形容词形式）"
+        ]
+       ]
       ],
       [
        "供给侧结构性改革",
        "supply-side structural reform",
        "Supply-side structural reform has improved efficiency.",
-       ""
+       "",
+       [
+        [
+         "supply-side",
+         "供给侧"
+        ],
+        [
+         "structural",
+         "结构性的"
+        ]
+       ]
       ],
       [
        "创新驱动发展战略",
        "the innovation-driven development strategy",
        "China is pursuing the innovation-driven development strategy.",
-       ""
+       "",
+       [
+        [
+         "innovation-driven",
+         "创新驱动的"
+        ]
+       ]
       ],
       [
        "扩大内需",
        "expand domestic demand",
        "Policies were introduced to expand domestic demand.",
-       ""
+       "",
+       [
+        [
+         "domestic",
+         "adj. 国内的"
+        ],
+        [
+         "demand",
+         "n. 需求"
+        ]
+       ]
       ],
       [
        "双循环",
        "dual circulation",
        "The dual circulation strategy links domestic and global markets.",
-       ""
+       "",
+       [
+        [
+         "circulation",
+         "n. 循环；流通"
+        ]
+       ]
       ],
       [
        "一带一路",
        "the Belt and Road Initiative",
        "The Belt and Road Initiative promotes shared development.",
-       ""
+       "",
+       [
+        [
+         "the Belt and Road",
+         "一带一路（丝绸之路经济带 + 21 世纪海上丝绸之路）"
+        ],
+        [
+         "initiative",
+         "n. 倡议"
+        ]
+       ]
       ],
       [
        "自贸港",
@@ -1105,7 +2192,13 @@ window.CET6 = {
        "十四五规划",
        "the 14th Five-Year Plan",
        "The 14th Five-Year Plan focuses on innovation.",
-       ""
+       "",
+       [
+        [
+         "the 14th Five-Year Plan",
+         "十四五规划（序数词 + Five-Year，year 用单数）"
+        ]
+       ]
       ]
      ]
     },
@@ -1116,31 +2209,65 @@ window.CET6 = {
        "国有企业",
        "state-owned enterprises",
        "State-owned enterprises play a key role in infrastructure.",
-       ""
+       "",
+       [
+        [
+         "enterprises",
+         "n. 企业（复数）"
+        ]
+       ]
       ],
       [
        "民营企业",
        "private enterprises",
        "Private enterprises create most urban jobs.",
-       ""
+       "",
+       [
+        [
+         "enterprises",
+         "n. 企业（复数）"
+        ]
+       ]
       ],
       [
        "中小企业",
        "small and medium-sized enterprises",
        "Small and medium-sized enterprises need more support.",
-       ""
+       "",
+       [
+        [
+         "medium-sized",
+         "中等规模的"
+        ],
+        [
+         "enterprises",
+         "n. 企业"
+        ]
+       ]
       ],
       [
        "新兴产业",
        "emerging industries",
        "Emerging industries are growing fast.",
-       ""
+       "",
+       [
+        [
+         "emerging",
+         "adj. 新兴的"
+        ]
+       ]
       ],
       [
        "支柱产业",
        "pillar industries",
        "Tourism has become a pillar industry of the city.",
-       ""
+       "",
+       [
+        [
+         "pillar",
+         "n. 支柱"
+        ]
+       ]
       ],
       [
        "产业结构",
@@ -1152,13 +2279,25 @@ window.CET6 = {
        "产业升级",
        "industrial upgrading",
        "Technological progress drives industrial upgrading.",
-       ""
+       "",
+       [
+        [
+         "upgrading",
+         "n. 升级"
+        ]
+       ]
       ],
       [
        "实体经济",
        "the real economy",
        "Finance should serve the real economy.",
-       ""
+       "",
+       [
+        [
+         "real economy",
+         "实体经济（real 实体的，与 virtual 虚拟相对）"
+        ]
+       ]
       ],
       [
        "制造业",
@@ -1170,7 +2309,13 @@ window.CET6 = {
        "经济全球化",
        "economic globalization",
        "Economic globalization brings both opportunities and challenges.",
-       ""
+       "",
+       [
+        [
+         "globalization",
+         "n. 全球化"
+        ]
+       ]
       ],
       [
        "互利共赢",
@@ -1182,19 +2327,37 @@ window.CET6 = {
        "贸易顺差",
        "trade surplus",
        "The country recorded a large trade surplus.",
-       ""
+       "",
+       [
+        [
+         "surplus",
+         "n. 顺差；盈余"
+        ]
+       ]
       ],
       [
        "世界第二大经济体",
        "the world's second-largest economy",
        "China is now the world's second-largest economy.",
-       ""
+       "",
+       [
+        [
+         "second-largest",
+         "第二大"
+        ]
+       ]
       ],
       [
        "经济增长引擎",
        "an engine of economic growth",
        "The digital economy has become an engine of economic growth.",
-       ""
+       "",
+       [
+        [
+         "engine",
+         "n. 引擎、动力（an engine of growth 增长引擎）"
+        ]
+       ]
       ]
      ]
     },
@@ -1205,13 +2368,29 @@ window.CET6 = {
        "数字经济",
        "the digital economy",
        "The digital economy is booming in China.",
-       "2026.06"
+       "2026.06",
+       [
+        [
+         "digital economy",
+         "数字经济（digital 数字的，不是 number）"
+        ]
+       ]
       ],
       [
        "消费升级",
        "consumption upgrading",
        "Consumption upgrading has changed the retail market.",
-       ""
+       "",
+       [
+        [
+         "consumption",
+         "n. 消费"
+        ],
+        [
+         "upgrading",
+         "n. 升级"
+        ]
+       ]
       ],
       [
        "电子商务",
@@ -1223,7 +2402,13 @@ window.CET6 = {
        "网购平台",
        "online shopping platform",
        "Online shopping platforms offer next-day delivery.",
-       ""
+       "",
+       [
+        [
+         "online shopping platform",
+         "网购平台（online 线上的）"
+        ]
+       ]
       ],
       [
        "移动支付",
@@ -1241,25 +2426,53 @@ window.CET6 = {
        "共享经济",
        "the sharing economy",
        "The sharing economy has created new jobs.",
-       ""
+       "",
+       [
+        [
+         "sharing economy",
+         "共享经济（sharing 共享的，动名词作定语）"
+        ]
+       ]
       ],
       [
        "平台经济",
        "the platform economy",
        "The platform economy needs clearer rules.",
-       ""
+       "",
+       [
+        [
+         "platform economy",
+         "平台经济（platform n. 平台）"
+        ]
+       ]
       ],
       [
        "直播带货",
        "livestreaming e-commerce",
        "Livestreaming e-commerce boosted sales in poor counties.",
-       ""
+       "",
+       [
+        [
+         "livestreaming",
+         "n. 直播"
+        ]
+       ]
       ],
       [
        "直播助农",
        "livestreaming to boost rural sales",
        "Livestreaming to boost rural sales has helped farmers.",
-       ""
+       "",
+       [
+        [
+         "livestreaming",
+         "n. 直播"
+        ],
+        [
+         "boost",
+         "v. 提振；促进"
+        ]
+       ]
       ],
       [
        "国潮",
@@ -1283,25 +2496,53 @@ window.CET6 = {
        "消费券",
        "consumption vouchers",
        "The city issued consumption vouchers to boost spending.",
-       ""
+       "",
+       [
+        [
+         "consumption",
+         "n. 消费"
+        ],
+        [
+         "vouchers",
+         "n. 券；代金券"
+        ]
+       ]
       ],
       [
        "银发经济",
        "the silver economy",
        "The silver economy is expanding rapidly.",
-       ""
+       "",
+       [
+        [
+         "silver",
+         "adj. 银发的（silver 代指老年群体）"
+        ]
+       ]
       ],
       [
        "夜间经济",
        "the nighttime economy",
        "The nighttime economy has revived the old street.",
-       ""
+       "",
+       [
+        [
+         "nighttime",
+         "adj. 夜间的（一个词，不写 night time）"
+        ]
+       ]
       ],
       [
        "文旅融合",
        "the integration of culture and tourism",
        "The integration of culture and tourism has boosted local income.",
-       ""
+       "",
+       [
+        [
+         "integration",
+         "n. 融合；一体化"
+        ]
+       ]
       ],
       [
        "跨境电商",
@@ -1318,19 +2559,49 @@ window.CET6 = {
        "乡村振兴",
        "rural revitalization",
        "The rural revitalization strategy has changed the countryside.",
-       "2023.06"
+       "2023.06",
+       [
+        [
+         "revitalization",
+         "n. 振兴"
+        ]
+       ]
       ],
       [
        "脱贫攻坚",
        "poverty alleviation",
        "China's poverty alleviation efforts have lifted millions out of poverty.",
-       "2023.06"
+       "2023.06",
+       [
+        [
+         "poverty",
+         "n. 贫困"
+        ],
+        [
+         "alleviation",
+         "n. 缓解；脱贫"
+        ]
+       ]
       ],
       [
        "精准扶贫",
        "targeted poverty alleviation",
        "Targeted poverty alleviation focuses on each household.",
-       "2023.06"
+       "2023.06",
+       [
+        [
+         "targeted",
+         "adj. 精准的；有针对性的"
+        ],
+        [
+         "poverty",
+         "n. 贫困"
+        ],
+        [
+         "alleviation",
+         "n. 缓解；脱贫"
+        ]
+       ]
       ],
       [
        "城镇化",
@@ -1342,7 +2613,13 @@ window.CET6 = {
        "城乡差距",
        "the urban-rural gap",
        "The urban-rural gap is narrowing.",
-       ""
+       "",
+       [
+        [
+         "urban-rural",
+         "城乡（urban 城市的 / rural 乡村的，并列用连字符）"
+        ]
+       ]
       ],
       [
        "缩小差距",
@@ -1366,7 +2643,13 @@ window.CET6 = {
        "特色产业",
        "industries with local characteristics",
        "Tea growing has become an industry with local characteristics.",
-       ""
+       "",
+       [
+        [
+         "characteristics",
+         "n. 特色；特征"
+        ]
+       ]
       ]
      ]
     },
@@ -1427,19 +2710,41 @@ window.CET6 = {
        "人工智能",
        "artificial intelligence (AI)",
        "Artificial intelligence is changing the way we work.",
-       ""
+       "",
+       [
+        [
+         "artificial",
+         "adj. 人工的"
+        ],
+        [
+         "intelligence",
+         "n. 智能；智力"
+        ]
+       ]
       ],
       [
        "大语言模型",
        "large language model (LLM)",
        "Large language models can write and translate text.",
-       ""
+       "",
+       [
+        [
+         "large language model",
+         "大语言模型（large 指参数规模大，不是 big）"
+        ]
+       ]
       ],
       [
        "生成式人工智能",
        "generative AI",
        "Generative AI can produce images and videos.",
-       ""
+       "",
+       [
+        [
+         "generative",
+         "adj. 生成式的"
+        ]
+       ]
       ],
       [
        "深度学习",
@@ -1451,7 +2756,13 @@ window.CET6 = {
        "神经网络",
        "neural network",
        "The neural network is trained on huge amounts of data.",
-       ""
+       "",
+       [
+        [
+         "neural",
+         "adj. 神经的"
+        ]
+       ]
       ],
       [
        "算法",
@@ -1463,7 +2774,17 @@ window.CET6 = {
        "算力",
        "computing power",
        "Computing power is the foundation of AI development.",
-       ""
+       "",
+       [
+        [
+         "computing",
+         "n. 计算"
+        ],
+        [
+         "power",
+         "n. 实力；力量"
+        ]
+       ]
       ],
       [
        "数据中心",
@@ -1487,37 +2808,81 @@ window.CET6 = {
        "人脸识别",
        "facial recognition",
        "Facial recognition is used at station entrances.",
-       ""
+       "",
+       [
+        [
+         "facial",
+         "adj. 面部的"
+        ]
+       ]
       ],
       [
        "智能语音助手",
        "intelligent voice assistant",
        "Intelligent voice assistants are common in Chinese homes.",
-       ""
+       "",
+       [
+        [
+         "intelligent voice assistant",
+         "智能语音助手（intelligent 有智能的 / voice 语音）"
+        ]
+       ]
       ],
       [
        "智能客服",
        "intelligent customer service",
        "Intelligent customer service handles most routine questions.",
-       ""
+       "",
+       [
+        [
+         "customer service",
+         "客服（不可数，不加 s）"
+        ]
+       ]
       ],
       [
        "算法推荐",
        "algorithmic recommendation",
        "Algorithmic recommendation shapes what young people read.",
-       ""
+       "",
+       [
+        [
+         "algorithmic",
+         "adj. 算法的"
+        ],
+        [
+         "recommendation",
+         "n. 推荐"
+        ]
+       ]
       ],
       [
        "具身智能",
        "embodied intelligence",
        "Embodied intelligence allows robots to interact with the world.",
-       ""
+       "",
+       [
+        [
+         "embodied",
+         "adj. 具身的（embodied AI 具身智能）"
+        ],
+        [
+         "intelligence",
+         "n. 智能；智力"
+        ]
+       ]
       ],
       [
        "人形机器人",
        "humanoid robots",
        "Humanoid robots performed at the opening ceremony.",
-       ""
+       "",
+       [
+        [
+         "humanoid",
+         "adj. 人形的"
+        ]
+       ]
       ],
       [
        "工业机器人",
@@ -1541,7 +2906,13 @@ window.CET6 = {
        "数字鸿沟",
        "the digital divide",
        "The digital divide excludes many elderly people.",
-       ""
+       "",
+       [
+        [
+         "divide",
+         "n. 鸿沟（此处作名词，非「分开」）"
+        ]
+       ]
       ]
      ]
     },
@@ -1558,7 +2929,13 @@ window.CET6 = {
        "数字化转型",
        "digital transformation",
        "Small firms are speeding up their digital transformation.",
-       ""
+       "",
+       [
+        [
+         "transformation",
+         "n. 转化；转变"
+        ]
+       ]
       ],
       [
        "大数据",
@@ -1570,7 +2947,13 @@ window.CET6 = {
        "云计算",
        "cloud computing",
        "Cloud computing lowers the cost of starting a business.",
-       ""
+       "",
+       [
+        [
+         "computing",
+         "n. 计算"
+        ]
+       ]
       ],
       [
        "区块链",
@@ -1582,7 +2965,13 @@ window.CET6 = {
        "物联网",
        "the Internet of Things",
        "The Internet of Things connects home appliances.",
-       ""
+       "",
+       [
+        [
+         "Things",
+         "n. 物（指物理设备）"
+        ]
+       ]
       ],
       [
        "5G 网络",
@@ -1600,13 +2989,29 @@ window.CET6 = {
        "量子计算",
        "quantum computing",
        "Quantum computing could solve problems far faster.",
-       ""
+       "",
+       [
+        [
+         "quantum",
+         "adj. 量子的"
+        ],
+        [
+         "computing",
+         "n. 计算"
+        ]
+       ]
       ],
       [
        "量子通信",
        "quantum communication",
        "China leads in quantum communication research.",
-       ""
+       "",
+       [
+        [
+         "quantum",
+         "adj. 量子的"
+        ]
+       ]
       ],
       [
        "芯片",
@@ -1642,7 +3047,13 @@ window.CET6 = {
        "隐私保护",
        "privacy protection",
        "Privacy protection matters in the digital age.",
-       ""
+       "",
+       [
+        [
+         "privacy",
+         "n. 隐私"
+        ]
+       ]
       ],
       [
        "数字人民币",
@@ -1666,7 +3077,13 @@ window.CET6 = {
        "在线问诊",
        "online medical consultation",
        "Online medical consultation saves patients a long trip.",
-       ""
+       "",
+       [
+        [
+         "consultation",
+         "n. 问诊；咨询"
+        ]
+       ]
       ],
       [
        "远程医疗",
@@ -1690,13 +3107,29 @@ window.CET6 = {
        "无人超市",
        "unmanned store",
        "The unmanned store is open around the clock.",
-       ""
+       "",
+       [
+        [
+         "unmanned",
+         "adj. 无人的"
+        ]
+       ]
       ],
       [
        "刷脸支付",
        "facial recognition payment",
        "Facial recognition payment takes only a second.",
-       ""
+       "",
+       [
+        [
+         "facial",
+         "adj. 面部的"
+        ],
+        [
+         "recognition",
+         "n. 识别；认可"
+        ]
+       ]
       ],
       [
        "智能家居",
@@ -1708,7 +3141,13 @@ window.CET6 = {
        "可穿戴设备",
        "wearable devices",
        "Wearable devices monitor heart rate and sleep.",
-       ""
+       "",
+       [
+        [
+         "wearable",
+         "adj. 可穿戴的"
+        ]
+       ]
       ],
       [
        "3D 打印",
@@ -1720,25 +3159,49 @@ window.CET6 = {
        "元宇宙",
        "the metaverse",
        "The metaverse is still at an early stage.",
-       ""
+       "",
+       [
+        [
+         "metaverse",
+         "n. 元宇宙"
+        ]
+       ]
       ],
       [
        "虚拟现实",
        "virtual reality (VR)",
        "Virtual reality lets visitors tour the palace.",
-       ""
+       "",
+       [
+        [
+         "virtual reality",
+         "虚拟现实（virtual 虚拟的；reality 现实）"
+        ]
+       ]
       ],
       [
        "增强现实",
        "augmented reality (AR)",
        "Augmented reality brings exhibits to life.",
-       ""
+       "",
+       [
+        [
+         "augmented",
+         "adj. 增强的"
+        ]
+       ]
       ],
       [
        "沉浸式体验",
        "immersive experience",
        "The digital museum offers an immersive experience.",
-       ""
+       "",
+       [
+        [
+         "immersive",
+         "adj. 沉浸式的"
+        ]
+       ]
       ]
      ]
     },
@@ -1755,7 +3218,13 @@ window.CET6 = {
        "短视频平台",
        "short video platforms",
        "Opera is spread through short video platforms.",
-       "2026.06"
+       "2026.06",
+       [
+        [
+         "short video",
+         "短视频（不用 short video clips 啰嗦）"
+        ]
+       ]
       ],
       [
        "直播",
@@ -1803,7 +3272,13 @@ window.CET6 = {
        "信息茧房",
        "information cocoon",
        "Algorithms may trap users in an information cocoon.",
-       ""
+       "",
+       [
+        [
+         "cocoon",
+         "n. 茧房"
+        ]
+       ]
       ],
       [
        "网络暴力",
@@ -1826,7 +3301,13 @@ window.CET6 = {
        "探月工程",
        "the lunar exploration program",
        "The lunar exploration program has achieved new breakthroughs.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "lunar",
+         "adj. 月球的；农历的"
+        ]
+       ]
       ],
       [
        "空间站",
@@ -1850,13 +3331,29 @@ window.CET6 = {
        "北斗导航",
        "the BeiDou Navigation Satellite System",
        "The BeiDou system provides global positioning services.",
-       ""
+       "",
+       [
+        [
+         "navigation",
+         "n. 导航"
+        ],
+        [
+         "satellite",
+         "n. 卫星"
+        ]
+       ]
       ],
       [
        "低空经济",
        "the low-altitude economy",
        "The low-altitude economy relies on drones and small aircraft.",
-       ""
+       "",
+       [
+        [
+         "low-altitude",
+         "低空（altitude n. 海拔、高度）"
+        ]
+       ]
       ],
       [
        "无人机",
@@ -1898,7 +3395,13 @@ window.CET6 = {
        "技术突破",
        "technological breakthrough",
        "They achieved a major technological breakthrough.",
-       ""
+       "",
+       [
+        [
+         "breakthrough",
+         "n. 突破"
+        ]
+       ]
       ],
       [
        "尖端技术",
@@ -1936,31 +3439,61 @@ window.CET6 = {
        "新能源汽车",
        "new energy vehicles (NEVs)",
        "China is the largest market for new energy vehicles.",
-       ""
+       "",
+       [
+        [
+         "new energy vehicles",
+         "新能源汽车（new energy 新能源，不说 new power）"
+        ]
+       ]
       ],
       [
        "电动汽车",
        "electric vehicles (EVs)",
        "Electric vehicles produce no exhaust fumes.",
-       ""
+       "",
+       [
+        [
+         "electric vehicles",
+         "电动汽车（electric 用电的，不是 electrical）"
+        ]
+       ]
       ],
       [
        "混合动力",
        "hybrid vehicles",
        "Hybrid vehicles are popular during the transition.",
-       ""
+       "",
+       [
+        [
+         "hybrid",
+         "adj. 混合的"
+        ]
+       ]
       ],
       [
        "动力电池",
        "power battery",
        "Power battery technology keeps improving.",
-       ""
+       "",
+       [
+        [
+         "power",
+         "n. 实力；力量"
+        ]
+       ]
       ],
       [
        "锂电池",
        "lithium battery",
        "Lithium batteries are lighter and last longer.",
-       ""
+       "",
+       [
+        [
+         "lithium",
+         "n. 锂"
+        ]
+       ]
       ],
       [
        "充电桩",
@@ -1984,43 +3517,85 @@ window.CET6 = {
        "自动驾驶",
        "autonomous driving",
        "Autonomous driving is being tested on open roads.",
-       ""
+       "",
+       [
+        [
+         "autonomous",
+         "adj. 自动驾驶的；自主的"
+        ]
+       ]
       ],
       [
        "智能网联汽车",
        "intelligent connected vehicles",
        "Intelligent connected vehicles can talk to traffic lights.",
-       ""
+       "",
+       [
+        [
+         "connected",
+         "adj. 网联的（connected 联网的）"
+        ]
+       ]
       ],
       [
        "车联网",
        "the Internet of Vehicles",
        "The Internet of Vehicles improves road safety.",
-       ""
+       "",
+       [
+        [
+         "Vehicles",
+         "n. 车辆"
+        ]
+       ]
       ],
       [
        "辅助驾驶",
        "driver assistance",
        "Driver assistance systems reduce accidents.",
-       ""
+       "",
+       [
+        [
+         "assistance",
+         "n. 辅助"
+        ]
+       ]
       ],
       [
        "购车补贴",
        "car purchase subsidies",
        "Purchase subsidies boosted sales in the early years.",
-       ""
+       "",
+       [
+        [
+         "subsidies",
+         "n. 补贴（复数）"
+        ]
+       ]
       ],
       [
        "免征购置税",
        "purchase tax exemption",
        "New energy cars enjoy a purchase tax exemption.",
-       ""
+       "",
+       [
+        [
+         "exemption",
+         "n. 免征；豁免"
+        ]
+       ]
       ],
       [
        "产业链",
        "supply chain",
        "China has built a complete NEV supply chain.",
-       ""
+       "",
+       [
+        [
+         "supply",
+         "n. 供给（supply-side 供给侧）"
+        ]
+       ]
       ],
       [
        "出口量",
@@ -2055,7 +3630,13 @@ window.CET6 = {
        "城际铁路",
        "intercity railway",
        "The intercity railway shortens the commute.",
-       ""
+       "",
+       [
+        [
+         "intercity",
+         "adj. 城际的"
+        ]
+       ]
       ],
       [
        "地铁",
@@ -2073,7 +3654,13 @@ window.CET6 = {
        "民航",
        "civil aviation",
        "Civil aviation has recovered strongly.",
-       ""
+       "",
+       [
+        [
+         "aviation",
+         "n. 航空"
+        ]
+       ]
       ],
       [
        "港口",
@@ -2108,19 +3695,37 @@ window.CET6 = {
        "可再生能源",
        "renewable energy",
        "Renewable energy capacity has doubled.",
-       ""
+       "",
+       [
+        [
+         "renewable",
+         "adj. 可再生的"
+        ]
+       ]
       ],
       [
        "太阳能",
        "solar energy",
        "Solar energy is widely used in rural areas.",
-       ""
+       "",
+       [
+        [
+         "solar",
+         "adj. 太阳的（solar terms 节气）"
+        ]
+       ]
       ],
       [
        "风能",
        "wind power",
        "Wind power farms line the coast.",
-       ""
+       "",
+       [
+        [
+         "power",
+         "n. 实力；力量"
+        ]
+       ]
       ],
       [
        "水能",
@@ -2132,13 +3737,25 @@ window.CET6 = {
        "核能",
        "nuclear energy",
        "Nuclear energy provides stable power.",
-       ""
+       "",
+       [
+        [
+         "nuclear",
+         "adj. 核的"
+        ]
+       ]
       ],
       [
        "氢能",
        "hydrogen energy",
        "Hydrogen energy is seen as a clean fuel.",
-       ""
+       "",
+       [
+        [
+         "hydrogen",
+         "n. 氢"
+        ]
+       ]
       ],
       [
        "光伏",
@@ -2150,7 +3767,13 @@ window.CET6 = {
        "储能",
        "energy storage",
        "Energy storage makes renewable power more reliable.",
-       ""
+       "",
+       [
+        [
+         "storage",
+         "n. 储存（energy storage 储能）"
+        ]
+       ]
       ],
       [
        "智能电网",
@@ -2188,13 +3811,29 @@ window.CET6 = {
        "生态文明",
        "ecological civilization",
        "Ecological civilization is central to China's long-term plan.",
-       ""
+       "",
+       [
+        [
+         "ecological",
+         "adj. 生态的"
+        ],
+        [
+         "civilization",
+         "n. 文明"
+        ]
+       ]
       ],
       [
        "可持续发展",
        "sustainable development",
        "Sustainable development balances growth and protection.",
-       ""
+       "",
+       [
+        [
+         "sustainable",
+         "adj. 可持续的"
+        ]
+       ]
       ],
       [
        "绿色发展",
@@ -2206,13 +3845,37 @@ window.CET6 = {
        "人与自然和谐共生",
        "harmonious coexistence between humanity and nature",
        "China pursues harmonious coexistence between humanity and nature.",
-       ""
+       "",
+       [
+        [
+         "harmonious",
+         "adj. 和谐的"
+        ],
+        [
+         "coexistence",
+         "n. 共生；共存"
+        ]
+       ]
       ],
       [
        "绿水青山就是金山银山",
        "lucid waters and lush mountains are invaluable assets",
        "The idea that lucid waters and lush mountains are invaluable assets guides local policy.",
-       ""
+       "",
+       [
+        [
+         "lucid",
+         "adj. 清澈的"
+        ],
+        [
+         "lush",
+         "adj. 葱郁的"
+        ],
+        [
+         "invaluable",
+         "adj. 无价的"
+        ]
+       ]
       ],
       [
        "美丽中国",
@@ -2224,13 +3887,25 @@ window.CET6 = {
        "循环经济",
        "circular economy",
        "The circular economy turns waste into resources.",
-       ""
+       "",
+       [
+        [
+         "circular",
+         "adj. 循环的"
+        ]
+       ]
       ],
       [
        "健康中国",
        "the Healthy China initiative",
        "The Healthy China initiative promotes public health.",
-       ""
+       "",
+       [
+        [
+         "initiative",
+         "n. 倡议；计划"
+        ]
+       ]
       ]
      ]
     },
@@ -2247,19 +3922,37 @@ window.CET6 = {
        "碳中和",
        "carbon neutrality",
        "The country plans to achieve carbon neutrality by 2060.",
-       ""
+       "",
+       [
+        [
+         "neutrality",
+         "n. 中和"
+        ]
+       ]
       ],
       [
        "碳排放",
        "carbon emissions",
        "Carbon emissions have fallen in recent years.",
-       ""
+       "",
+       [
+        [
+         "emissions",
+         "n. 排放（复数）"
+        ]
+       ]
       ],
       [
        "节能减排",
        "energy conservation and emission reduction",
        "Energy conservation and emission reduction targets have been met.",
-       ""
+       "",
+       [
+        [
+         "conservation",
+         "n. 节约；保护"
+        ]
+       ]
       ],
       [
        "清洁能源",
@@ -2271,19 +3964,37 @@ window.CET6 = {
        "资源循环利用",
        "resource recycling",
        "Resource recycling reduces pressure on landfills.",
-       ""
+       "",
+       [
+        [
+         "recycling",
+         "n. 回收利用"
+        ]
+       ]
       ],
       [
        "限塑令",
        "the plastic restriction order",
        "The plastic restriction order cut plastic bags sharply.",
-       ""
+       "",
+       [
+        [
+         "plastic restriction order",
+         "限塑（restriction n. 限制；order n. 法令）"
+        ]
+       ]
       ],
       [
        "绿色低碳生活方式",
        "a green and low-carbon lifestyle",
        "A green and low-carbon lifestyle is gaining support.",
-       ""
+       "",
+       [
+        [
+         "low-carbon",
+         "低碳（复合形容词，carbon 碳）"
+        ]
+       ]
       ]
      ]
     },
@@ -2294,13 +4005,29 @@ window.CET6 = {
        "污染防治",
        "pollution prevention and control",
        "Pollution prevention and control has improved water quality.",
-       ""
+       "",
+       [
+        [
+         "pollution",
+         "n. 污染"
+        ]
+       ]
       ],
       [
        "垃圾分类",
        "garbage sorting",
        "Garbage sorting is now required in major cities.",
-       ""
+       "",
+       [
+        [
+         "garbage",
+         "n. 垃圾"
+        ],
+        [
+         "sorting",
+         "n. 分类"
+        ]
+       ]
       ],
       [
        "生物多样性",
@@ -2318,13 +4045,25 @@ window.CET6 = {
        "环保意识",
        "environmental awareness",
        "Environmental awareness has grown among young people.",
-       ""
+       "",
+       [
+        [
+         "awareness",
+         "n. 意识"
+        ]
+       ]
       ],
       [
        "生态环境保护",
        "ecological and environmental protection",
        "Ecological and environmental protection is a long-term task.",
-       ""
+       "",
+       [
+        [
+         "ecological",
+         "adj. 生态的"
+        ]
+       ]
       ],
       [
        "国家公园",
@@ -2336,13 +4075,29 @@ window.CET6 = {
        "退耕还林",
        "return farmland to forest",
        "Returning farmland to forest has reduced soil erosion.",
-       ""
+       "",
+       [
+        [
+         "return farmland to forest",
+         "退耕还林（return A to B：把 A 归还为 B）"
+        ]
+       ]
       ],
       [
        "一次性餐具",
        "disposable tableware",
        "Many restaurants no longer offer disposable tableware.",
-       ""
+       "",
+       [
+        [
+         "disposable",
+         "adj. 一次性的"
+        ],
+        [
+         "tableware",
+         "n. 餐具"
+        ]
+       ]
       ],
       [
        "空气质量",
@@ -2354,13 +4109,29 @@ window.CET6 = {
        "塑料污染",
        "plastic pollution",
        "Plastic pollution harms marine life.",
-       ""
+       "",
+       [
+        [
+         "pollution",
+         "n. 污染"
+        ]
+       ]
       ],
       [
        "生态修复",
        "ecological restoration",
        "Ecological restoration has brought back wetlands.",
-       ""
+       "",
+       [
+        [
+         "ecological",
+         "adj. 生态的"
+        ],
+        [
+         "restoration",
+         "n. 修复"
+        ]
+       ]
       ]
      ]
     }
@@ -2380,19 +4151,37 @@ window.CET6 = {
        "民生",
        "people's livelihood",
        "Improving people's livelihood is the top priority.",
-       ""
+       "",
+       [
+        [
+         "livelihood",
+         "n. 生计"
+        ]
+       ]
       ],
       [
        "社会保障体系",
        "social security system",
        "The social security system now covers rural residents.",
-       ""
+       "",
+       [
+        [
+         "social security system",
+         "社会保障体系（security 保障，不是 protection）"
+        ]
+       ]
       ],
       [
        "养老保险",
        "pension insurance",
        "Pension insurance covers most urban workers.",
-       ""
+       "",
+       [
+        [
+         "pension",
+         "n. 养老金"
+        ]
+       ]
       ],
       [
        "医疗保险",
@@ -2410,7 +4199,13 @@ window.CET6 = {
        "人口老龄化",
        "population aging",
        "Population aging brings new challenges.",
-       ""
+       "",
+       [
+        [
+         "aging",
+         "n. 老龄化"
+        ]
+       ]
       ],
       [
        "养老服务",
@@ -2434,13 +4229,25 @@ window.CET6 = {
        "合法权益",
        "legitimate rights and interests",
        "Laws protect the legitimate rights and interests of the elderly.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "legitimate",
+         "adj. 合法的；正当的"
+        ]
+       ]
       ],
       [
        "社会福利",
        "social welfare",
        "Social welfare spending has increased.",
-       ""
+       "",
+       [
+        [
+         "welfare",
+         "n. 福利"
+        ]
+       ]
       ],
       [
        "公共服务",
@@ -2452,13 +4259,25 @@ window.CET6 = {
        "适老化改造",
        "age-friendly renovation",
        "Age-friendly renovation makes homes safer for the elderly.",
-       ""
+       "",
+       [
+        [
+         "renovation",
+         "n. 改造；翻新"
+        ]
+       ]
       ],
       [
        "居家养老",
        "home-based elderly care",
        "Home-based elderly care is preferred by most seniors.",
-       ""
+       "",
+       [
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ]
      ]
     },
@@ -2469,7 +4288,13 @@ window.CET6 = {
        "义务教育",
        "compulsory education",
        "Nine-year compulsory education is free.",
-       ""
+       "",
+       [
+        [
+         "compulsory",
+         "adj. 义务的；强制的"
+        ]
+       ]
       ],
       [
        "高等教育",
@@ -2487,13 +4312,25 @@ window.CET6 = {
        "职业教育",
        "vocational education",
        "Vocational education trains skilled workers.",
-       ""
+       "",
+       [
+        [
+         "vocational",
+         "adj. 职业的"
+        ]
+       ]
       ],
       [
        "教育公平",
        "educational equity",
        "Educational equity is a basic social goal.",
-       ""
+       "",
+       [
+        [
+         "equity",
+         "n. 公平"
+        ]
+       ]
       ],
       [
        "城乡教育差距",
@@ -2505,19 +4342,37 @@ window.CET6 = {
        "优质教育资源",
        "high-quality educational resources",
        "High-quality educational resources are shared online.",
-       ""
+       "",
+       [
+        [
+         "high-quality",
+         "adj. 优质的（复合形容词带连字符）"
+        ]
+       ]
       ],
       [
        "终身学习",
        "lifelong learning",
        "Lifelong learning has become a habit for many adults.",
-       ""
+       "",
+       [
+        [
+         "lifelong",
+         "adj. 终身的"
+        ]
+       ]
       ],
       [
        "人才培养",
        "talent cultivation",
        "Talent cultivation depends on good teachers.",
-       ""
+       "",
+       [
+        [
+         "cultivation",
+         "n. 培养"
+        ]
+       ]
       ],
       [
        "就业率",
@@ -2529,7 +4384,13 @@ window.CET6 = {
        "创新创业",
        "innovation and entrepreneurship",
        "Universities encourage innovation and entrepreneurship.",
-       ""
+       "",
+       [
+        [
+         "entrepreneurship",
+         "n. 创业（不是 start business，名词形式是考点）"
+        ]
+       ]
       ],
       [
        "教师节",
@@ -2547,7 +4408,13 @@ window.CET6 = {
        "为人处世",
        "how to behave properly",
        "Teachers teach students how to behave properly.",
-       "2026.06"
+       "2026.06",
+       [
+        [
+         "behave",
+         "v. 为人处事（behave properly 得体地做人）"
+        ]
+       ]
       ]
      ]
     },
@@ -2558,7 +4425,13 @@ window.CET6 = {
        "全民健身",
        "national fitness",
        "National fitness has become a new trend.",
-       ""
+       "",
+       [
+        [
+         "fitness",
+         "n. 健身"
+        ]
+       ]
       ],
       [
        "体育强国",
@@ -2576,7 +4449,13 @@ window.CET6 = {
        "健身步道",
        "fitness trails",
        "Fitness trails run along the river.",
-       ""
+       "",
+       [
+        [
+         "fitness",
+         "n. 健身"
+        ]
+       ]
       ],
       [
        "广场舞",
@@ -2600,13 +4479,25 @@ window.CET6 = {
        "身心健康",
        "physical and mental health",
        "Exercise benefits both physical and mental health.",
-       ""
+       "",
+       [
+        [
+         "physical and mental health",
+         "身心（physical 身体的 / mental 心理的）"
+        ]
+       ]
       ],
       [
        "增强体质",
        "strengthen one's physique",
        "Regular exercise strengthens one's physique.",
-       ""
+       "",
+       [
+        [
+         "physique",
+         "n. 体质（不是 body，physique 指体格）"
+        ]
+       ]
       ],
       [
        "丰富精神生活",
@@ -2618,7 +4509,13 @@ window.CET6 = {
        "健康意识",
        "health awareness",
        "Health awareness has grown with living standards.",
-       ""
+       "",
+       [
+        [
+         "awareness",
+         "n. 意识"
+        ]
+       ]
       ],
       [
        "公共卫生",
@@ -2630,7 +4527,13 @@ window.CET6 = {
        "竞技体育",
        "competitive sports",
        "Competitive sports and mass fitness develop together.",
-       ""
+       "",
+       [
+        [
+         "competitive",
+         "adj. 竞技的；竞争的"
+        ]
+       ]
       ]
      ]
     },
@@ -2641,13 +4544,25 @@ window.CET6 = {
        "情绪管理",
        "emotional management",
        "Emotional management helps people deal with stress.",
-       ""
+       "",
+       [
+        [
+         "emotional",
+         "adj. 情绪的"
+        ]
+       ]
       ],
       [
        "情绪控制",
        "emotional control",
        "Those with adaptive emotional control view adversity differently.",
-       ""
+       "",
+       [
+        [
+         "emotional",
+         "adj. 情绪的"
+        ]
+       ]
       ],
       [
        "适应能力",
@@ -2665,7 +4580,13 @@ window.CET6 = {
        "抗压能力",
        "the ability to cope with pressure",
        "Young workers need a stronger ability to cope with pressure.",
-       ""
+       "",
+       [
+        [
+         "cope with",
+         "应对（cope with pressure 抗压，固定搭配）"
+        ]
+       ]
       ],
       [
        "心理健康",
@@ -2677,7 +4598,13 @@ window.CET6 = {
        "积极心态",
        "a positive mindset",
        "A positive mindset helps students face exams calmly.",
-       ""
+       "",
+       [
+        [
+         "mindset",
+         "n. 心态（一个词，比 attitude 更贴「思维定式」）"
+        ]
+       ]
       ],
       [
        "自我调节",
@@ -2703,37 +4630,73 @@ window.CET6 = {
        "长江",
        "the Yangtze River",
        "The Yangtze River is the longest river in China.",
-       "2017.06"
+       "2017.06",
+       [
+        [
+         "the Yangtze River",
+         "长江（固定译名，不用 Long River；河流名前加 the）"
+        ]
+       ]
       ],
       [
        "黄河",
        "the Yellow River",
        "The Yellow River is regarded as the mother river of China.",
-       "2017.06"
+       "2017.06",
+       [
+        [
+         "the Yellow River",
+         "黄河（河名前加 the；Yellow 意译不音译）"
+        ]
+       ]
       ],
       [
        "青藏高原",
        "the Qinghai-Tibet Plateau",
        "The Qinghai-Tibet Plateau is known as the roof of the world.",
-       "2022.06"
+       "2022.06",
+       [
+        [
+         "plateau",
+         "n. 高原"
+        ]
+       ]
       ],
       [
        "泰山",
        "Mount Tai",
        "Mount Tai has been a symbol of national stability.",
-       "2016.12"
+       "2016.12",
+       [
+        [
+         "Mount Tai",
+         "泰山（山名用 Mount + 音译，不加 the）"
+        ]
+       ]
       ],
       [
        "黄山",
        "Mount Huang",
        "Mount Huang is famous for its strange pines and rocks.",
-       "2016.12"
+       "2016.12",
+       [
+        [
+         "Mount Huang",
+         "黄山（Mount + 音译，不加 the）"
+        ]
+       ]
       ],
       [
        "三峡",
        "the Three Gorges",
        "The Three Gorges attract countless tourists.",
-       "2016.12"
+       "2016.12",
+       [
+        [
+         "gorges",
+         "n. 峡谷（复数）"
+        ]
+       ]
       ],
       [
        "海南",
@@ -2751,36 +4714,250 @@ window.CET6 = {
        "位于",
        "be located in",
        "The city is located in the middle reaches of the river.",
-       ""
+       "",
+       [
+        [
+         "be located in",
+         "位于（located 过去分词表状态，介词 in/on 看地形）"
+        ]
+       ]
       ],
       [
        "流经",
        "flow through",
        "The river flows through eleven provinces.",
-       ""
+       "",
+       [
+        [
+         "flow through",
+         "流经（flow vi. 流，through 穿过）"
+        ]
+       ]
       ],
       [
        "发源于",
        "originate from",
        "The river originates from the plateau.",
-       ""
+       "",
+       [
+        [
+         "originate",
+         "v. 起源（originate from 发源于）"
+        ]
+       ]
       ],
       [
        "海拔",
        "above sea level",
        "The plateau averages 4,000 meters above sea level.",
-       ""
+       "",
+       [
+        [
+         "above sea level",
+         "海拔（固定表达，sea level 海平面不加冠词）"
+        ]
+       ]
       ],
       [
        "季风气候",
        "monsoon climate",
        "The region has a typical monsoon climate.",
-       ""
+       "",
+       [
+        [
+         "monsoon",
+         "n. 季风"
+        ]
+       ]
       ],
       [
        "风景名胜",
        "scenic spots",
        "The area is rich in scenic spots.",
+       "",
+       [
+        [
+         "scenic",
+         "adj. 风景优美的"
+        ]
+       ]
+      ],
+      [
+       "珠穆朗玛峰",
+       "Mount Qomolangma",
+       "Mount Qomolangma is the highest peak in the world.",
+       "",
+       [
+        [
+         "Mount Qomolangma",
+         "珠峰（Qomolangma 藏语音译，官方写法）"
+        ]
+       ]
+      ],
+      [
+       "华山",
+       "Mount Hua",
+       "Mount Hua is known for its steep cliffs and narrow paths.",
+       "",
+       [
+        [
+         "Mount Hua",
+         "华山（Mount + 音译，不加 the）"
+        ]
+       ]
+      ],
+      [
+       "峨眉山",
+       "Mount Emei",
+       "Mount Emei is one of the four sacred Buddhist mountains in China.",
+       "",
+       [
+        [
+         "Mount Emei",
+         "峨眉山（Mount + 音译，不加 the）"
+        ]
+       ]
+      ],
+      [
+       "桂林山水",
+       "the landscape of Guilin",
+       "The landscape of Guilin is often described as the finest under heaven.",
+       "",
+       [
+        [
+         "landscape",
+         "n. 山水、风景（不是 mountains and water）"
+        ]
+       ]
+      ],
+      [
+       "西湖",
+       "the West Lake",
+       "The West Lake in Hangzhou has inspired countless poems and paintings.",
+       "",
+       [
+        [
+         "the West Lake",
+         "西湖（湖名前加 the；West 方位词大写）"
+        ]
+       ]
+      ],
+      [
+       "太湖",
+       "Lake Taihu",
+       "Lake Taihu is one of the largest freshwater lakes in eastern China.",
+       "",
+       [
+        [
+         "Lake Taihu",
+         "太湖（Lake + 音译，不加 the）"
+        ]
+       ]
+      ],
+      [
+       "洞庭湖",
+       "Lake Dongting",
+       "Lake Dongting is known as \"the kidney of the Yangtze\".",
+       "",
+       [
+        [
+         "Lake Dongting",
+         "洞庭湖（Lake + 音译，不加 the）"
+        ]
+       ]
+      ],
+      [
+       "珠江",
+       "the Pearl River",
+       "The Pearl River flows through Guangzhou and into the South China Sea.",
+       "",
+       [
+        [
+         "the Pearl River",
+         "珠江（Pearl 珍珠，意译）"
+        ]
+       ]
+      ],
+      [
+       "华北平原",
+       "the North China Plain",
+       "The North China Plain is one of the country's major agricultural regions.",
+       "",
+       [
+        [
+         "the North China Plain",
+         "华北平原（the North China 作定语 + Plain）"
+        ]
+       ]
+      ],
+      [
+       "黄土高原",
+       "the Loess Plateau",
+       "The Loess Plateau is covered with thick layers of wind-blown soil.",
+       "",
+       [
+        [
+         "loess",
+         "n. 黄土"
+        ],
+        [
+         "plateau",
+         "n. 高原"
+        ]
+       ]
+      ],
+      [
+       "喀斯特地貌",
+       "karst landscape",
+       "The karst landscape in Guizhou attracts visitors from around the world.",
+       "",
+       [
+        [
+         "karst",
+         "n. 喀斯特（岩溶）"
+        ]
+       ]
+      ],
+      [
+       "沙漠",
+       "desert",
+       "The desert is slowly expanding because of overgrazing.",
+       ""
+      ],
+      [
+       "草原",
+       "grassland",
+       "The vast grassland stretches all the way to the horizon.",
+       ""
+      ],
+      [
+       "瀑布",
+       "waterfall",
+       "The waterfall drops more than a hundred meters into the valley.",
+       ""
+      ],
+      [
+       "温泉",
+       "hot spring",
+       "The hot spring here is rich in minerals and good for the skin.",
+       ""
+      ],
+      [
+       "地形",
+       "topography",
+       "The topography of the region is complex, with mountains and basins.",
+       ""
+      ],
+      [
+       "亚热带",
+       "subtropical",
+       "Most of southern China has a warm and humid subtropical climate.",
+       ""
+      ],
+      [
+       "降水量",
+       "rainfall",
+       "Annual rainfall varies greatly from the coast to the inland.",
        ""
       ]
      ]
@@ -2792,13 +4969,25 @@ window.CET6 = {
        "中国饮食",
        "Chinese cuisine",
        "Chinese cuisine varies greatly from region to region.",
-       "2015.06"
+       "2015.06",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
       ],
       [
        "八大菜系",
        "the eight major cuisines",
        "The eight major cuisines reflect local climates and habits.",
-       "2015.06"
+       "2015.06",
+       [
+        [
+         "the eight major cuisines",
+         "八大菜系：鲁、川、粤、苏、浙、闽、湘、徽"
+        ]
+       ]
       ],
       [
        "茶文化",
@@ -2810,7 +4999,13 @@ window.CET6 = {
        "茶道",
        "tea ceremony",
        "The tea ceremony emphasizes calm and respect.",
-       ""
+       "",
+       [
+        [
+         "tea ceremony",
+         "茶道（ceremony n. 仪式，不用 way）"
+        ]
+       ]
       ],
       [
        "烹饪",
@@ -2822,7 +5017,13 @@ window.CET6 = {
        "色香味俱全",
        "colorful, aromatic and tasty",
        "The dish is colorful, aromatic and tasty.",
-       ""
+       "",
+       [
+        [
+         "aromatic",
+         "adj. 香的；芳香的"
+        ]
+       ]
       ],
       [
        "地方小吃",
@@ -2834,7 +5035,13 @@ window.CET6 = {
        "主食",
        "staple food",
        "Rice is the staple food in southern China.",
-       ""
+       "",
+       [
+        [
+         "staple",
+         "adj. 主要的（staple food 主食）"
+        ]
+       ]
       ],
       [
        "筷子",
@@ -2847,6 +5054,196 @@ window.CET6 = {
        "round table",
        "A round table symbolizes unity in Chinese banquets.",
        ""
+      ],
+      [
+       "鲁菜",
+       "Shandong cuisine",
+       "Shandong cuisine is known for its rich flavors and generous portions.",
+       "",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
+      ],
+      [
+       "川菜",
+       "Sichuan cuisine",
+       "Sichuan cuisine is famous for being spicy and numbing.",
+       "",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
+      ],
+      [
+       "粤菜",
+       "Cantonese cuisine",
+       "Cantonese cuisine emphasizes the freshness of the ingredients.",
+       "",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
+      ],
+      [
+       "苏菜",
+       "Jiangsu cuisine",
+       "Jiangsu cuisine is delicate and slightly sweet.",
+       "",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
+      ],
+      [
+       "浙菜",
+       "Zhejiang cuisine",
+       "Zhejiang cuisine features fresh seafood and bamboo shoots.",
+       "",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
+      ],
+      [
+       "湘菜",
+       "Hunan cuisine",
+       "Hunan cuisine is known for being hot and sour.",
+       "",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
+      ],
+      [
+       "炒",
+       "stir-fry",
+       "Stir-fry the vegetables quickly over high heat.",
+       "",
+       null
+      ],
+      [
+       "蒸",
+       "steam",
+       "Steaming preserves the original flavor of the food.",
+       "",
+       null
+      ],
+      [
+       "煮",
+       "boil",
+       "Boil the dumplings until they float to the surface.",
+       "",
+       null
+      ],
+      [
+       "炸",
+       "deep-fry",
+       "Deep-frying makes the food crisp on the outside.",
+       ""
+      ],
+      [
+       "炖",
+       "stew",
+       "Stew the chicken with mushrooms for about an hour.",
+       "",
+       null
+      ],
+      [
+       "腌制",
+       "pickle",
+       "Vegetables are often pickled and stored for the winter.",
+       ""
+      ],
+      [
+       "豆腐",
+       "tofu",
+       "Tofu is a common ingredient in everyday Chinese cooking.",
+       ""
+      ],
+      [
+       "面食",
+       "wheat-based food",
+       "Noodles and steamed buns are typical wheat-based food in the north.",
+       ""
+      ],
+      [
+       "饺子",
+       "dumplings",
+       "Dumplings are a must on New Year's Eve in northern China.",
+       ""
+      ],
+      [
+       "火锅",
+       "hot pot",
+       "Hot pot is especially popular in winter.",
+       ""
+      ],
+      [
+       "点心",
+       "dim sum",
+       "Cantonese dim sum is usually served with a pot of tea.",
+       "",
+       [
+        [
+         "dim",
+         "adj. 点心的（dim sum 点心）"
+        ]
+       ]
+      ],
+      [
+       "绿茶",
+       "green tea",
+       "Green tea is rich in antioxidants and widely drunk in China.",
+       ""
+      ],
+      [
+       "白酒",
+       "baijiu",
+       "Baijiu is a traditional Chinese liquor made from grain.",
+       ""
+      ],
+      [
+       "药膳",
+       "medicinal cuisine",
+       "Medicinal cuisine combines food with traditional herbs.",
+       "",
+       [
+        [
+         "cuisine",
+         "n. 菜系；烹饪风格"
+        ]
+       ]
+      ],
+      [
+       "素食",
+       "vegetarian food",
+       "More young people are choosing vegetarian food for health reasons.",
+       ""
+      ],
+      [
+       "地方特色",
+       "local specialty",
+       "Each region has its own local specialty worth trying.",
+       "",
+       [
+        [
+         "local specialty",
+         "地方特色（specialty n. 特产、特色菜）"
+        ]
+       ]
       ]
      ]
     }
@@ -2866,49 +5263,105 @@ window.CET6 = {
        "人口老龄化",
        "population aging",
        "Population aging has brought new challenges to families and society.",
-       ""
+       "",
+       [
+        [
+         "aging",
+         "n. 老龄化"
+        ]
+       ]
       ],
       [
        "老龄化社会",
        "an aging society",
        "China is becoming an aging society faster than expected.",
-       ""
+       "",
+       [
+        [
+         "aging",
+         "n. 老龄化"
+        ]
+       ]
       ],
       [
        "空巢老人",
        "empty-nest elderly",
        "Many empty-nest elderly live alone in the countryside.",
-       ""
+       "",
+       [
+        [
+         "empty-nest",
+         "空巢的"
+        ],
+        [
+         "elderly",
+         "n. 老年人"
+        ]
+       ]
       ],
       [
        "独居老人",
        "elderly people living alone",
        "Community workers visit elderly people living alone every week.",
-       ""
+       "",
+       [
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ],
       [
        "养老院",
        "nursing home",
        "Some families choose a nursing home for round-the-clock care.",
-       ""
+       "",
+       [
+        [
+         "nursing home",
+         "养老院（nursing 护理的）"
+        ]
+       ]
       ],
       [
        "社区养老",
        "community-based elderly care",
        "Community-based elderly care allows seniors to stay at home.",
-       ""
+       "",
+       [
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ],
       [
        "居家养老",
        "home-based elderly care",
        "Most Chinese seniors prefer home-based elderly care.",
-       "2025.12"
+       "2025.12",
+       [
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ],
       [
        "医养结合",
        "the integration of medical care and elderly care",
        "The city is promoting the integration of medical care and elderly care.",
-       ""
+       "",
+       [
+        [
+         "integration",
+         "n. 融合；一体化"
+        ],
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ],
       [
        "长期护理",
@@ -2926,31 +5379,61 @@ window.CET6 = {
        "老年大学",
        "universities for the elderly",
        "Universities for the elderly are in high demand.",
-       ""
+       "",
+       [
+        [
+         "elderly",
+         "n./adj. 老年人；年长的"
+        ]
+       ]
       ],
       [
        "适老化改造",
        "age-friendly renovation",
        "Age-friendly renovation makes old flats safer.",
-       ""
+       "",
+       [
+        [
+         "renovation",
+         "n. 改造；翻新"
+        ]
+       ]
       ],
       [
        "老年友好型社会",
        "an elderly-friendly society",
        "Building an elderly-friendly society requires joint efforts.",
-       ""
+       "",
+       [
+        [
+         "elderly-friendly",
+         "适老的（-friendly 后缀表「对…友好」）"
+        ]
+       ]
       ],
       [
        "代际关系",
        "intergenerational relations",
        "Respecting the old helps maintain good intergenerational relations.",
-       ""
+       "",
+       [
+        [
+         "intergenerational",
+         "adj. 代际的"
+        ]
+       ]
       ],
       [
        "临终关怀",
        "hospice care",
        "Hospice care focuses on comfort rather than cure.",
-       ""
+       "",
+       [
+        [
+         "hospice",
+         "n. 临终关怀机构"
+        ]
+       ]
       ],
       [
        "银发浪潮",
@@ -2967,25 +5450,49 @@ window.CET6 = {
        "生育率",
        "birth rate",
        "The birth rate has fallen for several years.",
-       ""
+       "",
+       [
+        [
+         "fertility rate",
+         "生育率（fertility 生育力）"
+        ]
+       ]
       ],
       [
        "三孩政策",
        "the three-child policy",
        "The three-child policy came with supporting measures.",
-       ""
+       "",
+       [
+        [
+         "three-child",
+         "三孩（复合形容词用单数 child，不是 three children policy）"
+        ]
+       ]
       ],
       [
        "人口负增长",
        "negative population growth",
        "Some provinces have recorded negative population growth.",
-       ""
+       "",
+       [
+        [
+         "negative",
+         "adj. 负的；消极的"
+        ]
+       ]
       ],
       [
        "留守儿童",
        "left-behind children",
        "Left-behind children often grow up with their grandparents.",
-       ""
+       "",
+       [
+        [
+         "left-behind",
+         "留守的"
+        ]
+       ]
       ],
       [
        "空巢家庭",
@@ -2997,13 +5504,25 @@ window.CET6 = {
        "人口流动",
        "population mobility",
        "Population mobility has reshaped rural communities.",
-       ""
+       "",
+       [
+        [
+         "mobility",
+         "n. 流动；移动性"
+        ]
+       ]
       ],
       [
        "婚育观念",
        "attitudes toward marriage and childbearing",
        "Attitudes toward marriage and childbearing have changed greatly.",
-       ""
+       "",
+       [
+        [
+         "childbearing",
+         "n. 生育"
+        ]
+       ]
       ],
       [
        "性别平等",
@@ -3044,7 +5563,13 @@ window.CET6 = {
        "内卷",
        "the rat race",
        "Many young people are tired of the rat race.",
-       ""
+       "",
+       [
+        [
+         "rat race",
+         "n. 无休止的竞争；内卷"
+        ]
+       ]
       ],
       [
        "躺平",
@@ -3068,19 +5593,37 @@ window.CET6 = {
        "职业倦怠",
        "job burnout",
        "Job burnout is common among frontline workers.",
-       ""
+       "",
+       [
+        [
+         "burnout",
+         "n. 倦怠"
+        ]
+       ]
       ],
       [
        "灵活就业",
        "flexible employment",
        "Flexible employment now covers delivery riders and live-streamers.",
-       ""
+       "",
+       [
+        [
+         "flexible",
+         "adj. 灵活的"
+        ]
+       ]
       ],
       [
        "零工经济",
        "the gig economy",
        "The gig economy offers income but little security.",
-       ""
+       "",
+       [
+        [
+         "gig",
+         "n. 零工；短期工作"
+        ]
+       ]
       ],
       [
        "再就业",
@@ -3103,7 +5646,13 @@ window.CET6 = {
        "贫富差距",
        "the wealth gap",
        "The wealth gap remains a global concern.",
-       ""
+       "",
+       [
+        [
+         "wealth",
+         "n. 财富"
+        ]
+       ]
       ],
       [
        "收入分配",
@@ -3115,31 +5664,61 @@ window.CET6 = {
        "社会公平",
        "social equity",
        "Social equity is the foundation of social stability.",
-       ""
+       "",
+       [
+        [
+         "equity",
+         "n. 公平"
+        ]
+       ]
       ],
       [
        "社会流动",
        "social mobility",
        "Education is the main channel of social mobility.",
-       ""
+       "",
+       [
+        [
+         "mobility",
+         "n. 流动；移动性"
+        ]
+       ]
       ],
       [
        "弱势群体",
        "vulnerable groups",
        "Policies should protect vulnerable groups first.",
-       ""
+       "",
+       [
+        [
+         "vulnerable",
+         "adj. 弱势的；易受伤害的"
+        ]
+       ]
       ],
       [
        "最低生活保障",
        "the minimum living allowance",
        "The minimum living allowance covers urban and rural residents.",
-       ""
+       "",
+       [
+        [
+         "minimum living allowance",
+         "最低生活保障（allowance n. 补助、津贴）"
+        ]
+       ]
       ],
       [
        "教育焦虑",
        "education anxiety",
        "Education anxiety has pushed parents to spend heavily.",
-       ""
+       "",
+       [
+        [
+         "anxiety",
+         "n. 焦虑"
+        ]
+       ]
       ],
       [
        "机会平等",
@@ -3162,7 +5741,13 @@ window.CET6 = {
        "诚信缺失",
        "the lack of integrity",
        "The lack of integrity raises the cost of doing business.",
-       ""
+       "",
+       [
+        [
+         "integrity",
+         "n. 诚信；正直"
+        ]
+       ]
       ],
       [
        "食品安全",
@@ -3186,37 +5771,73 @@ window.CET6 = {
        "网络诈骗",
        "online fraud",
        "Online fraud targets elderly users in particular.",
-       ""
+       "",
+       [
+        [
+         "fraud",
+         "n. 诈骗"
+        ]
+       ]
       ],
       [
        "电信诈骗",
        "telecom fraud",
        "Telecom fraud has been cracked down on across the country.",
-       ""
+       "",
+       [
+        [
+         "fraud",
+         "n. 诈骗"
+        ]
+       ]
       ],
       [
        "个人信息保护",
        "personal information protection",
        "Personal information protection is now regulated by law.",
-       ""
+       "",
+       [
+        [
+         "personal information",
+         "个人信息（information 不可数）"
+        ]
+       ]
       ],
       [
        "隐私泄露",
        "privacy leakage",
        "Privacy leakage often starts with a careless click.",
-       ""
+       "",
+       [
+        [
+         "privacy",
+         "n. 隐私"
+        ]
+       ]
       ],
       [
        "网络成瘾",
        "internet addiction",
        "Internet addiction among teenagers worries parents.",
-       ""
+       "",
+       [
+        [
+         "addiction",
+         "n. 成瘾"
+        ]
+       ]
       ],
       [
        "未成年人保护",
        "the protection of minors",
        "The protection of minors online has drawn wide attention.",
-       ""
+       "",
+       [
+        [
+         "minors",
+         "n. 未成年人"
+        ]
+       ]
       ],
       [
        "反垄断",
@@ -3239,7 +5860,17 @@ window.CET6 = {
        "器官捐献",
        "organ donation",
        "Organ donation saves lives but remains a sensitive topic.",
-       ""
+       "",
+       [
+        [
+         "organ",
+         "n. 器官"
+        ],
+        [
+         "donation",
+         "n. 捐献"
+        ]
+       ]
       ],
       [
        "安乐死",
@@ -3257,19 +5888,41 @@ window.CET6 = {
        "隐私权",
        "the right to privacy",
        "The right to privacy must be balanced against public interest.",
-       ""
+       "",
+       [
+        [
+         "privacy",
+         "n. 隐私"
+        ]
+       ]
       ],
       [
        "知情同意",
        "informed consent",
        "Researchers must obtain informed consent from patients.",
-       ""
+       "",
+       [
+        [
+         "informed",
+         "adj. 知情的"
+        ],
+        [
+         "consent",
+         "n. 同意"
+        ]
+       ]
       ],
       [
        "科技向善",
        "technology for good",
        "Technology for good means innovation with a human face.",
-       ""
+       "",
+       [
+        [
+         "technology for good",
+         "科技向善（for good 为了善，固定表达）"
+        ]
+       ]
       ],
       [
        "社会责任",
@@ -3281,7 +5934,13 @@ window.CET6 = {
        "公益事业",
        "public welfare",
        "Many firms donate part of their profits to public welfare.",
-       ""
+       "",
+       [
+        [
+         "welfare",
+         "n. 福利"
+        ]
+       ]
       ],
       [
        "社会共识",
@@ -3931,5 +6590,257 @@ window.CET6 = {
    "动词 + 句式 + 预测",
    "只复习不背新词。48 个高级动词过两遍，再挑 3 个预测专题各译一段。"
   ]
+ ],
+ "verbGroups": [
+  {
+   "name": "政府 / 国家",
+   "en": "Government",
+   "desc": "翻译题里最高频的主体。政策动作要写出「制度感」，别一律用 do / make。",
+   "items": [
+    [
+     "制定并实施",
+     "formulate and implement",
+     "The government has formulated and implemented a series of measures to protect the wetlands."
+    ],
+    [
+     "加大财政投入",
+     "increase fiscal input",
+     "The country has increased fiscal input in rural education."
+    ],
+    [
+     "完善法律法规",
+     "improve laws and regulations",
+     "China has improved its laws and regulations on cultural relics protection."
+    ],
+    [
+     "提供制度保障",
+     "provide institutional safeguards",
+     "The new policy provides institutional safeguards for workers' rights."
+    ],
+    [
+     "统筹推进",
+     "advance in a coordinated way",
+     "The plan aims to advance urban and rural development in a coordinated way."
+    ],
+    [
+     "加强监管",
+     "strengthen supervision",
+     "Regulators have strengthened supervision over online platforms."
+    ],
+    [
+     "扶持中小企业",
+     "support small and medium-sized enterprises",
+     "The city has taken steps to support small and medium-sized enterprises."
+    ],
+    [
+     "开展试点",
+     "launch pilot programs",
+     "Several cities have launched pilot programs for carbon trading."
+    ],
+    [
+     "落实政策",
+     "put policies into effect",
+     "Local governments are working to put the new policies into effect."
+    ],
+    [
+     "保障基本民生",
+     "ensure basic living standards",
+     "Ensuring basic living standards remains a top priority."
+    ]
+   ]
+  },
+  {
+   "name": "企业 / 市场",
+   "en": "Enterprises",
+   "desc": "经济类翻译的主体。多用及物动词 + 具体宾语，避免「make ... better」这种空泛说法。",
+   "items": [
+    [
+     "加大研发投入",
+     "increase R&D investment",
+     "The company has increased its R&D investment in artificial intelligence."
+    ],
+    [
+     "投入生产",
+     "put into production",
+     "The new production line was put into production last year."
+    ],
+    [
+     "拓展海外市场",
+     "expand overseas markets",
+     "Chinese brands are expanding their overseas markets rapidly."
+    ],
+    [
+     "加快转型升级",
+     "accelerate transformation and upgrading",
+     "Traditional manufacturers are accelerating transformation and upgrading."
+    ],
+    [
+     "降低生产成本",
+     "cut production costs",
+     "Automation has helped the factory cut production costs."
+    ],
+    [
+     "履行社会责任",
+     "fulfill social responsibilities",
+     "Large companies are expected to fulfill their social responsibilities."
+    ],
+    [
+     "引进人才",
+     "bring in talent",
+     "The firm has brought in talent from around the world."
+    ],
+    [
+     "打造自主品牌",
+     "build independent brands",
+     "Many exporters are trying to build independent brands."
+    ],
+    [
+     "满足消费者需求",
+     "meet consumer demand",
+     "The product was designed to meet consumer demand for convenience."
+    ],
+    [
+     "形成产业集群",
+     "form industrial clusters",
+     "A number of high-tech firms have formed industrial clusters in the area."
+    ]
+   ]
+  },
+  {
+   "name": "社会组织 / 机构",
+   "en": "Organizations",
+   "desc": "公益、文化、教育类话题常见。重点是「发起—组织—落地」这条动作链。",
+   "items": [
+    [
+     "发起倡议",
+     "launch an initiative",
+     "UNESCO launched an initiative to safeguard intangible cultural heritage."
+    ],
+    [
+     "承办活动",
+     "host an event",
+     "The museum hosted an exhibition on ancient Chinese bronzes."
+    ],
+    [
+     "募集资金",
+     "raise funds",
+     "The foundation raised funds to restore the old temple."
+    ],
+    [
+     "资助项目",
+     "fund projects",
+     "The organization funds projects that train young craftsmen."
+    ],
+    [
+     "开展志愿服务",
+     "provide voluntary services",
+     "Students provide voluntary services at the community center."
+    ],
+    [
+     "搭建平台",
+     "build a platform",
+     "The program builds a platform for cultural exchange."
+    ],
+    [
+     "联合发布",
+     "jointly release",
+     "Several institutions jointly released the annual report."
+    ],
+    [
+     "提供专业支持",
+     "offer professional support",
+     "Experts offered professional support to the restoration team."
+    ]
+   ]
+  },
+  {
+   "name": "个人 / 民众",
+   "en": "Individuals",
+   "desc": "写「公民素养」「文化传承」时用。注意主语是人，动词要能落到具体行为上。",
+   "items": [
+    [
+     "积极参与",
+     "take an active part in",
+     "More young people are taking an active part in community service."
+    ],
+    [
+     "自觉践行",
+     "consciously practice",
+     "Citizens are encouraged to consciously practice green living."
+    ],
+    [
+     "传承技艺",
+     "pass on skills",
+     "Few young people are willing to pass on these traditional skills."
+    ],
+    [
+     "树立榜样",
+     "set an example",
+     "Parents should set an example for their children."
+    ],
+    [
+     "投身基层",
+     "devote oneself to community-level work",
+     "Many graduates choose to devote themselves to community-level work."
+    ],
+    [
+     "抵制不良风气",
+     "resist unhealthy trends",
+     "The campaign encourages people to resist unhealthy trends."
+    ],
+    [
+     "监督举报",
+     "report and supervise",
+     "Residents can report and supervise illegal waste dumping."
+    ],
+    [
+     "养成习惯",
+     "develop a habit",
+     "It takes time to develop the habit of sorting garbage."
+    ]
+   ]
+  },
+  {
+   "name": "媒体 / 传播",
+   "en": "Media",
+   "desc": "「文化传播」「舆论引导」类话题。注意报道用 cover，曝光用 expose，不要都用 report。",
+   "items": [
+    [
+     "广泛报道",
+     "give wide coverage to",
+     "The event was given wide coverage by the local media."
+    ],
+    [
+     "宣传推广",
+     "publicize and promote",
+     "The city publicizes and promotes its traditional festivals online."
+    ],
+    [
+     "曝光问题",
+     "expose problems",
+     "The program exposes environmental problems in rural areas."
+    ],
+    [
+     "引导舆论",
+     "guide public opinion",
+     "Media outlets have a responsibility to guide public opinion properly."
+    ],
+    [
+     "传播正能量",
+     "spread positive energy",
+     "Short videos can spread positive energy among young viewers."
+    ],
+    [
+     "提升影响力",
+     "enhance influence",
+     "Digital platforms have greatly enhanced the influence of traditional opera."
+    ],
+    [
+     "引发关注",
+     "draw public attention",
+     "The documentary drew widespread public attention to the issue."
+    ]
+   ]
+  }
  ]
 };
