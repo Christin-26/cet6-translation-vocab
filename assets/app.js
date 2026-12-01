@@ -16,19 +16,53 @@
 
   /* ---------------- 主题 ---------------- */
   var THEMES = [
-    ['paper', '素纸'], ['ink', '墨白'], ['jade', '青瓷'],
-    ['dusk', '暮色'], ['midnight', '深蓝']
+    { g: '浅色', list: [
+      ['paper', '素纸', '#f6f4ef', '#a8342a'],
+      ['ink', '墨白', '#ffffff', '#111111'],
+      ['jade', '青瓷', '#f1f6f3', '#1d6b52'],
+      ['pink', '樱粉', '#fdf5f7', '#c0407a'],
+      ['sky', '天青', '#f2f7fd', '#2b6cb0'],
+      ['lavender', '薰衣草', '#f6f4fd', '#6b52b8'],
+      ['mint', '薄荷', '#f0faf6', '#1f8a70'],
+      ['cream', '奶棕', '#faf5ee', '#8a5a3b'],
+      ['lemon', '柠檬', '#fdfbec', '#a97f00']
+    ]},
+    { g: '深色', list: [
+      ['dusk', '暮色', '#231f1b', '#e08a55'],
+      ['midnight', '深蓝', '#161e2d', '#5aa0f7']
+    ]},
+    { g: '撞色', list: [
+      ['neon', '霓虹', '#0c0d10', '#c6ff3d'],
+      ['vapor', '蒸汽', '#1f1638', '#ff6fb5'],
+      ['pop', '波普', '#fff8e1', '#e63946']
+    ]}
   ];
+
+  function buildThemePanel() {
+    var panel = $('#themePanel');
+    if (!panel) return;
+    var html = '';
+    THEMES.forEach(function (grp) {
+      html += '<div class="tp-group">' + grp.g + '</div><div class="tp-grid">';
+      grp.list.forEach(function (t) {
+        html += '<button data-theme="' + t[0] + '"><i class="sw" style="background:linear-gradient(135deg,' +
+          t[2] + ' 50%,' + t[3] + ' 50%)"></i>' + t[1] + '</button>';
+      });
+      html += '</div>';
+    });
+    panel.innerHTML = html;
+  }
 
   function applyTheme(t) {
     document.documentElement.setAttribute('data-theme', t);
     try { localStorage.setItem('cet6.theme', t); } catch (e) {}
-    $$('.themepanel button').forEach(function (b) {
+    $$('.tp-grid button').forEach(function (b) {
       b.classList.toggle('on', b.getAttribute('data-theme') === t);
     });
   }
 
   function initTheme() {
+    buildThemePanel();
     var saved = null;
     try { saved = localStorage.getItem('cet6.theme'); } catch (e) {}
     if (!saved) {
@@ -45,14 +79,14 @@
         panel.classList.toggle('open');
       });
       document.addEventListener('click', function () { panel.classList.remove('open'); });
-      panel.addEventListener('click', function (e) { e.stopPropagation(); });
-    }
-    $$('.themepanel button').forEach(function (b) {
-      b.addEventListener('click', function () {
+      panel.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var b = e.target.closest('.tp-grid button');
+        if (!b) return;
         applyTheme(b.getAttribute('data-theme'));
-        if (panel) panel.classList.remove('open');
+        panel.classList.remove('open');
       });
-    });
+    }
   }
 
   /* ---------------- 已掌握 ---------------- */
@@ -64,25 +98,93 @@
   }
   function kOf(it) { return it[0] + '|' + it[1]; }
 
+  /* ---------------- 收藏与笔记 ---------------- */
+  var FAV_KEY = 'cet6.favs.v1';
+  var NOTE_KEY = 'cet6.notes.v1';
+  var MEMO_KEY = 'cet6.memo.v1';
+  var favs = {}, notes = {};
+  try { favs = JSON.parse(localStorage.getItem(FAV_KEY) || '{}') || {}; } catch (e) {}
+  try { notes = JSON.parse(localStorage.getItem(NOTE_KEY) || '{}') || {}; } catch (e) {}
+  function saveFavs() { try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch (e) {} }
+  function saveNotes() { try { localStorage.setItem(NOTE_KEY, JSON.stringify(notes)); } catch (e) {} }
+  function countFavs() { return Object.keys(favs).filter(function (k) { return favs[k]; }).length; }
+  function countNotes() { return Object.keys(notes).filter(function (k) { return notes[k] && notes[k].trim(); }).length; }
+
+  /* 全量索引：key -> {it, unit} */
+  var INDEX = {};
+  UNITS.forEach(function (u) {
+    u.groups.forEach(function (g) {
+      g.items.forEach(function (it) { INDEX[kOf(it)] = { it: it, u: u }; });
+    });
+  });
+
   /* ---------------- 渲染：词卡 ---------------- */
-  function cardHTML(it, unitId) {
+  function cardHTML(it) {
     var cn = it[0], en = it[1], ex = it[2] || '', yr = it[3] || '';
     var k = kOf(it);
-    return '<article class="card' + (done[k] ? ' done' : '') + '" data-k="' + esc(k) + '"' +
+    var fav = !!favs[k];
+    var nt = (notes[k] || '').trim();
+    var cls = 'card' + (done[k] ? ' done' : '') + (fav ? ' fav' : '') + (nt ? ' hasnote' : '');
+    return '<article class="' + cls + '" data-k="' + esc(k) + '"' +
       ' data-t="' + esc((cn + ' ' + en + ' ' + ex).toLowerCase()) + '">' +
       '<div class="r1"><span class="cn">' + esc(cn) + '</span>' +
-      (yr ? '<span class="yr">' + esc(yr) + '</span>' : '') + '</div>' +
+      (yr ? '<span class="yr">' + esc(yr) + '</span>' : '') +
+      '<span class="tools">' +
+        '<button class="ct' + (fav ? ' on' : '') + '" data-act="fav" title="收藏">' +
+          (fav ? '★' : '☆') + '</button>' +
+        '<button class="ct' + (nt ? ' on' : '') + '" data-act="note" title="笔记">✎</button>' +
+      '</span></div>' +
       '<div class="en">' + esc(en) + '</div>' +
       (ex ? '<div class="ex">' + esc(ex) + '</div>' : '') +
+      (nt ? '<div class="note-line clip">' + esc(nt) + '</div>' : '') +
       '</article>';
+  }
+
+  function refreshCard(k) {
+    var fav = !!favs[k];
+    var nt = (notes[k] || '').trim();
+    $$('.card').forEach(function (el) {
+      if (el.getAttribute('data-k') !== k) return;
+      el.classList.toggle('fav', fav);
+      el.classList.toggle('hasnote', !!nt);
+      var fb = el.querySelector('.ct[data-act="fav"]');
+      if (fb) { fb.classList.toggle('on', fav); fb.textContent = fav ? '★' : '☆'; }
+      var nb = el.querySelector('.ct[data-act="note"]');
+      if (nb) nb.classList.toggle('on', !!nt);
+      var line = el.querySelector('.note-line');
+      if (nt) {
+        if (!line) {
+          line = document.createElement('div');
+          line.className = 'note-line clip';
+          el.appendChild(line);
+        }
+        line.textContent = nt;
+      } else if (line) {
+        line.parentNode.removeChild(line);
+      }
+    });
   }
 
   function bindCards(root) {
     $$('.card', root).forEach(function (el) {
-      el.addEventListener('click', function () {
-        var k = el.getAttribute('data-k');
-        if (done[k]) { delete done[k]; el.classList.remove('done'); }
-        else { done[k] = 1; el.classList.add('done'); }
+      el.addEventListener('click', function (e) {
+        var tool = e.target.closest('.ct');
+        if (tool) {
+          e.stopPropagation();
+          var k = el.getAttribute('data-k');
+          var rec = INDEX[k];
+          if (!rec) return;
+          if (tool.getAttribute('data-act') === 'fav') {
+            if (favs[k]) delete favs[k]; else favs[k] = 1;
+            saveFavs(); refreshCard(k);
+          } else {
+            openNote(k, rec.it[0], rec.it[1]);
+          }
+          return;
+        }
+        var key = el.getAttribute('data-k');
+        if (done[key]) { delete done[key]; el.classList.remove('done'); }
+        else { done[key] = 1; el.classList.add('done'); }
         saveDone();
         if (document.body.classList.contains('quiz')) el.classList.toggle('reveal');
         updateProgress();
@@ -98,6 +200,160 @@
     var n = 0;
     $$('.card').forEach(function (el) { if (el.classList.contains('done')) n++; });
     box.textContent = '已掌握 ' + n + ' / ' + total;
+  }
+
+  /* ---------------- 笔记编辑器 ---------------- */
+  function openNote(k, cn, en) {
+    var m = $('#modal');
+    if (!m) return;
+    m.innerHTML = '<div class="qbox">' +
+      '<div class="qhead"><span class="t">笔记</span>' +
+        '<button class="x" id="ntClose" aria-label="关闭">×</button></div>' +
+      '<div class="qbody">' +
+        '<div style="font-size:19px;font-weight:700;font-family:var(--font-serif);line-height:1.4">' +
+          esc(cn) + '</div>' +
+        '<div style="font-size:13px;color:var(--teal);margin-top:4px">' + esc(en) + '</div>' +
+        '<textarea class="nta" id="ntTa" placeholder="记点什么：易错点、固定搭配、联想记忆、自己造个句子…"></textarea>' +
+        '<div class="nta-foot"><span id="ntLen">0 字</span><span>⌘ / Ctrl + Enter 保存</span></div>' +
+        '<div class="qact">' +
+          '<button class="btn" id="ntDel">删除</button>' +
+          '<button class="btn primary" id="ntSave">保存</button>' +
+        '</div>' +
+      '</div></div>';
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+
+    var ta = $('#ntTa');
+    ta.value = notes[k] || '';
+    function len() { $('#ntLen').textContent = ta.value.length + ' 字'; }
+    len();
+    ta.focus();
+    ta.addEventListener('input', len);
+    ta.addEventListener('keydown', function (e) {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); doSave(); }
+    });
+
+    function close() { m.classList.remove('open'); document.body.style.overflow = ''; }
+    function doSave() {
+      var v = ta.value.trim();
+      if (v) notes[k] = v; else delete notes[k];
+      saveNotes(); refreshCard(k); close();
+      if ($('#mine')) renderMine();
+    }
+    function doDel() {
+      delete notes[k];
+      saveNotes(); refreshCard(k); close();
+      if ($('#mine')) renderMine();
+    }
+    $('#ntClose').onclick = close;
+    $('#ntSave').onclick = doSave;
+    $('#ntDel').onclick = doDel;
+  }
+
+  /* ---------------- 我的（收藏 / 笔记） ---------------- */
+  var mineTab = 'fav';
+
+  function renderMine() {
+    var host = $('#mine');
+    if (!host) return;
+
+    var favKeys = Object.keys(favs).filter(function (k) { return favs[k] && INDEX[k]; });
+    var noteKeys = Object.keys(notes).filter(function (k) {
+      return notes[k] && notes[k].trim() && INDEX[k];
+    });
+    var doneN = Object.keys(done).filter(function (k) { return done[k]; }).length;
+    var totalAll = Object.keys(INDEX).length;
+
+    function row(k, mode) {
+      var rec = INDEX[k], it = rec.it;
+      var nt = (notes[k] || '').trim();
+      return '<div class="mitem" data-k="' + esc(k) + '">' +
+        '<div class="body">' +
+          '<div class="cn">' + esc(it[0]) + '</div>' +
+          '<div class="en">' + esc(it[1]) + '</div>' +
+          (mode === 'note' && nt ? '<div class="nt">' + esc(nt) + '</div>' : '') +
+          '<div class="from">单元 ' + rec.u.no + ' · ' + esc(rec.u.title) + '</div>' +
+        '</div>' +
+        '<div class="acts">' +
+          '<button data-do="note" title="编辑笔记">✎</button>' +
+          (mode === 'note'
+            ? '<button data-do="delnote" title="删除笔记">✕</button>'
+            : '<button data-do="unfav" title="取消收藏">★</button>') +
+        '</div>' +
+      '</div>';
+    }
+
+    var favHTML = favKeys.length
+      ? '<div class="mlist">' + favKeys.map(function (k) { return row(k, 'fav'); }).join('') + '</div>'
+      : '<div class="empty"><b>还没有收藏</b>在词条卡片右上角点 ☆ 就能收藏，方便集中复习。</div>';
+
+    var noteHTML = noteKeys.length
+      ? '<div class="mlist">' + noteKeys.map(function (k) { return row(k, 'note'); }).join('') + '</div>'
+      : '<div class="empty"><b>还没有笔记</b>在词条卡片上点 ✎，写下易错点、搭配或自己造的句子。</div>';
+
+    var memo = '';
+    try { memo = localStorage.getItem(MEMO_KEY) || ''; } catch (e) {}
+
+    host.innerHTML =
+      '<div class="mystat">' +
+        '<div><b>' + doneN + '</b><span>已掌握 / ' + totalAll + '</span></div>' +
+        '<div><b>' + favKeys.length + '</b><span>收藏词条</span></div>' +
+        '<div><b>' + noteKeys.length + '</b><span>条笔记</span></div>' +
+      '</div>' +
+      '<div class="tabs">' +
+        '<button class="tab' + (mineTab === 'fav' ? ' on' : '') + '" data-tab="fav">收藏夹' +
+          '<span class="c">' + favKeys.length + '</span></button>' +
+        '<button class="tab' + (mineTab === 'note' ? ' on' : '') + '" data-tab="note">笔记本' +
+          '<span class="c">' + noteKeys.length + '</span></button>' +
+        '<button class="tab' + (mineTab === 'memo' ? ' on' : '') + '" data-tab="memo">随手记</button>' +
+      '</div>' +
+      '<div id="paneFav"' + (mineTab === 'fav' ? '' : ' style="display:none"') + '>' + favHTML + '</div>' +
+      '<div id="paneNote"' + (mineTab === 'note' ? '' : ' style="display:none"') + '>' + noteHTML + '</div>' +
+      '<div id="paneMemo"' + (mineTab === 'memo' ? '' : ' style="display:none"') + '>' +
+        '<textarea class="memo" id="memoBox" placeholder="随手记：今天错的题、刚学的搭配、想背的句子…">' +
+          esc(memo) + '</textarea>' +
+        '<div class="memo-tip" id="memoTip">输入后自动保存到本机</div>' +
+      '</div>';
+
+    /* 标签切换 */
+    $$('.tab', host).forEach(function (t) {
+      t.onclick = function () {
+        mineTab = t.getAttribute('data-tab');
+        $$('.tab', host).forEach(function (x) { x.classList.toggle('on', x === t); });
+        ['fav', 'note', 'memo'].forEach(function (n) {
+          var p = $('#pane' + n.charAt(0).toUpperCase() + n.slice(1));
+          if (p) p.style.display = (n === mineTab) ? '' : 'none';
+        });
+      };
+    });
+
+    /* 列表操作 */
+    $$('.mitem', host).forEach(function (el) {
+      var k = el.getAttribute('data-k');
+      $$('.acts button', el).forEach(function (b) {
+        b.onclick = function () {
+          var act = b.getAttribute('data-do');
+          if (act === 'note') { openNote(k, INDEX[k].it[0], INDEX[k].it[1]); return; }
+          if (act === 'unfav') { delete favs[k]; saveFavs(); }
+          if (act === 'delnote') { delete notes[k]; saveNotes(); }
+          renderMine();
+        };
+      });
+    });
+
+    /* 随手记 */
+    var mb = $('#memoBox');
+    if (mb) {
+      var timer = null;
+      mb.addEventListener('input', function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          try { localStorage.setItem(MEMO_KEY, mb.value); } catch (e) {}
+          var tip = $('#memoTip');
+          if (tip) { tip.textContent = '已保存 · ' + mb.value.length + ' 字'; }
+        }, 400);
+      });
+    }
   }
 
   /* ---------------- 单元页 ---------------- */
@@ -345,7 +601,8 @@
       ['patterns', '11', '万能句式', '23 句'],
       ['forecast', '12', '12 月预测专题', '9 个方向'],
       ['plan', '13', '真题年表与计划', '2013—2026'],
-      ['quiz', '14', '跨单元混合测验', '随机抽题 · 可选范围']
+      ['quiz', '14', '跨单元混合测验', '随机抽题 · 可选范围'],
+      ['mine', '★', '我的收藏与笔记', '收藏夹 · 笔记本']
     ];
     cards = cards.concat(tools.map(function (t) {
       return '<a href="' + t[0] + '.html"><div class="num">' + t[1] + '</div>' +
@@ -546,6 +803,7 @@
     if (page === 'forecast') renderForecast();
     if (page === 'plan') renderPlan();
     if (page === 'quiz') renderQuizPage();
+    if (page === 'mine') renderMine();
 
     /* ESC 关闭弹窗 */
     document.addEventListener('keydown', function (e) {
