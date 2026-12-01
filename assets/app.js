@@ -341,10 +341,11 @@
         '<span class="pg">进入 →</span></a>';
     });
     var tools = [
-      ['verbs', '09', '高级动词升级表', (D.verbs || []).length + ' 组'],
-      ['patterns', '10', '万能句式', '23 句'],
-      ['forecast', '11', '12 月预测专题', '9 个方向'],
-      ['plan', '12', '真题年表与计划', '2013—2026']
+      ['verbs', '10', '高级动词升级表', (D.verbs || []).length + ' 组'],
+      ['patterns', '11', '万能句式', '23 句'],
+      ['forecast', '12', '12 月预测专题', '9 个方向'],
+      ['plan', '13', '真题年表与计划', '2013—2026'],
+      ['quiz', '14', '跨单元混合测验', '随机抽题 · 可选范围']
     ];
     cards = cards.concat(tools.map(function (t) {
       return '<a href="' + t[0] + '.html"><div class="num">' + t[1] + '</div>' +
@@ -439,6 +440,85 @@
     }
   }
 
+  /* ---------------- 混合测验页 ---------------- */
+  function renderQuizPage() {
+    var chips = $('#unitChips');
+    if (!chips) return;
+
+    var saved = null;
+    try { saved = JSON.parse(localStorage.getItem('cet6.mixsel') || 'null'); } catch (e) {}
+    var sel = {};
+    UNITS.forEach(function (u) { sel[u.id] = saved ? !!saved[u.id] : true; });
+
+    var count = 20;
+    var countBox = $('#countChips');
+
+    function draw() {
+      chips.innerHTML = UNITS.map(function (u) {
+        var n = u.groups.reduce(function (a, g) { return a + g.items.length; }, 0);
+        return '<button class="chip' + (sel[u.id] ? ' on' : '') + '" data-id="' + u.id + '">' +
+          esc(u.title) + '<b>' + n + '</b></button>';
+      }).join('');
+
+      var units = UNITS.filter(function (u) { return sel[u.id]; });
+      var total = units.reduce(function (a, u) {
+        return a + u.groups.reduce(function (b, g) { return b + g.items.length; }, 0);
+      }, 0);
+      var n = count ? Math.min(count, total) : total;
+
+      var info = $('#setupInfo');
+      if (info) {
+        info.textContent = units.length
+          ? '已选 ' + units.length + ' 个单元 · 共 ' + total + ' 条 · 本次抽取 ' + n + ' 题'
+          : '至少选择一个单元';
+      }
+      var sb = $('#startMixed');
+      if (sb) sb.disabled = !units.length;
+    }
+
+    chips.addEventListener('click', function (e) {
+      var b = e.target.closest('.chip');
+      if (!b || !b.getAttribute('data-id')) return;
+      var id = b.getAttribute('data-id');
+      sel[id] = !sel[id];
+      draw();
+    });
+
+    if ($('#selAll')) $('#selAll').onclick = function () {
+      UNITS.forEach(function (u) { sel[u.id] = true; }); draw();
+    };
+    if ($('#selNone')) $('#selNone').onclick = function () {
+      UNITS.forEach(function (u) { sel[u.id] = false; }); draw();
+    };
+
+    if (countBox) {
+      countBox.addEventListener('click', function (e) {
+        var b = e.target.closest('.chip');
+        if (!b) return;
+        count = parseInt(b.getAttribute('data-n'), 10);
+        $$('.chip', countBox).forEach(function (x) { x.classList.toggle('on', x === b); });
+        draw();
+      });
+    }
+
+    var start = $('#startMixed');
+    if (start) {
+      start.onclick = function () {
+        var units = UNITS.filter(function (u) { return sel[u.id]; });
+        if (!units.length) return;
+        try { localStorage.setItem('cet6.mixsel', JSON.stringify(sel)); } catch (e) {}
+        var all = [];
+        units.forEach(function (u) {
+          u.groups.forEach(function (g) { all = all.concat(g.items); });
+        });
+        var n = count ? Math.min(count, all.length) : all.length;
+        startQuiz(pick(all, n), '混合测验 · ' + units.length + ' 个单元');
+      };
+    }
+
+    draw();
+  }
+
   /* ---------------- 返回顶部 ---------------- */
   function initTop() {
     var b = $('#totop');
@@ -465,6 +545,7 @@
     if (page === 'patterns') renderPatterns();
     if (page === 'forecast') renderForecast();
     if (page === 'plan') renderPlan();
+    if (page === 'quiz') renderQuizPage();
 
     /* ESC 关闭弹窗 */
     document.addEventListener('keydown', function (e) {
