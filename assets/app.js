@@ -501,7 +501,12 @@
 
   function startQuiz(items, name) {
     if (!items || !items.length) return;
-    Q = { list: items, i: 0, right: 0, wrong: [], name: name || '拼写测试', answered: false };
+    /* res[i] = { ok: null 未答 / true 对 / false 错, val: 上次输入 }
+       计分全部从 res 现算，重拼与回退都不会重复计数 */
+    Q = {
+      list: items, i: 0, name: name || '拼写测试',
+      res: items.map(function () { return { ok: null, val: '' }; })
+    };
     var m = $('#modal');
     if (m) m.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -515,15 +520,46 @@
     Q = null;
   }
 
+  function qStats() {
+    var right = 0, wrong = [];
+    Q.res.forEach(function (r, i) {
+      if (r.ok === true) right++;
+      else if (r.ok === false) wrong.push(Q.list[i]);
+    });
+    return { right: right, wrong: wrong };
+  }
+
   function renderQ() {
     var m = $('#modal');
     if (!m || !Q) return;
     if (Q.i >= Q.list.length) { renderResult(); return; }
-    var it = Q.list[Q.i];
-    var pct = (Q.i / Q.list.length * 100).toFixed(0);
+    if (Q.i < 0) Q.i = 0;
+
+    var it = Q.list[Q.i], r = Q.res[Q.i];
+    var answered = Q.res.filter(function (x) { return x.ok !== null; }).length;
+    var pct = (answered / Q.list.length * 100).toFixed(0);
+    var last = Q.i + 1 >= Q.list.length;
+
+    var fbHTML = '', mainBtn = '';
+    var inpCls = 'qinput', inpDis = '';
+    if (r.ok === true) {
+      inpCls += ' right'; inpDis = ' disabled';
+      fbHTML = '<span class="ok">✓ 正确</span>';
+      mainBtn = '<button class="btn primary" id="qNext">' + (last ? '看结果' : '下一题 →') + '</button>';
+    } else if (r.ok === false) {
+      inpCls += ' wrong'; inpDis = ' disabled';
+      fbHTML = '<span class="no">✗ 再试一次</span><br><code>正确答案：' + esc(it[1]) + '</code>';
+      mainBtn = '<button class="btn primary" id="qRetry">↻ 重新拼写</button>' +
+                '<button class="btn" id="qNext">' + (last ? '看结果' : '下一题 →') + '</button>';
+    } else {
+      fbHTML = '<span class="qfbidle">想不起拼写可以先看例句提示</span>';
+      mainBtn = '<button class="btn primary" id="qOk">提交</button>';
+    }
+
     m.innerHTML =
       '<div class="qbox">' +
         '<div class="qhead">' +
+          (Q.i > 0 ? '<button class="qprev" id="qPrev" aria-label="上一题">←</button>' : '<span class="qprev-ph"></span>') +
           '<span class="t">' + esc(Q.name) + '</span>' +
           '<span class="p">' + (Q.i + 1) + ' / ' + Q.list.length + '</span>' +
           '<button class="x" id="qClose" aria-label="关闭">×</button>' +
@@ -532,55 +568,58 @@
         '<div class="qbody">' +
           '<div class="qcn">' + esc(it[0]) + '</div>' +
           '<div class="qhint" id="qHint"></div>' +
-          '<input class="qinput" id="qIn" autocomplete="off" autocorrect="off" ' +
-            'autocapitalize="off" spellcheck="false" placeholder="输入英文…">' +
-          '<div class="qfb" id="qFb"></div>' +
-          '<div class="qact">' +
-            '<button class="btn ghost" id="qHintBtn">看提示</button>' +
-            '<button class="btn primary" id="qOk">提交</button>' +
+          '<input class="' + inpCls + '" id="qIn" value="' + esc(r.val) + '"' + inpDis +
+            ' autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="输入英文…">' +
+          '<div class="qfb" id="qFb">' + fbHTML + '</div>' +
+          '<div class="qact' + (mainBtn.indexOf('id="qRetry"') > -1 ? ' multi' : '') + '">' +
+            (r.ok === null ? '<button class="btn ghost" id="qHintBtn">看提示</button>' : '') +
+            mainBtn +
           '</div>' +
         '</div>' +
       '</div>';
 
-    Q.answered = false;
-    var inp = $('#qIn');
-    inp.focus();
     $('#qClose').onclick = closeQuiz;
-    $('#qHintBtn').onclick = function () {
+    var pv = $('#qPrev');
+    if (pv) pv.onclick = prevQ;
+    var hb = $('#qHintBtn');
+    if (hb) hb.onclick = function () {
       $('#qHint').textContent = it[2] ? it[2] : '（这条没有例句）';
     };
-    $('#qOk').onclick = submitQ;
-    inp.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') {
-        e.preventDefault();
-        if (Q.answered) nextQ(); else submitQ();
-      }
-    });
+    var okb = $('#qOk');
+    if (okb) okb.onclick = submitQ;
+    var nb = $('#qNext');
+    if (nb) nb.onclick = nextQ;
+    var rb = $('#qRetry');
+    if (rb) rb.onclick = retryQ;
+
+    var inp = $('#qIn');
+    if (!inp.disabled) {
+      inp.focus();
+      inp.setSelectionRange(inp.value.length, inp.value.length);
+      inp.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); submitQ(); }
+      });
+    } else if (nb) {
+      nb.focus();
+    }
   }
 
   function submitQ() {
-    if (!Q || Q.answered) return;
+    if (!Q) return;
+    var r = Q.res[Q.i];
+    if (r.ok !== null) return;
     var it = Q.list[Q.i];
     var val = $('#qIn').value.trim();
-    var ok = answerSet(it[1]).indexOf(norm(val)) > -1;
-    var inp = $('#qIn'), fb = $('#qFb');
-    Q.answered = true;
+    r.val = val;
+    r.ok = answerSet(it[1]).indexOf(norm(val)) > -1;
+    renderQ();
+  }
 
-    if (ok) {
-      Q.right++;
-      inp.classList.add('right');
-      inp.disabled = true;
-      fb.innerHTML = '<span class="ok">✓ 正确</span>';
-    } else {
-      Q.wrong.push(it);
-      inp.classList.add('wrong');
-      inp.disabled = true;
-      fb.innerHTML = '<span class="no">✗ 正确答案</span><br><code>' + esc(it[1]) + '</code>';
-    }
-    var b = $('#qOk');
-    b.textContent = (Q.i + 1 >= Q.list.length) ? '看结果' : '下一题';
-    b.onclick = nextQ;
-    b.focus();
+  /* 重新拼写：清掉本题判定，原输入保留供修改 */
+  function retryQ() {
+    if (!Q) return;
+    Q.res[Q.i].ok = null;
+    renderQ();
   }
 
   function nextQ() {
@@ -589,30 +628,42 @@
     renderQ();
   }
 
+  function prevQ() {
+    if (!Q) return;
+    Q.i--;
+    renderQ();
+  }
+
   function renderResult() {
     var m = $('#modal');
     if (!m || !Q) return;
     var total = Q.list.length;
-    var rate = Math.round(Q.right / total * 100);
+    var st = qStats();
+    var right = st.right, wrong = st.wrong;
+    var unanswered = total - right - wrong.length;
+    var rate = Math.round(right / total * 100);
     var msg = rate >= 90 ? '这一组基本稳了，可以进下一组。'
       : rate >= 70 ? '大部分记住了，错的这几条抄一遍。'
       : rate >= 50 ? '一半左右，建议再过一遍卡片再来。'
       : '先回卡片读两遍，别硬背。';
 
     var wrongHTML = '';
-    if (Q.wrong.length) {
-      wrongHTML = '<div class="qwrong">' + Q.wrong.map(function (it) {
-        return '<div class="it"><b>' + esc(it[0]) + '</b><span>' + esc(it[1]) + '</span></div>';
-      }).join('') + '</div>';
+    if (wrong.length || unanswered) {
+      wrongHTML = '<div class="qwrong">' +
+        wrong.map(function (it) {
+          return '<div class="it"><b>' + esc(it[0]) + '</b><span>' + esc(it[1]) + '</span></div>';
+        }).join('') +
+        (unanswered ? '<div class="it"><b>未作答 ' + unanswered + ' 题</b><span>可回上一题补答</span></div>' : '') +
+        '</div>';
     }
 
     m.innerHTML =
       '<div class="qbox"><div class="qdone">' +
-        '<div class="score">' + Q.right + '<small> / ' + total + '</small></div>' +
+        '<div class="score">' + right + '<small> / ' + total + '</small></div>' +
         '<div class="msg">' + msg + '</div>' +
         wrongHTML +
         '<div class="qact">' +
-          (Q.wrong.length ? '<button class="btn primary" id="qAgain">只练错题</button>' : '') +
+          (wrong.length ? '<button class="btn primary" id="qAgain">只练错题</button>' : '') +
           '<button class="btn" id="qRestart">再来一组</button>' +
           '<button class="btn ghost" id="qEnd">关闭</button>' +
         '</div>' +
@@ -624,7 +675,7 @@
     };
     if ($('#qAgain')) {
       $('#qAgain').onclick = function () {
-        var w = Q.wrong.slice();
+        var w = wrong.slice();
         startQuiz(w, Q.name + ' · 错题');
       };
     }
@@ -1062,6 +1113,25 @@
     draw();
   }
 
+  /* ---------------- 返回上一页 ----------------
+     从站内跳进来的，退回上一页；直接打开或站外来的，回目录。 */
+  function initBack() {
+    $$('a.back[data-back]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var ref = '';
+        try { ref = document.referrer || ''; } catch (err) {}
+        var sameSite = false;
+        if (ref) {
+          try { sameSite = new URL(ref, location.href).origin === location.origin; } catch (err) {}
+        }
+        if (sameSite) {
+          e.preventDefault();
+          window.history.back();
+        }
+      });
+    });
+  }
+
   /* ---------------- 返回顶部 ---------------- */
   function initTop() {
     var b = $('#totop');
@@ -1075,6 +1145,7 @@
   /* ---------------- 启动 ---------------- */
   function boot() {
     initTheme();
+    initBack();
     initTop();
     var page = document.body.getAttribute('data-page');
     var unitId = document.body.getAttribute('data-unit');
