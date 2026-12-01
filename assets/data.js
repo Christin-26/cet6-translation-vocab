@@ -484,6 +484,101 @@ window.CET6 = {
      ]
     },
     {
+     "name": "非遗的当代传播",
+     "en": "Heritage Today",
+     "desc": "近年翻译题的新增考点：申遗、文旅融合、国潮、数字化保护。多为动词短语，注意搭配。",
+     "items": [
+      [
+       "申遗",
+       "apply for UNESCO heritage status",
+       "The city applied for UNESCO heritage status for its old town.",
+       "",
+       [
+        [
+         "UNESCO",
+         "联合国教科文组织"
+        ],
+        [
+         "apply for",
+         "申请"
+        ]
+       ]
+      ],
+      [
+       "世界文化遗产",
+       "World Heritage Site",
+       "The Great Wall is a UNESCO World Heritage Site.",
+       "",
+       [
+        [
+         "World Heritage Site",
+         "世界遗产地"
+        ]
+       ]
+      ],
+      [
+       "文创产品",
+       "cultural and creative products",
+       "Museums sell cultural and creative products based on their collections.",
+       "",
+       [
+        [
+         "collection",
+         "n. 藏品"
+        ]
+       ]
+      ],
+      [
+       "云展览",
+       "online exhibition",
+       "Online exhibitions allow people to view relics from home.",
+       "",
+       [
+        [
+         "exhibition",
+         "n. 展览"
+        ]
+       ]
+      ],
+      [
+       "非遗进校园",
+       "intangible heritage on campus",
+       "Intangible heritage programs are being introduced on campus.",
+       "",
+       [
+        [
+         "on campus",
+         "在校园里"
+        ]
+       ]
+      ],
+      [
+       "生产性保护",
+       "productive protection",
+       "Productive protection helps traditional crafts stay viable.",
+       "",
+       [
+        [
+         "viable",
+         "adj. 可行的；能存活的"
+        ]
+       ]
+      ],
+      [
+       "数字化存档",
+       "digital archiving",
+       "Digital archiving preserves rare folk arts for future generations.",
+       "",
+       [
+        [
+         "archive",
+         "v. 存档"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
      "name": "朝代与历史",
      "items": [
       [
@@ -1027,6 +1122,614 @@ window.CET6 = {
        "the Nadam Fair",
        "The Nadam Fair features horse racing and wrestling.",
        ""
+      ],
+      [
+       "除夕",
+       "New Year's Eve",
+       "Families gather for a reunion dinner on New Year's Eve.",
+       "",
+       [
+        [
+         "Eve",
+         "n. 前夜（除夕用 Eve，不用 evening）"
+        ]
+       ]
+      ],
+      [
+       "元旦",
+       "New Year's Day",
+       "New Year's Day is a public holiday across the country.",
+       ""
+      ],
+      [
+       "小年",
+       "the Little New Year",
+       "The Little New Year marks the start of Spring Festival preparations.",
+       "",
+       [
+        [
+         "Little New Year",
+         "小年（区别于 the Spring Festival）"
+        ]
+       ]
+      ],
+      [
+       "寒食节",
+       "the Cold Food Festival",
+       "The Cold Food Festival falls shortly before the Qingming Festival.",
+       "",
+       [
+        [
+         "Cold Food Festival",
+         "寒食节（禁火、吃冷食的习俗）"
+        ]
+       ]
+      ],
+      [
+       "中元节",
+       "the Ghost Festival",
+       "The Ghost Festival is observed on the 15th day of the seventh lunar month.",
+       "",
+       [
+        [
+         "Ghost",
+         "n. 鬼；幽灵"
+        ]
+       ]
+      ],
+      [
+       "冬至",
+       "the Winter Solstice",
+       "People in northern China eat dumplings on the Winter Solstice.",
+       "",
+       [
+        [
+         "solstice",
+         "n. 至日（夏至 the Summer Solstice）"
+        ]
+       ]
+      ],
+      [
+       "龙抬头",
+       "the Dragon Head-Raising Day",
+       "The Dragon Head-Raising Day falls on the second day of the second lunar month.",
+       "",
+       [
+        [
+         "head-raising",
+         "抬头（复合形容词）"
+        ]
+       ]
+      ],
+      [
+       "火把节",
+       "the Torch Festival",
+       "The Yi people celebrate the Torch Festival with bonfires.",
+       "",
+       [
+        [
+         "torch",
+         "n. 火把"
+        ]
+       ]
+      ],
+      [
+       "藏历年",
+       "the Tibetan New Year",
+       "The Tibetan New Year is the grandest festival on the plateau.",
+       "",
+       [
+        [
+         "Tibetan",
+         "adj. 藏族的"
+        ]
+       ]
+      ],
+      [
+       "劳动节",
+       "Labor Day",
+       "Labor Day is a national holiday observed on May 1st.",
+       ""
+      ],
+      [
+       "国庆节",
+       "National Day",
+       "National Day is marked by flag-raising ceremonies across the country.",
+       ""
+      ],
+      [
+       "儿童节",
+       "Children's Day",
+       "Children's Day falls on June 1st in China.",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "节庆习俗",
+     "en": "Festival Customs",
+     "desc": "按节令整理的动作类表达：贴春联、赛龙舟、赏月、登高之外的高频习俗。注意「贴 / 挂 / 系 / 佩」用不同动词。",
+     "items": [
+      [
+       "贴春联",
+       "paste Spring Festival couplets",
+       "Families paste Spring Festival couplets on their doorframes.",
+       "",
+       [
+        [
+         "paste",
+         "v. 张贴"
+        ],
+        [
+         "couplet",
+         "n. 对联（常用复数 couplets）"
+        ]
+       ]
+      ],
+      [
+       "放鞭炮",
+       "set off firecrackers",
+       "Setting off firecrackers was once the most exciting part of the festival.",
+       "",
+       [
+        [
+         "set off",
+         "燃放；引爆"
+        ],
+        [
+         "firecracker",
+         "n. 鞭炮"
+        ]
+       ]
+      ],
+      [
+       "守岁",
+       "stay up late on New Year's Eve",
+       "Many families stay up late on New Year's Eve to welcome the new year.",
+       "",
+       [
+        [
+         "stay up",
+         "熬夜"
+        ]
+       ]
+      ],
+      [
+       "压岁钱",
+       "lucky money",
+       "Children receive lucky money in red envelopes from their elders.",
+       "",
+       [
+        [
+         "lucky",
+         "adj. 吉祥的；幸运的"
+        ]
+       ]
+      ],
+      [
+       "办年货",
+       "do New Year shopping",
+       "People do New Year shopping weeks before the Spring Festival.",
+       "",
+       [
+        [
+         "New Year goods",
+         "年货（也可写 New Year shopping）"
+        ]
+       ]
+      ],
+      [
+       "扫尘",
+       "spring cleaning",
+       "A thorough spring cleaning is done before the Spring Festival.",
+       "",
+       [
+        [
+         "thorough",
+         "adj. 彻底的"
+        ]
+       ]
+      ],
+      [
+       "祭灶",
+       "worship the Kitchen God",
+       "People worship the Kitchen God on the Little New Year.",
+       "",
+       [
+        [
+         "worship",
+         "v. 祭拜；崇拜"
+        ],
+        [
+         "Kitchen God",
+         "灶王爷"
+        ]
+       ]
+      ],
+      [
+       "走亲访友",
+       "visit relatives and friends",
+       "During the holiday people visit relatives and friends.",
+       "",
+       [
+        [
+         "relative",
+         "n. 亲戚"
+        ]
+       ]
+      ],
+      [
+       "猜灯谜",
+       "guess lantern riddles",
+       "Guessing lantern riddles is a favorite Lantern Festival activity.",
+       "",
+       [
+        [
+         "riddle",
+         "n. 谜语"
+        ]
+       ]
+      ],
+      [
+       "踏青",
+       "go for a spring outing",
+       "The Qingming Festival is a good time to go for a spring outing.",
+       "",
+       [
+        [
+         "outing",
+         "n. 郊游"
+        ]
+       ]
+      ],
+      [
+       "插柳",
+       "wear willow branches",
+       "Wearing willow branches is an old Qingming custom.",
+       "",
+       [
+        [
+         "willow",
+         "n. 柳树"
+        ]
+       ]
+      ],
+      [
+       "荡秋千",
+       "play on a swing",
+       "Playing on a swing is a traditional Qingming game.",
+       "",
+       [
+        [
+         "swing",
+         "n. 秋千"
+        ]
+       ]
+      ],
+      [
+       "佩香囊",
+       "wear sachets",
+       "Children wear sachets during the Dragon Boat Festival to ward off illness.",
+       "",
+       [
+        [
+         "sachet",
+         "n. 香囊"
+        ],
+        [
+         "ward off",
+         "挡开；避开"
+        ]
+       ]
+      ],
+      [
+       "挂艾草",
+       "hang mugwort",
+       "People hang mugwort on their doors to ward off evil spirits.",
+       "",
+       [
+        [
+         "mugwort",
+         "n. 艾草"
+        ],
+        [
+         "evil spirits",
+         "邪灵；鬼怪"
+        ]
+       ]
+      ],
+      [
+       "系五彩绳",
+       "tie five-colored threads",
+       "Tying five-colored threads around wrists is a Dragon Boat Festival tradition.",
+       "",
+       [
+        [
+         "five-colored",
+         "adj. 五彩的"
+        ],
+        [
+         "wrist",
+         "n. 手腕"
+        ]
+       ]
+      ],
+      [
+       "饮雄黄酒",
+       "drink realgar wine",
+       "In some regions people drink realgar wine on the Dragon Boat Festival.",
+       "",
+       [
+        [
+         "realgar",
+         "n. 雄黄（一种矿物）"
+        ]
+       ]
+      ],
+      [
+       "祭月",
+       "worship the moon",
+       "Families worship the moon and share mooncakes on the Mid-Autumn Festival.",
+       "",
+       [
+        [
+         "worship",
+         "v. 祭拜"
+        ]
+       ]
+      ],
+      [
+       "赏桂花",
+       "admire osmanthus blossoms",
+       "People admire osmanthus blossoms in the moonlight.",
+       "",
+       [
+        [
+         "osmanthus",
+         "n. 桂花"
+        ],
+        [
+         "blossom",
+         "n. 花朵"
+        ]
+       ]
+      ],
+      [
+       "观潮",
+       "watch the tide",
+       "Watching the Qiantang River tide is a centuries-old tradition.",
+       "",
+       [
+        [
+         "tide",
+         "n. 潮水"
+        ],
+        [
+         "centuries-old",
+         "adj. 延续数百年的"
+        ]
+       ]
+      ],
+      [
+       "赏菊",
+       "admire chrysanthemums",
+       "Admiring chrysanthemums is a Double Ninth Festival custom.",
+       "",
+       [
+        [
+         "chrysanthemum",
+         "n. 菊花"
+        ]
+       ]
+      ],
+      [
+       "插茱萸",
+       "wear cornus branches",
+       "Ancient people wore cornus branches on the Double Ninth Festival.",
+       "",
+       [
+        [
+         "cornus",
+         "n. 茱萸"
+        ]
+       ]
+      ],
+      [
+       "乞巧",
+       "pray for skillfulness",
+       "Women prayed for skillfulness on the Qixi Festival.",
+       "",
+       [
+        [
+         "skillfulness",
+         "n. 灵巧；技艺"
+        ]
+       ]
+      ],
+      [
+       "放河灯",
+       "float river lanterns",
+       "Floating river lanterns is part of the Ghost Festival tradition.",
+       "",
+       [
+        [
+         "float",
+         "v. 使漂浮"
+        ]
+       ]
+      ],
+      [
+       "踩高跷",
+       "walk on stilts",
+       "Walking on stilts is a lively folk performance at temple fairs.",
+       "",
+       [
+        [
+         "stilt",
+         "n. 高跷"
+        ]
+       ]
+      ],
+      [
+       "扭秧歌",
+       "do the yangge dance",
+       "Villagers do the yangge dance to celebrate the harvest.",
+       "",
+       [
+        [
+         "yangge",
+         "秧歌（音译）"
+        ]
+       ]
+      ],
+      [
+       "打铁花",
+       "molten iron fireworks",
+       "Molten iron fireworks are a spectacular intangible heritage performance.",
+       "",
+       [
+        [
+         "molten",
+         "adj. 熔化的"
+        ],
+        [
+         "spectacular",
+         "adj. 壮观的"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "节庆食俗",
+     "en": "Festival Food",
+     "desc": "节日专属食物与宴饮表达。专有食物名用音译 + 解释更稳妥，避免直译造成歧义。",
+     "items": [
+      [
+       "年糕",
+       "New Year cake",
+       "New Year cake symbolizes a higher income year after year.",
+       "",
+       [
+        [
+         "symbolize",
+         "v. 象征"
+        ]
+       ]
+      ],
+      [
+       "汤圆",
+       "sweet rice balls",
+       "Sweet rice balls are served during the Lantern Festival.",
+       "",
+       [
+        [
+         "glutinous rice",
+         "糯米"
+        ]
+       ]
+      ],
+      [
+       "元宵",
+       "yuanxiao",
+       "Yuanxiao is another name for the sweet rice balls of the Lantern Festival.",
+       ""
+      ],
+      [
+       "青团",
+       "green rice ball",
+       "Green rice balls are a special food for the Qingming Festival.",
+       "",
+       [
+        [
+         "glutinous",
+         "adj. 黏的"
+        ]
+       ]
+      ],
+      [
+       "长寿面",
+       "longevity noodles",
+       "Longevity noodles are served at birthday banquets.",
+       "",
+       [
+        [
+         "longevity",
+         "n. 长寿"
+        ]
+       ]
+      ],
+      [
+       "重阳糕",
+       "Double Ninth cake",
+       "Double Ninth cake is eaten on the Double Ninth Festival.",
+       "",
+       [
+        [
+         "Double Ninth",
+         "重阳"
+        ]
+       ]
+      ],
+      [
+       "腊八粥",
+       "Laba porridge",
+       "Laba porridge is a warm dish for the coldest days of winter.",
+       "",
+       [
+        [
+         "porridge",
+         "n. 粥"
+        ]
+       ]
+      ],
+      [
+       "桂花酒",
+       "osmanthus wine",
+       "Families drink osmanthus wine while admiring the moon.",
+       "",
+       [
+        [
+         "osmanthus",
+         "n. 桂花"
+        ]
+       ]
+      ],
+      [
+       "菊花酒",
+       "chrysanthemum wine",
+       "Drinking chrysanthemum wine is an old Double Ninth custom.",
+       "",
+       [
+        [
+         "chrysanthemum",
+         "n. 菊花"
+        ]
+       ]
+      ],
+      [
+       "五毒饼",
+       "five-poison cake",
+       "Five-poison cakes are eaten during the Dragon Boat Festival.",
+       "",
+       [
+        [
+         "poison",
+         "n. 毒"
+        ]
+       ]
+      ],
+      [
+       "春卷",
+       "spring rolls",
+       "Spring rolls are a traditional dish for the beginning of spring.",
+       "",
+       [
+        [
+         "spring roll",
+         "春卷"
+        ]
+       ]
       ]
      ]
     },
@@ -1326,6 +2029,310 @@ window.CET6 = {
         [
          "carving",
          "n. 雕刻"
+        ]
+       ]
+      ],
+      [
+       "风筝",
+       "kite",
+       "Weifang kites are famous for their fine craftsmanship.",
+       ""
+      ],
+      [
+       "面人",
+       "dough figurine",
+       "Dough figurines are a beloved folk art at temple fairs.",
+       "",
+       [
+        [
+         "dough",
+         "n. 面团"
+        ],
+        [
+         "figurine",
+         "n. 小雕像"
+        ]
+       ]
+      ],
+      [
+       "糖画",
+       "sugar painting",
+       "Sugar painting turns melted sugar into edible folk art.",
+       "",
+       [
+        [
+         "edible",
+         "adj. 可食用的"
+        ]
+       ]
+      ],
+      [
+       "扎染",
+       "tie-dyeing",
+       "Tie-dyeing creates unique patterns on cloth.",
+       ""
+      ],
+      [
+       "蓝印花布",
+       "blue printed cloth",
+       "Blue printed cloth is a traditional textile in Jiangnan.",
+       "",
+       [
+        [
+         "textile",
+         "n. 纺织品"
+        ]
+       ]
+      ],
+      [
+       "苏绣",
+       "Suzhou embroidery",
+       "Suzhou embroidery is known for its delicate stitches.",
+       "",
+       [
+        [
+         "delicate",
+         "adj. 精细的"
+        ],
+        [
+         "stitch",
+         "n. 针脚"
+        ]
+       ]
+      ],
+      [
+       "云锦",
+       "Yunjin brocade",
+       "Yunjin brocade was once reserved for imperial robes.",
+       "",
+       [
+        [
+         "brocade",
+         "n. 锦缎"
+        ],
+        [
+         "imperial",
+         "adj. 皇家的"
+        ]
+       ]
+      ],
+      [
+       "紫砂壶",
+       "purple clay teapot",
+       "A purple clay teapot is prized by tea lovers.",
+       "",
+       [
+        [
+         "prized",
+         "adj. 受珍视的"
+        ]
+       ]
+      ],
+      [
+       "青铜器",
+       "bronze ware",
+       "Bronze ware from the Shang Dynasty is displayed in the museum.",
+       "",
+       [
+        [
+         "bronze",
+         "n. 青铜"
+        ]
+       ]
+      ],
+      [
+       "斗拱",
+       "dougong bracket",
+       "Dougong brackets support the roofs of ancient wooden buildings.",
+       "",
+       [
+        [
+         "bracket",
+         "n. 托架"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "戏曲与曲艺",
+     "en": "Opera & Folk Arts",
+     "desc": "地方戏曲与说唱艺术。剧种名用音译 + Opera，表演形式优先用固定译法。",
+     "items": [
+      [
+       "昆曲",
+       "Kunqu Opera",
+       "Kunqu Opera is often called the mother of Chinese opera.",
+       "",
+       [
+        [
+         "Kunqu",
+         "昆曲（音译）"
+        ]
+       ]
+      ],
+      [
+       "黄梅戏",
+       "Huangmei Opera",
+       "Huangmei Opera originated in Anhui Province.",
+       "",
+       [
+        [
+         "originate",
+         "v. 起源于"
+        ]
+       ]
+      ],
+      [
+       "越剧",
+       "Yue Opera",
+       "Yue Opera is especially popular in Zhejiang and Shanghai.",
+       "",
+       [
+        [
+         "Yue",
+         "越（音译）"
+        ]
+       ]
+      ],
+      [
+       "豫剧",
+       "Henan Opera",
+       "Henan Opera is one of the most widely performed local operas.",
+       "",
+       [
+        [
+         "Henan",
+         "河南（拼音）"
+        ]
+       ]
+      ],
+      [
+       "川剧变脸",
+       "Sichuan Opera face-changing",
+       "Sichuan Opera face-changing amazes audiences with quick mask changes.",
+       "",
+       [
+        [
+         "face-changing",
+         "变脸"
+        ]
+       ]
+      ],
+      [
+       "评书",
+       "storytelling",
+       "Traditional storytelling keeps historical tales alive.",
+       ""
+      ],
+      [
+       "相声",
+       "crosstalk",
+       "Crosstalk is a comic art form featuring dialogue between two performers.",
+       ""
+      ],
+      [
+       "快板",
+       "clapper talk",
+       "Clapper talk narrates stories in a lively rhythm.",
+       "",
+       [
+        [
+         "clapper",
+         "n. 竹板"
+        ],
+        [
+         "rhythm",
+         "n. 节奏"
+        ]
+       ]
+      ],
+      [
+       "木偶戏",
+       "puppetry",
+       "Puppetry is a traditional art that brings figures to life.",
+       ""
+      ],
+      [
+       "花鼓戏",
+       "flower-drum opera",
+       "Flower-drum opera is a lively folk art from Hunan.",
+       "",
+       [
+        [
+         "flower-drum",
+         "花鼓"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "生活技艺与建筑",
+     "en": "Crafts & Architecture",
+     "desc": "非遗手艺、传统营造与养生智慧。注意「四合院 / 土楼 / 蒙古包」用约定俗成的译名。",
+     "items": [
+      [
+       "四合院",
+       "courtyard house",
+       "A courtyard house is a traditional Beijing residence.",
+       "",
+       [
+        [
+         "courtyard",
+         "n. 庭院"
+        ]
+       ]
+      ],
+      [
+       "土楼",
+       "tulou / earthen building",
+       "Fujian tulou are circular earthen buildings shared by entire clans.",
+       "",
+       [
+        [
+         "earthen",
+         "adj. 土制的"
+        ],
+        [
+         "clan",
+         "n. 家族"
+        ]
+       ]
+      ],
+      [
+       "吊脚楼",
+       "stilt house",
+       "Stilt houses are common in the mountainous southwest.",
+       "",
+       [
+        [
+         "mountainous",
+         "adj. 多山的"
+        ]
+       ]
+      ],
+      [
+       "蒙古包",
+       "yurt",
+       "Nomadic herders traditionally live in yurts.",
+       ""
+      ],
+      [
+       "围棋",
+       "Go",
+       "Go is an ancient board game that trains strategic thinking.",
+       ""
+      ],
+      [
+       "中国象棋",
+       "Chinese chess",
+       "Chinese chess is played on a board divided by a river.",
+       "",
+       [
+        [
+         "Chinese chess",
+         "象棋（区别于 international chess）"
         ]
        ]
       ]
