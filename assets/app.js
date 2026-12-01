@@ -690,9 +690,10 @@
       var n = 0;
       u.groups.forEach(function (g) { n += g.items.length; });
       total += n;
-      return '<a href="unit-' + u.no + '.html"><div class="num">' + u.no + '</div>' +
-        '<div class="nm">' + esc(u.title) + '</div>' +
-        '<div class="ct">' + n + ' 条 · ' + esc(u.en) + '</div>' +
+      var isAff = u.id === 'affairs';
+      return '<a href="' + (isAff ? 'affairs.html' : 'unit-' + u.no + '.html') + '"><div class="num">' + u.no + '</div>' +
+        '<div class="nm">' + esc(isAff ? '时政热点专题' : u.title) + '</div>' +
+        '<div class="ct">' + (isAff ? ((D.affairsTopics || []).length) + ' 个热点 · ' : n + ' 条 · ') + esc(u.en) + '</div>' +
         '<span class="pg">进入 →</span></a>';
     });
     var tools = [
@@ -1239,6 +1240,95 @@
     $('#exPeek').onclick = result;
   }
 
+  /* ---------------- 时政热点专题 ---------------- */
+  var AFF = D.affairsTopics || [];
+  var AFFUNIT = UNITS.filter(function (u) { return u.id === 'affairs'; })[0];
+
+  function affCount(t) {
+    if (!AFFUNIT) return 0;
+    var g = AFFUNIT.groups.filter(function (x) { return x.name === t.group; })[0];
+    return g ? g.items.length : 0;
+  }
+
+  function renderAffairs() {
+    var box = $('#affairsList');
+    if (!box) return;
+    box.innerHTML = '<div class="affairs-grid">' + AFF.map(function (t) {
+      return '<a class="affairs-card" href="topic.html?t=' + encodeURIComponent(t.id) + '">' +
+        '<div class="af-top"><span class="af-no">' + esc(t.no) + '</span>' +
+        '<span class="af-tag">' + esc(t.tag) + '</span></div>' +
+        '<h3>' + esc(t.title) + '</h3><div class="af-en">' + esc(t.en) + '</div>' +
+        '<p>' + esc(t.desc) + '</p>' +
+        '<div class="af-meta"><span>' + esc(t.year) + '</span><span>' + affCount(t) + ' 条核心词</span></div>' +
+        '<div class="af-bg">' + esc(t.bg[0]) + '</div>' +
+        '<span class="af-go">进入专题 →</span></a>';
+    }).join('') + '</div>';
+    var r = $('#topicRandom');
+    if (r) r.onclick = function () {
+      var t = AFF[Math.floor(Math.random() * AFF.length)];
+      if (t) location.href = 'topic.html?t=' + encodeURIComponent(t.id);
+    };
+  }
+
+  function renderTopic() {
+    var t = null, id = '';
+    try { id = new URLSearchParams(location.search).get('t') || ''; } catch (e) {}
+    t = AFF.filter(function (x) { return x.id === id; })[0] || AFF[0];
+    if (!t || !AFFUNIT) return;
+    try { document.title = t.title + ' · 时政热点专题 · CET-6 翻译词库'; } catch (e) {}
+
+    var gi = -1;
+    AFFUNIT.groups.forEach(function (g, i) { if (g.name === t.group) gi = i; });
+    var g = AFFUNIT.groups[gi];
+    if (!g) return;
+
+    var noEl = $('#tpNo'), tiEl = $('#tpTitle'), enEl = $('#tpEn'), deEl = $('#tpDesc');
+    if (noEl) noEl.textContent = '热点 ' + t.no;
+    if (tiEl) tiEl.textContent = t.title;
+    if (enEl) enEl.textContent = t.en;
+    if (deEl) deEl.textContent = t.desc;
+
+    var acts = $('#tpActs');
+    if (acts) {
+      acts.innerHTML = '<a class="btn primary" href="drill.html?unit=affairs&g=' + gi + '">逐个刷词 ' + g.items.length + ' 条</a>' +
+        '<button class="btn" id="tpQuiz">拼写测试 · 随机 20</button>' +
+        '<button class="btn" id="tpMask">遮住英文自测</button>' +
+        '<a class="btn" href="affairs.html">全部热点专题 →</a>' +
+        '<span class="btn ghost" id="progress" data-total="0">已掌握 0 / 0</span>';
+    }
+
+    var bg = $('#topicBg');
+    if (bg) {
+      bg.innerHTML = '<div class="tp-box"><h2>背景速览</h2><ol class="tp-bg">' +
+        t.bg.map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') +
+        '</ol><div class="tp-src">表述依据：' + esc(t.src) + '</div></div>';
+    }
+
+    var words = $('#topicWords');
+    if (words) {
+      words.innerHTML = '<h2 class="tp-h">核心词条 <span>' + g.items.length + ' 条</span></h2>' +
+        '<div class="cards" id="tpCards">' + g.items.map(function (it) { return cardHTML(it); }).join('') + '</div>';
+      bindCards($('#tpCards'));
+    }
+
+    var ex = $('#topicExams');
+    if (ex) {
+      ex.innerHTML = '<h2 class="tp-h">真题线索</h2><div class="tp-exams">' +
+        t.exams.map(function (x) { return '<a href="exam.html">' + esc(x) + '</a>'; }).join('') +
+        '</div><p class="tp-tip">点开后到真题汇总页按年份筛选练习。</p>';
+    }
+
+    var box = $('#progress');
+    if (box) { box.setAttribute('data-total', g.items.length); updateProgress(); }
+    var qb = $('#tpQuiz');
+    if (qb) qb.onclick = function () { startQuiz(pick(g.items, 20), t.title); };
+    var mb = $('#tpMask');
+    if (mb) mb.onclick = function () {
+      document.body.classList.toggle('quiz');
+      mb.classList.toggle('primary');
+    };
+  }
+
   /* ---------------- 返回上一页 ----------------
      从站内跳进来的，退回上一页；直接打开或站外来的，回目录。 */
   function initBack() {
@@ -1289,6 +1379,8 @@
     if (page === 'mine') renderMine();
     if (page === 'drill') renderDrill();
     if (page === 'exam') renderExam();
+    if (page === 'affairs') renderAffairs();
+    if (page === 'topic') renderTopic();
 
     /* ESC 关闭弹窗 */
     document.addEventListener('keydown', function (e) {
