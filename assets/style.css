@@ -997,3 +997,79 @@ footer a{color:var(--accent); text-decoration:none}
   .pagehead h1{font-size:18pt}
   .grp{break-inside:auto}
 }
+
+/* ---------- 历年真题汇总 ---------- */
+.exam-filter{display:flex; flex-wrap:wrap; gap:8px; margin:14px 0}
+.exam-filter select,.exam-filter input{
+  background:var(--surface); color:var(--ink); border:1px solid var(--line);
+  border-radius:8px; padding:8px 10px; font-size:13px; font-family:var(--font-sans);
+}
+.exam-filter input{flex:1; min-width:180px}
+.exam-card{
+  background:var(--surface); border:1px solid var(--line); border-radius:12px;
+  padding:16px 18px; margin-bottom:12px;
+}
+.exam-head{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:6px}
+.exam-card h3{margin:0 0 4px; font-size:17px; color:var(--ink)}
+.exam-meta{font-size:12px; color:var(--muted); margin-bottom:10px}
+.exam-zh{
+  margin:0; font-size:14px; line-height:1.9; color:var(--ink2);
+  font-family:var(--font-sans);
+}
+.exam-acts{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
+.exam-answer{
+  margin-top:12px; padding-top:12px; border-top:1px dashed var(--line2);
+}
+.exam-en{
+  font-family:var(--font-serif); font-size:14px; line-height:1.85;
+  color:var(--ink); background:var(--surface2); border-radius:8px; padding:12px 14px;
+}
+.exam-points{margin:8px 0 0; padding-left:20px; color:var(--muted); font-size:12.5px; line-height:1.9}
+.ex-year{
+  background:var(--accent-soft); color:var(--accent-ink); border-radius:999px;
+  padding:3px 10px; font-size:12px; font-weight:700;
+}
+.ex-set{font-size:12px; color:var(--muted)}
+.ex-state{font-size:11.5px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:2px 9px}
+.ex-state.ok{color:var(--teal); border-color:var(--teal-soft); background:var(--teal-soft)}
+.exam-index-t{font-size:17px; margin:26px 0 12px; color:var(--ink)}
+.exam-index{
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:8px;
+}
+.ei-row{
+  display:flex; gap:10px; font-size:12.5px; line-height:1.7;
+  background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:9px 12px;
+}
+.ei-row b{color:var(--accent); flex:none}
+.ei-row span{color:var(--muted)}
+.mq{
+  background:var(--surface); border-radius:14px; width:100%; max-width:720px;
+  box-shadow:0 24px 60px rgba(0,0,0,.28); padding:22px 24px;
+  animation:pop .2s ease-out; position:relative;
+}
+.mq h2{margin:8px 0 12px; font-size:20px; color:var(--ink)}
+.mq-x{
+  position:absolute; right:14px; top:12px; background:none; border:0;
+  font-size:24px; color:var(--muted); cursor:pointer; line-height:1;
+}
+.ex-prompt{
+  font-size:14px; line-height:2; color:var(--ink2); background:var(--surface2);
+  border-radius:8px; padding:12px 14px; margin:0 0 14px;
+}
+.ex-area{
+  width:100%; min-height:150px; resize:vertical; box-sizing:border-box;
+  background:var(--bg); color:var(--ink); border:1px solid var(--line);
+  border-radius:8px; padding:12px 14px; font-size:14px; line-height:1.7;
+  font-family:var(--font-sans);
+}
+.ex-btns{display:flex; gap:8px; flex-wrap:wrap; margin:12px 0}
+.ex-result{margin-top:12px; border-top:1px solid var(--line); padding-top:12px}
+.ex-ans-t{font-size:12px; color:var(--accent); font-weight:700; margin:10px 0 6px}
+.ex-rate{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:14px; font-size:13px; color:var(--muted)}
+.ex-tip{font-size:12px; color:var(--muted); margin-top:10px}
+@media(max-width:640px){
+  .mq{padding:18px 16px}
+  .exam-card{padding:14px}
+  .exam-zh{font-size:13.5px}
+}
