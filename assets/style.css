@@ -548,6 +548,16 @@ body.quiz .card.reveal .en,body.quiz .card.reveal .ex{filter:none; opacity:1}
 }
 .qhead .t{font-size:13.5px; font-weight:600; flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .qhead .p{font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums}
+.qprev,.qprev-ph{
+  width:26px; height:26px; flex:none; display:inline-flex;
+  align-items:center; justify-content:center;
+}
+.qprev{
+  border:1px solid var(--line); background:var(--surface2); color:var(--muted);
+  border-radius:6px; font-size:14px; cursor:pointer; line-height:1;
+  transition:.15s;
+}
+.qprev:hover{border-color:var(--accent); color:var(--accent)}
 .qhead .x{
   border:none; background:transparent; color:var(--muted); font-size:19px;
   cursor:pointer; line-height:1; padding:2px 4px; border-radius:4px;
@@ -582,6 +592,9 @@ body.quiz .card.reveal .en,body.quiz .card.reveal .ex{filter:none; opacity:1}
 }
 .qact{display:flex; gap:9px; margin-top:16px}
 .qact .btn{flex:1; justify-content:center; padding:10px; font-size:13.5px}
+.qact.multi{flex-wrap:wrap}
+.qact.multi .btn{flex:1 1 auto; min-width:112px}
+.qfbidle{color:var(--ex); font-size:12px}
 
 /* 结果页 */
 .qdone{padding:30px 24px 24px; text-align:center}
